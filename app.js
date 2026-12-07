@@ -2968,8 +2968,9 @@ class SynthesisApp {
                 </div>
                 <div id="quiz-explanation" style="display: none; margin-top: 1.5rem; padding: 1.5rem; background: var(--color-bg-secondary); border-radius: var(--radius-lg);">
                     <strong style="color: var(--color-success);">✓ Correct!</strong>
-                    <p style="margin-top: 0.5rem; color: var(--color-text-secondary);">${card.explanation || ''}</p>
+                    <p style="margin-top: 0.5rem; color: var(--color-text-secondary);">${this.formatInline(card.explanation || '')}</p>
                 </div>
+                <div id="quiz-wrong-explanation" style="display: none; margin-top: 1.5rem; padding: 1.5rem; background: var(--color-bg-secondary); border-radius: var(--radius-lg); border-left: 4px solid #ef4444;"></div>
             </div>
         `;
     }
@@ -3104,6 +3105,20 @@ class SynthesisApp {
                 }
             });
 
+            // Explain the miss: why the chosen answer is wrong, then the right answer and why.
+            const wrongBox = document.getElementById('quiz-wrong-explanation');
+            if (wrongBox) {
+                const chosen = card.options[index] || {};
+                const right = card.options.find(o => o.correct) || {};
+                wrongBox.innerHTML = `
+                    <strong style="color:#ef4444;">✗ Not quite.</strong>
+                    <p style="margin-top:0.5rem;color:var(--color-text-secondary);"><strong>You chose:</strong> ${chosen.text || ''}</p>
+                    ${chosen.why ? `<p style="margin-top:0.35rem;color:var(--color-text-secondary);"><strong>Why it's wrong:</strong> ${this.formatInline(chosen.why)}</p>` : ''}
+                    <p style="margin-top:0.75rem;color:var(--color-text-secondary);"><strong style="color:var(--color-success);">Right answer:</strong> ${right.text || ''}</p>
+                    ${card.explanation ? `<p style="margin-top:0.35rem;color:var(--color-text-secondary);"><strong>Why it's right:</strong> ${this.formatInline(card.explanation)}</p>` : ''}`;
+                wrongBox.style.display = 'block';
+            }
+
             // Record failed quiz result
             if (window.gamification && this.currentBook && this.currentLesson) {
                 window.gamification.recordQuizResult(
@@ -3130,6 +3145,14 @@ class SynthesisApp {
                 });
             }
         }
+    }
+
+    // Bold/italic markdown for short inline text such as quiz explanations.
+    formatInline(text) {
+        return String(text || '')
+            .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+            .replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, '$1<em>$2</em>')
+            .replace(/\n/g, '<br>');
     }
 
     formatContent(content) {

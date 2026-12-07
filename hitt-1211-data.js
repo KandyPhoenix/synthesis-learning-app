@@ -4,9 +4,9 @@ window.HITT_1211_BOOK = {
           "id": "hitt-1211",
           "title": "HITT 1211: Health Information Systems",
           "author": "Lone Star College",
-          "description": "College-depth Health Information Systems: study guides for Exam 1 (Chapters 1–3), Exam 2 (Chapters 4–7) plus an Exam 2 Quizlet practice quiz, Exam 3 (Chapters 8–11) plus an Exam 3 review built from the Exam 3 Quizlet, the graded course quizzes, the book's Review Questions and her Final Review Checklist, and the Final (Chapters 12–13) from Sayles & Barefield, plus 28 lessons mapped to the HITT 1211 syllabus and AHIMA associate-degree competencies. Covers EHR foundations (HITECH, Meaningful Use, Cures Act), CPOE/CDS, patient portals, data standards (HL7 v2/v3/FHIR, SNOMED/LOINC/ICD/CPT), HIE & TEFCA, databases, system selection (RFI/RFP, TCO), implementation lifecycle, testing & training, infrastructure, HIPAA Security Rule, backup & DR, information governance, digital literacy and the Microsoft Office suite, encoders/groupers/online coding tools, computer-assisted coding, paper-to-electronic migration and EDMS, the acute care EHR vendor landscape, EHR and PHR evaluation, public health reporting and disease surveillance, and emerging technologies (AI, ambient docs, IoMT).",
-          "lessons": 34,
-          "duration": "714",
+          "description": "College-depth Health Information Systems: study guides for Exam 1 (Chapters 1–3), Exam 2 (Chapters 4–7) plus an Exam 2 Quizlet practice quiz, Exam 3 (Chapters 8–11) plus an Exam 3 review built from the Exam 3 Quizlet, the graded course quizzes, the book's Review Questions and her Final Review Checklist, and the Final (Chapters 12–13) plus a Final review built from the Final Quizlet, the graded course quizzes, the Check Your Understanding boxes, the book's Review Questions and her Final Review Checklist from Sayles & Barefield, plus 28 lessons mapped to the HITT 1211 syllabus and AHIMA associate-degree competencies. Covers EHR foundations (HITECH, Meaningful Use, Cures Act), CPOE/CDS, patient portals, data standards (HL7 v2/v3/FHIR, SNOMED/LOINC/ICD/CPT), HIE & TEFCA, databases, system selection (RFI/RFP, TCO), implementation lifecycle, testing & training, infrastructure, HIPAA Security Rule, backup & DR, information governance, digital literacy and the Microsoft Office suite, encoders/groupers/online coding tools, computer-assisted coding, paper-to-electronic migration and EDMS, the acute care EHR vendor landscape, EHR and PHR evaluation, public health reporting and disease surveillance, and emerging technologies (AI, ambient docs, IoMT).",
+          "lessons": 35,
+          "duration": "809",
           "progress": 0,
           "category": "him",
           "lessonList": [
@@ -9093,7 +9093,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "intro",
       "title": "Final Exam: Chapters 12–13",
-      "content": "This is your **HITT 1211 Final Exam study guide**, built from your instructor's Final Exam study guide and checked against the textbook glossary and the book's own questions: Check Your Understanding answers (**Appendix B**), Chapter Review questions, and CoachMe items from *Introduction to Information Systems for Health Information Technology*, 4th ed. (**Sayles & Barefield**, AHIMA). There are **no instructor course quizzes** for Chapters 12–13, so every quiz here comes from the book's questions.\n\n**The final is 60 questions and covers two chapters:**\n• **Chapter 12** — Security: HIPAA and administrative simplification, covered entities and business associates, e-PHI and security, safeguards, security threats, and the CHPS / CISM / CISSP credentials\n• **Chapter 13** — Security Compliance and Monitoring: compliance and monitoring, auditing concepts, audit tools, and forensic review\n\n**Instructor note:** her guide is the complete list (61 items), and the concept cards below follow her grouping. A few items come from earlier chapters (**dashboard**, **firewalls**, **BYOD**), and they are covered here too.\n\n**Heads up:** Appendix B disagrees with the chapter text on several Chapter 12–13 questions (OIG vs. OCR, spoliation, denial of service, the first forensic step). The **Answer-Key Conflicts** card gives you both versions and tells you which one to give.",
+      "content": "This is your **HITT 1211 Final Exam study guide**, built from your instructor's Final Exam study guide and checked against the textbook glossary and the book's own questions: Check Your Understanding answers (**Appendix B**), Chapter Review questions, and CoachMe items from *Introduction to Information Systems for Health Information Technology*, 4th ed. (**Sayles & Barefield**, AHIMA (American Health Information Management Association)). There are **no instructor course quizzes** for Chapters 12–13, so every quiz here comes from the book's questions.\n\n**The final is 60 questions and covers two chapters:**\n• **Chapter 12** — Security: HIPAA (Health Insurance Portability and Accountability Act) and administrative simplification, covered entities and business associates, e-PHI and security, safeguards, security threats, and the CHPS (Certified in Healthcare Privacy and Security) / CISM (Certified Information Security Manager) / CISSP (Certified Information Systems Security Professional) credentials\n• **Chapter 13** — Security Compliance and Monitoring: compliance and monitoring, auditing concepts, audit tools, and forensic review\n\n**Instructor note:** her guide is the complete list (61 items), and the concept cards below follow her grouping. A few items come from earlier chapters (**dashboard**, **firewalls**, **BYOD (bring your own device)**), and they are covered here too.\n\n**Heads up:** Appendix B disagrees with the chapter text on several Chapter 12–13 questions (OIG vs. OCR (Office for Civil Rights), spoliation, denial of service, the first forensic step). The **Answer-Key Conflicts** card gives you both versions and tells you which one to give.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Final: Chapters 12–13</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">60 questions · 61 study guide items</text><rect x=\"50\" y=\"399\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"449\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Chapter 12</text><text x=\"90\" y=\"504\" fill=\"#fff\" font-size=\"24\">Security: HIPAA, CEs and</text><text x=\"90\" y=\"540\" fill=\"#fff\" font-size=\"24\">BAs, e-PHI, safeguards,</text><text x=\"90\" y=\"576\" fill=\"#fff\" font-size=\"24\">threats, credentials</text><rect x=\"562\" y=\"399\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"449\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Chapter 13</text><text x=\"602\" y=\"504\" fill=\"#fff\" font-size=\"24\">Compliance and monitoring:</text><text x=\"602\" y=\"540\" fill=\"#fff\" font-size=\"24\">auditing, audit tools,</text><text x=\"602\" y=\"576\" fill=\"#fff\" font-size=\"24\">forensic review</text><rect x=\"50\" y=\"645\" width=\"1000\" height=\"186\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"695\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Watch the answer key</text><text x=\"90\" y=\"750\" fill=\"#fff\" font-size=\"24\">Appendix B conflicts with the chapter text on OIG vs. OCR,</text><text x=\"90\" y=\"786\" fill=\"#fff\" font-size=\"24\">spoliation, denial of service, and the first forensic step.</text></svg>",
@@ -9103,7 +9103,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Book-Specific Definitions to Memorize",
-      "content": "These are worded in a specific way in the book (or are easy to guess wrong), so learn the **book's** version:\n\n• **Security Rule** — defines the **minimum** a CE must do to protect ePHI, and applies **only to electronic** PHI. Paper, oral, and microfilm PHI fall outside it, and a **fax is not ePHI**.\n• **HIPAA patient right** — to **access** (inspect, copy, receive a copy of) the health record. Amendment is only a right to **request** one, so \"amend their record\" is the wrong answer.\n• **Addressable is not optional** — the CE evaluates whether the standard is reasonable and appropriate; if it is not adopted, the CE documents why and implements an equivalent. **Encryption is addressable.**\n• **Security incident** — the **attempted** or successful unauthorized access, use, disclosure, modification, or destruction of information. The attempt does not have to succeed. A **security event** is poor practice without harm.\n• **Emergency mode operation plan** — HIPAA's name for the **contingency plan**.\n• **Medical device** — the book's term for what the guide calls a biomedical device.\n• **Fieldwork** — the process of completing the audit: **data collection and data analysis**.\n• **Threshold** — the desired level of performance for a metric; the **goal to meet or exceed**.\n• **Benchmarking** — compare with **similar** organizations (a 900-bed teaching hospital compares itself to another large teaching hospital, not a physician practice).\n• **Retention** — policies, procedures, and training documentation are kept **six years** from the date last in effect (amended in 2024 = keep until 2030).",
+      "content": "These are worded in a specific way in the book (or are easy to guess wrong), so learn the **book's** version:\n\n• **Security Rule** — defines the **minimum** a CE (covered entity) must do to protect ePHI (electronic protected health information), and applies **only to electronic** PHI (protected health information). Paper, oral, and microfilm PHI fall outside it, and a **fax is not ePHI**.\n• **HIPAA (Health Insurance Portability and Accountability Act) patient right** — to **access** (inspect, copy, receive a copy of) the health record. Amendment is only a right to **request** one, so \"amend their record\" is the wrong answer.\n• **Addressable is not optional** — the CE evaluates whether the standard is reasonable and appropriate; if it is not adopted, the CE documents why and implements an equivalent. **Encryption is addressable.**\n• **Security incident** — the **attempted** or successful unauthorized access, use, disclosure, modification, or destruction of information. The attempt does not have to succeed. A **security event** is poor practice without harm.\n• **Emergency mode operation plan** — HIPAA's name for the **contingency plan**.\n• **Medical device** — the book's term for what the guide calls a biomedical device.\n• **Fieldwork** — the process of completing the audit: **data collection and data analysis**.\n• **Threshold** — the desired level of performance for a metric; the **goal to meet or exceed**.\n• **Benchmarking** — compare with **similar** organizations (a 900-bed teaching hospital compares itself to another large teaching hospital, not a physician practice).\n• **Retention** — policies, procedures, and training documentation are kept **six years** from the date last in effect (amended in 2024 = keep until 2030).",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Book Wording Traps</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Learn the book's version</text><rect x=\"50\" y=\"240\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"290\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Security Rule</text><text x=\"90\" y=\"345\" fill=\"#fff\" font-size=\"24\">The MINIMUM to protect</text><text x=\"90\" y=\"381\" fill=\"#fff\" font-size=\"24\">ePHI. Electronic only: a</text><text x=\"90\" y=\"417\" fill=\"#fff\" font-size=\"24\">fax is not ePHI.</text><rect x=\"562\" y=\"240\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"290\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Patient right</text><text x=\"602\" y=\"345\" fill=\"#fff\" font-size=\"24\">ACCESS the record.</text><text x=\"602\" y=\"381\" fill=\"#fff\" font-size=\"24\">Amendment is only a right</text><text x=\"602\" y=\"417\" fill=\"#fff\" font-size=\"24\">to REQUEST one.</text><rect x=\"50\" y=\"486\" width=\"488\" height=\"258\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"536\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Addressable</text><text x=\"90\" y=\"591\" fill=\"#fff\" font-size=\"24\">Not optional: assess,</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">document why, use an</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">equivalent. Encryption is</text><text x=\"90\" y=\"699\" fill=\"#fff\" font-size=\"24\">addressable.</text><rect x=\"562\" y=\"486\" width=\"488\" height=\"258\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"536\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Security incident</text><text x=\"602\" y=\"591\" fill=\"#fff\" font-size=\"24\">An ATTEMPT counts. Poor</text><text x=\"602\" y=\"627\" fill=\"#fff\" font-size=\"24\">practice without harm is</text><text x=\"602\" y=\"663\" fill=\"#fff\" font-size=\"24\">only an event.</text><rect x=\"50\" y=\"768\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(59,130,246,0.15)\" stroke=\"#3b82f6\" stroke-width=\"3\"/><text x=\"90\" y=\"818\" fill=\"#3b82f6\" font-size=\"28\" font-weight=\"bold\">Threshold</text><text x=\"90\" y=\"873\" fill=\"#fff\" font-size=\"24\">The desired performance</text><text x=\"90\" y=\"909\" fill=\"#fff\" font-size=\"24\">level for a metric: the</text><text x=\"90\" y=\"945\" fill=\"#fff\" font-size=\"24\">goal to meet or exceed.</text><rect x=\"562\" y=\"768\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(236,72,153,0.1)\" stroke=\"#ec4899\" stroke-width=\"3\"/><text x=\"602\" y=\"818\" fill=\"#ec4899\" font-size=\"28\" font-weight=\"bold\">Six years</text><text x=\"602\" y=\"873\" fill=\"#fff\" font-size=\"24\">Keep policies, procedures,</text><text x=\"602\" y=\"909\" fill=\"#fff\" font-size=\"24\">and training records six</text><text x=\"602\" y=\"945\" fill=\"#fff\" font-size=\"24\">years from last in effect.</text></svg>",
@@ -9113,7 +9113,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Answer-Key Conflicts to Know",
-      "content": "Appendix B (the book's answer key) disagrees with the chapter text on these questions. There is no instructor course quiz for Chapters 12–13, so **give the Appendix B answer on the exam**, but know the chapter's version in case she words a question from the text.\n\n• **Oversight of the Security Rule (CYU 13.2 #1)** — Appendix B: **Office of the Inspector General (OIG)**. Chapter text (pp. 315, 330): the **Office for Civil Rights (OCR)** is in charge of oversight; the OIG is described as responsible for enforcement and publishes the compliance tips.\n• **Resolution agreement (CYU 13.2)** — the answer is resolution agreement either way, but the key's explanation says OIG and CE; the chapter says it is between the **OCR** and a CE or BA.\n• **Protecting data needed in court (CYU 12.2 #3)** — Appendix B: **spoliation**. Chapter definition: spoliation is information inappropriately **destroyed or hidden** when it is needed during discovery, which is the thing you are preventing. Protecting the data is a forensics step.\n• **Malicious software that denies an information system (CYU 12.4 #2)** — Appendix B: **denial of service**. Chapter: **ransomware** is the malicious software that prohibits access to information systems; a distributed denial of service is an attack a worm may launch.\n• **First step of a forensic review (CYU 13.2)** — Appendix B: **copy the hard drive**. Chapter text (p. 340): **isolate** the storage media first, then copy the drive.\n• **Consultant reviews the security program (CYU 13.1)** — Appendix B: **system audit**. Who does it is **external** (the option \"outside audit\" is not the book's term); what kind of audit it is, is **system**.",
+      "content": "Appendix B (the book's answer key) disagrees with the chapter text on these questions. There is no instructor course quiz for Chapters 12–13, so **give the Appendix B answer on the exam**, but know the chapter's version in case she words a question from the text.\n\n• **Oversight of the Security Rule (CYU 13.2 #1)** — Appendix B: **Office of the Inspector General (OIG)**. Chapter text (pp. 315, 330): the **Office for Civil Rights (OCR)** is in charge of oversight; the OIG is described as responsible for enforcement and publishes the compliance tips.\n• **Resolution agreement (CYU 13.2)** — the answer is resolution agreement either way, but the key's explanation says OIG and CE (covered entity); the chapter says it is between the **OCR** and a CE or BA (business associate).\n• **Protecting data needed in court (CYU 12.2 #3)** — Appendix B: **spoliation**. Chapter definition: spoliation is information inappropriately **destroyed or hidden** when it is needed during discovery, which is the thing you are preventing. Protecting the data is a forensics step.\n• **Malicious software that denies an information system (CYU 12.4 #2)** — Appendix B: **denial of service**. Chapter: **ransomware** is the malicious software that prohibits access to information systems; a distributed denial of service is an attack a worm may launch.\n• **First step of a forensic review (CYU 13.2)** — Appendix B: **copy the hard drive**. Chapter text (p. 340): **isolate** the storage media first, then copy the drive.\n• **Consultant reviews the security program (CYU 13.1)** — Appendix B: **system audit**. Who does it is **external** (the option \"outside audit\" is not the book's term); what kind of audit it is, is **system**.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Appendix B vs. Chapter</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Give the key's answer; know the text</text><rect x=\"50\" y=\"363\" width=\"488\" height=\"258\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"413\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Rule oversight</text><text x=\"90\" y=\"468\" fill=\"#fff\" font-size=\"24\">Key: OIG. Text: OCR has</text><text x=\"90\" y=\"504\" fill=\"#fff\" font-size=\"24\">oversight; OIG enforces and</text><text x=\"90\" y=\"540\" fill=\"#fff\" font-size=\"24\">publishes compliance tips.</text><rect x=\"562\" y=\"363\" width=\"488\" height=\"258\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"413\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Protecting court data</text><text x=\"602\" y=\"468\" fill=\"#fff\" font-size=\"24\">Key: spoliation. Text:</text><text x=\"602\" y=\"504\" fill=\"#fff\" font-size=\"24\">spoliation is the</text><text x=\"602\" y=\"540\" fill=\"#fff\" font-size=\"24\">destruction; protecting is</text><text x=\"602\" y=\"576\" fill=\"#fff\" font-size=\"24\">forensics.</text><rect x=\"50\" y=\"645\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"695\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Software that denies</text><text x=\"90\" y=\"750\" fill=\"#fff\" font-size=\"24\">Key: denial of service.</text><text x=\"90\" y=\"786\" fill=\"#fff\" font-size=\"24\">Text: ransomware prohibits</text><text x=\"90\" y=\"822\" fill=\"#fff\" font-size=\"24\">access to systems.</text><rect x=\"562\" y=\"645\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"695\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">First forensic step</text><text x=\"602\" y=\"750\" fill=\"#fff\" font-size=\"24\">Key: copy the hard drive.</text><text x=\"602\" y=\"786\" fill=\"#fff\" font-size=\"24\">Text: isolate the media</text><text x=\"602\" y=\"822\" fill=\"#fff\" font-size=\"24\">first, then copy.</text></svg>",
@@ -9122,8 +9122,8 @@ window.HITT_1211_BOOK = {
     },
     {
       "type": "concept",
-      "title": "Ch 12: HIPAA & Administrative Simplification",
-      "content": "**HIPAA 1996** — the Health Insurance Portability and Accountability Act of 1996. **Title II (Fraud and Abuse / Administrative Simplification)** is the part this chapter builds on. My sources describe HIPAA through Title II, so **I could not confirm the book's exact wording** for an overall definition of HIPAA 1996.\n\n**Administrative simplification** — exists to **improve the efficiency and effectiveness of healthcare business processes**, such as claims submission, by standardizing **electronic data interchange (EDI)**: the transfer of data from one point to another without human intervention.\n\n**Transaction and Code Sets Rule**\n• **Code set** — a set of codes used to encode data elements. HIPAA-mandated code sets: **ICD-10-CM, ICD-10-PCS, CPT-4, HCPCS, CDT-2, and NDC**.\n• **DSMOs** — the **six** organizations HHS assigned to develop and maintain the Transaction and Code Sets standards: **ASC X12**, the **Dental Content Committee of the ADA**, **HL7**, **NCPDP**, **NUBC**, and **NUCC**.\n\n**Patient right** — HIPAA gives patients the right to **access** their health record (inspect, copy, receive a copy). Amendment is only a right to request one.\n\n**Information blocking** (21st Century Cures Act, 2016) — anything that interferes with the sharing of electronic health information. Those subject to it are called **actors** (healthcare professionals, health IT vendors, HIE organizations, and health information networks), and there are eight exceptions. The book's example: an EHR that cannot print the health record.\n\n**Retention** — policies and procedures must be kept **six years** from the date last in effect.",
+      "title": "Ch 12: HIPAA (Health Insurance Portability and Accountability Act) & Administrative Simplification",
+      "content": "**HIPAA 1996** — the Health Insurance Portability and Accountability Act of 1996. **Title II (Fraud and Abuse / Administrative Simplification)** is the part this chapter builds on. My sources describe HIPAA through Title II, so **I could not confirm the book's exact wording** for an overall definition of HIPAA 1996.\n\n**Administrative simplification** — exists to **improve the efficiency and effectiveness of healthcare business processes**, such as claims submission, by standardizing **electronic data interchange (EDI)**: the transfer of data from one point to another without human intervention.\n\n**Transaction and Code Sets Rule**\n• **Code set** — a set of codes used to encode data elements. HIPAA-mandated code sets: **ICD-10-CM (International Classification of Diseases, 10th Revision, Clinical Modification), ICD-10-PCS (International Classification of Diseases, 10th Revision, Procedure Coding System), CPT-4 (Current Procedural Terminology, 4th edition), HCPCS (Healthcare Common Procedure Coding System), CDT-2 (Code on Dental Procedures and Nomenclature), and NDC (National Drug Code)**.\n• **DSMOs (designated standard maintenance organizations)** — the **six** organizations HHS (US Department of Health and Human Services) assigned to develop and maintain the Transaction and Code Sets standards: **ASC (Accredited Standards Committee) X12**, the **Dental Content Committee of the ADA (American Dental Association)**, **HL7 (Health Level Seven)**, **NCPDP (National Council for Prescription Drug Programs)**, **NUBC (National Uniform Billing Committee)**, and **NUCC (National Uniform Claim Committee)**.\n\n**Patient right** — HIPAA gives patients the right to **access** their health record (inspect, copy, receive a copy). Amendment is only a right to request one.\n\n**Information blocking** (21st Century Cures Act, 2016) — anything that interferes with the sharing of electronic health information. Those subject to it are called **actors** (healthcare professionals, health IT vendors, HIE (health information exchange) organizations, and health information networks), and there are eight exceptions. The book's example: an EHR (electronic health record) that cannot print the health record.\n\n**Retention** — policies and procedures must be kept **six years** from the date last in effect.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Admin Simplification</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">HIPAA 1996, Title II</text><rect x=\"50\" y=\"363\" width=\"488\" height=\"258\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"413\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Purpose</text><text x=\"90\" y=\"468\" fill=\"#fff\" font-size=\"24\">Improve efficiency and</text><text x=\"90\" y=\"504\" fill=\"#fff\" font-size=\"24\">effectiveness of business</text><text x=\"90\" y=\"540\" fill=\"#fff\" font-size=\"24\">processes such as claims</text><text x=\"90\" y=\"576\" fill=\"#fff\" font-size=\"24\">submission</text><rect x=\"562\" y=\"363\" width=\"488\" height=\"258\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"413\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">EDI</text><text x=\"602\" y=\"468\" fill=\"#fff\" font-size=\"24\">Transfer of data from one</text><text x=\"602\" y=\"504\" fill=\"#fff\" font-size=\"24\">point to another without</text><text x=\"602\" y=\"540\" fill=\"#fff\" font-size=\"24\">human intervention</text><rect x=\"50\" y=\"645\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"695\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Code sets</text><text x=\"90\" y=\"750\" fill=\"#fff\" font-size=\"24\">ICD-10-CM, ICD-10-PCS,</text><text x=\"90\" y=\"786\" fill=\"#fff\" font-size=\"24\">CPT-4, HCPCS, CDT-2, NDC</text><rect x=\"562\" y=\"645\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"695\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Six DSMOs</text><text x=\"602\" y=\"750\" fill=\"#fff\" font-size=\"24\">ASC X12, ADA Dental Content</text><text x=\"602\" y=\"786\" fill=\"#fff\" font-size=\"24\">Committee, HL7, NCPDP,</text><text x=\"602\" y=\"822\" fill=\"#fff\" font-size=\"24\">NUBC, NUCC</text></svg>",
@@ -9133,7 +9133,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 12: Covered Entities & Business Associates",
-      "content": "**Covered entity (CE)** — an organization subject to HIPAA. There are **three** kinds:\n• **Health plan** — pays for the healthcare provided to the individuals covered under the plan (medical, dental, vision).\n• **Healthcare clearinghouse** — processes billing data.\n• **Healthcare provider** — one that transmits health information **electronically** for a covered transaction.\n\n**Business associate (BA)** — an **outside** entity handling PHI on the CE's behalf. **Examples:** contract coders, transcription services, and billing services. BAs need a business associate agreement and are **liable under the Privacy and Security Rules just like a CE**.\n\n**Business associate agreement (BAA)** — the agreement between the CE and the business associate assuring the BA will **protect the ePHI** and **notify the CE of any breach**. It should let the CE **terminate the contract** if the BA fails to do so. The required elements are listed in the book's Table 12.3.\n\n**Scalable** — the concept that lets CEs consider their **size, complexity, and capabilities** when developing their compliance strategy. A solo practitioner and a 500-bed hospital must both comply, but not with identical solutions.\n\n**Exam tip:** the word **outside** is your clue for a business associate: a separate company doing work for the CE that involves its PHI.",
+      "content": "**Covered entity (CE)** — an organization subject to HIPAA (Health Insurance Portability and Accountability Act). There are **three** kinds:\n• **Health plan** — pays for the healthcare provided to the individuals covered under the plan (medical, dental, vision).\n• **Healthcare clearinghouse** — processes billing data.\n• **Healthcare provider** — one that transmits health information **electronically** for a covered transaction.\n\n**Business associate (BA)** — an **outside** entity handling PHI (protected health information) on the CE's behalf. **Examples:** contract coders, transcription services, and billing services. BAs need a business associate agreement and are **liable under the Privacy and Security Rules just like a CE**.\n\n**Business associate agreement (BAA)** — the agreement between the CE and the business associate assuring the BA will **protect the ePHI (electronic protected health information)** and **notify the CE of any breach**. It should let the CE **terminate the contract** if the BA fails to do so. The required elements are listed in the book's Table 12.3.\n\n**Scalable** — the concept that lets CEs consider their **size, complexity, and capabilities** when developing their compliance strategy. A solo practitioner and a 500-bed hospital must both comply, but not with identical solutions.\n\n**Exam tip:** the word **outside** is your clue for a business associate: a separate company doing work for the CE that involves its PHI.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Who Must Comply?</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Covered entities and business associates</text><rect x=\"50\" y=\"258\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"308\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Health plan</text><text x=\"90\" y=\"363\" fill=\"#fff\" font-size=\"24\">Pays for the care of</text><text x=\"90\" y=\"399\" fill=\"#fff\" font-size=\"24\">individuals covered under</text><text x=\"90\" y=\"435\" fill=\"#fff\" font-size=\"24\">the plan</text><rect x=\"562\" y=\"258\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"308\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Clearinghouse</text><text x=\"602\" y=\"363\" fill=\"#fff\" font-size=\"24\">Processes billing data</text><rect x=\"50\" y=\"504\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"554\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Healthcare provider</text><text x=\"90\" y=\"609\" fill=\"#fff\" font-size=\"24\">Transmits health</text><text x=\"90\" y=\"645\" fill=\"#fff\" font-size=\"24\">information electronically</text><text x=\"90\" y=\"681\" fill=\"#fff\" font-size=\"24\">for a covered transaction</text><rect x=\"562\" y=\"504\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"554\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Business associate</text><text x=\"602\" y=\"609\" fill=\"#fff\" font-size=\"24\">Outside entity handling PHI</text><text x=\"602\" y=\"645\" fill=\"#fff\" font-size=\"24\">for a CE: contract coders,</text><text x=\"602\" y=\"681\" fill=\"#fff\" font-size=\"24\">transcription, billing</text><rect x=\"50\" y=\"750\" width=\"1000\" height=\"222\" rx=\"20\" fill=\"rgba(59,130,246,0.15)\" stroke=\"#3b82f6\" stroke-width=\"3\"/><text x=\"90\" y=\"800\" fill=\"#3b82f6\" font-size=\"28\" font-weight=\"bold\">Business associate agreement (BAA)</text><text x=\"90\" y=\"855\" fill=\"#fff\" font-size=\"24\">The BA promises to protect the ePHI and notify the CE of any</text><text x=\"90\" y=\"891\" fill=\"#fff\" font-size=\"24\">breach; it lets the CE terminate the contract if the BA</text><text x=\"90\" y=\"927\" fill=\"#fff\" font-size=\"24\">fails.</text></svg>",
@@ -9143,7 +9143,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 12: e-PHI & the Security Rule",
-      "content": "**PHI** — individually identifiable health information transmitted or maintained in any form or format by an organization subject to HIPAA.\n**Electronic protected health information (e-PHI)** — PHI in electronic form.\n\n**Security Rule** — defines the **minimum** a CE must do to protect ePHI. It applies **only to ePHI**; PHI in other media (paper, oral communication, microfilm) falls under the Privacy Rule instead. Voicemail, fax, and copy machines (unless the copy machine stores data) are **not** ePHI.\n\n**Three states of data**\n• **Data at rest** — stored on electronic media such as a hard drive.\n• **Data in motion** — moving from point A to point B.\n• **Data in use** — being accessed for review, updates, or other purposes.\n\n**Required vs. addressable standards**\n• **Required** — must be implemented by all CEs.\n• **Addressable** — the CE evaluates whether the standard is reasonable and appropriate. If it is not adopted, the CE must **document why** and implement an **equivalent** measure. Addressable does **not** mean optional. **Encryption is addressable.**\n\n**Integrity** — ensuring that data are not altered, either during transmission across a network or during storage, by an unauthorized individual. It is the security principle that protects data from inappropriate modification or corruption.\n\nThe rule is organized into **three safeguard families**: **administrative**, **physical**, and **technical** (next cards).",
+      "content": "**PHI** — individually identifiable health information transmitted or maintained in any form or format by an organization subject to HIPAA (Health Insurance Portability and Accountability Act).\n**Electronic protected health information (e-PHI)** — PHI in electronic form.\n\n**Security Rule** — defines the **minimum** a CE (covered entity) must do to protect ePHI. It applies **only to ePHI**; PHI in other media (paper, oral communication, microfilm) falls under the Privacy Rule instead. Voicemail, fax, and copy machines (unless the copy machine stores data) are **not** ePHI.\n\n**Three states of data**\n• **Data at rest** — stored on electronic media such as a hard drive.\n• **Data in motion** — moving from point A to point B.\n• **Data in use** — being accessed for review, updates, or other purposes.\n\n**Required vs. addressable standards**\n• **Required** — must be implemented by all CEs.\n• **Addressable** — the CE evaluates whether the standard is reasonable and appropriate. If it is not adopted, the CE must **document why** and implement an **equivalent** measure. Addressable does **not** mean optional. **Encryption is addressable.**\n\n**Integrity** — ensuring that data are not altered, either during transmission across a network or during storage, by an unauthorized individual. It is the security principle that protects data from inappropriate modification or corruption.\n\nThe rule is organized into **three safeguard families**: **administrative**, **physical**, and **technical** (next cards).",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Three States of Data</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">All three must be protected</text><rect x=\"50\" y=\"417\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"467\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">At rest</text><text x=\"90\" y=\"522\" fill=\"#fff\" font-size=\"24\">Stored on electronic media</text><text x=\"90\" y=\"558\" fill=\"#fff\" font-size=\"24\">such as a hard drive</text><rect x=\"562\" y=\"417\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"467\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">In motion</text><text x=\"602\" y=\"522\" fill=\"#fff\" font-size=\"24\">Moving from point A to</text><text x=\"602\" y=\"558\" fill=\"#fff\" font-size=\"24\">point B</text><rect x=\"50\" y=\"627\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"677\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">In use</text><text x=\"90\" y=\"732\" fill=\"#fff\" font-size=\"24\">Being accessed for review,</text><text x=\"90\" y=\"768\" fill=\"#fff\" font-size=\"24\">updates, or other purposes</text><rect x=\"562\" y=\"627\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"677\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Not ePHI</text><text x=\"602\" y=\"732\" fill=\"#fff\" font-size=\"24\">Paper, oral, microfilm,</text><text x=\"602\" y=\"768\" fill=\"#fff\" font-size=\"24\">voicemail, fax</text></svg>",
@@ -9153,7 +9153,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 12: Administrative Safeguards",
-      "content": "**Administrative safeguards** — the **people-focused** standards: policies, training, workforce clearance, activity review, and the assignment of an individual responsible for security. (The guide says administrative standards; the book's Table 12.1 lists them as administrative safeguard standards.)\n\n**Key administrative standards**\n• **Risk analysis** — identifies threats and vulnerabilities and estimates the potential costs of security breaches versus the cost of safeguards to prevent them.\n• **Information system activity review** — CEs are **required** to conduct it; it monitors for the inappropriate use or disclosure of ePHI.\n• **Information access management** — establishing the process (the policies) for **determining what employees will have access to**.\n• **Workforce clearance procedure** — then ensures each member's level of access is appropriate.\n• **Termination process** — eliminates access when employment ends through resignation or firing. If the last shift ends at 5:00 p.m., access is cancelled at or before 5:00 p.m. Access is also reviewed when a person's role changes.\n• **Security awareness and training** — ongoing, and provided whenever policies, procedures, or security areas change; many workforce members need extra training for their job functions.\n• **Penalties** — HIPAA does not require specific employee penalties; the CE decides how breaches and other violations are handled.\n\n**Exam tip:** emergency access procedure, access controls, and audit controls are **technical** safeguards, not administrative.",
+      "content": "**Administrative safeguards** — the **people-focused** standards: policies, training, workforce clearance, activity review, and the assignment of an individual responsible for security. (The guide says administrative standards; the book's Table 12.1 lists them as administrative safeguard standards.)\n\n**Key administrative standards**\n• **Risk analysis** — identifies threats and vulnerabilities and estimates the potential costs of security breaches versus the cost of safeguards to prevent them.\n• **Information system activity review** — CEs (covered entitys) are **required** to conduct it; it monitors for the inappropriate use or disclosure of ePHI (electronic protected health information).\n• **Information access management** — establishing the process (the policies) for **determining what employees will have access to**.\n• **Workforce clearance procedure** — then ensures each member's level of access is appropriate.\n• **Termination process** — eliminates access when employment ends through resignation or firing. If the last shift ends at 5:00 p.m., access is cancelled at or before 5:00 p.m. Access is also reviewed when a person's role changes.\n• **Security awareness and training** — ongoing, and provided whenever policies, procedures, or security areas change; many workforce members need extra training for their job functions.\n• **Penalties** — HIPAA (Health Insurance Portability and Accountability Act) does not require specific employee penalties; the CE decides how breaches and other violations are handled.\n\n**Exam tip:** emergency access procedure, access controls, and audit controls are **technical** safeguards, not administrative.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Administrative Safeguards</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">People-focused standards</text><rect x=\"50\" y=\"240\" width=\"488\" height=\"258\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"290\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Access management</text><text x=\"90\" y=\"345\" fill=\"#fff\" font-size=\"24\">Information access</text><text x=\"90\" y=\"381\" fill=\"#fff\" font-size=\"24\">management: decide what</text><text x=\"90\" y=\"417\" fill=\"#fff\" font-size=\"24\">employees will have access</text><text x=\"90\" y=\"453\" fill=\"#fff\" font-size=\"24\">to</text><rect x=\"562\" y=\"240\" width=\"488\" height=\"258\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"290\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Workforce clearance</text><text x=\"602\" y=\"345\" fill=\"#fff\" font-size=\"24\">Ensures each member's level</text><text x=\"602\" y=\"381\" fill=\"#fff\" font-size=\"24\">of access is appropriate</text><rect x=\"50\" y=\"522\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Termination process</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">Ends access when employment</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">ends, by the last shift</text><rect x=\"562\" y=\"522\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"572\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Activity review</text><text x=\"602\" y=\"627\" fill=\"#fff\" font-size=\"24\">Required: monitors for</text><text x=\"602\" y=\"663\" fill=\"#fff\" font-size=\"24\">inappropriate use or</text><text x=\"602\" y=\"699\" fill=\"#fff\" font-size=\"24\">disclosure of ePHI</text><rect x=\"50\" y=\"768\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(59,130,246,0.15)\" stroke=\"#3b82f6\" stroke-width=\"3\"/><text x=\"90\" y=\"818\" fill=\"#3b82f6\" font-size=\"28\" font-weight=\"bold\">Training</text><text x=\"90\" y=\"873\" fill=\"#fff\" font-size=\"24\">Security awareness and</text><text x=\"90\" y=\"909\" fill=\"#fff\" font-size=\"24\">training, ongoing</text><rect x=\"562\" y=\"768\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(236,72,153,0.1)\" stroke=\"#ec4899\" stroke-width=\"3\"/><text x=\"602\" y=\"818\" fill=\"#ec4899\" font-size=\"28\" font-weight=\"bold\">Not administrative</text><text x=\"602\" y=\"873\" fill=\"#fff\" font-size=\"24\">Access controls, audit</text><text x=\"602\" y=\"909\" fill=\"#fff\" font-size=\"24\">controls, emergency access</text><text x=\"602\" y=\"945\" fill=\"#fff\" font-size=\"24\">are technical</text></svg>",
@@ -9163,7 +9163,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 12: Physical Safeguards & Devices",
-      "content": "**Physical safeguards** — physical measures protecting systems, buildings, and equipment: facility access controls, workstation security, and media disposal. HIPAA mandates that physical access to electronic information systems is limited to authorized staff.\n\n• **Facility access controls** — data center access by **card keys** (a plastic card with a magnetic strip), access codes, or other methods. Visitors such as vendors and technicians sign in and are escorted; being on the workforce does not automatically authorize someone to be in the data center.\n• **Media disposal** — deleting ePHI does **not** make it inaccessible, because utilities can undelete files. **Degaussing** applies a magnetic field to the media to render the data useless. It is **not reversible** and does **not work on solid state drives**.\n• **Physical breach** — someone gains access to the hardware so the data can be stolen, such as stealing a computer with PHI on it.\n\n**Medical device** (the guide says biomedical device) — an instrument, apparatus, machine, or implant used for a medical purpose, such as **pacemakers and fetal monitors**. They are part of the **Internet of Medical Things (IoMT)** and are a security risk because they often **lack antivirus software and encryption**.\n\n**Bring your own device (BYOD)** — providers using their **personal** tablet or phone to access ePHI. If allowed, there must be policies and procedures such as **encryption** and **remote wipe** (which deletes data from a lost or stolen mobile device). Staff using mobile devices are trained on physical security, logging off, and related responsibilities. (The BYOD questions are in **Chapter 11**.)",
+      "content": "**Physical safeguards** — physical measures protecting systems, buildings, and equipment: facility access controls, workstation security, and media disposal. HIPAA (Health Insurance Portability and Accountability Act) mandates that physical access to electronic information systems is limited to authorized staff.\n\n• **Facility access controls** — data center access by **card keys** (a plastic card with a magnetic strip), access codes, or other methods. Visitors such as vendors and technicians sign in and are escorted; being on the workforce does not automatically authorize someone to be in the data center.\n• **Media disposal** — deleting ePHI (electronic protected health information) does **not** make it inaccessible, because utilities can undelete files. **Degaussing** applies a magnetic field to the media to render the data useless. It is **not reversible** and does **not work on solid state drives**.\n• **Physical breach** — someone gains access to the hardware so the data can be stolen, such as stealing a computer with PHI (protected health information) on it.\n\n**Medical device** (the guide says biomedical device) — an instrument, apparatus, machine, or implant used for a medical purpose, such as **pacemakers and fetal monitors**. They are part of the **Internet of Medical Things (IoMT)** and are a security risk because they often **lack antivirus software and encryption**.\n\n**Bring your own device (BYOD)** — providers using their **personal** tablet or phone to access ePHI. If allowed, there must be policies and procedures such as **encryption** and **remote wipe** (which deletes data from a lost or stolen mobile device). Staff using mobile devices are trained on physical security, logging off, and related responsibilities. (The BYOD questions are in **Chapter 11**.)",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Physical Safeguards</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Protecting systems, buildings, equipment</text><rect x=\"50\" y=\"381\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"431\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Card key</text><text x=\"90\" y=\"486\" fill=\"#fff\" font-size=\"24\">Plastic card with a</text><text x=\"90\" y=\"522\" fill=\"#fff\" font-size=\"24\">magnetic strip that opens</text><text x=\"90\" y=\"558\" fill=\"#fff\" font-size=\"24\">restricted areas</text><rect x=\"562\" y=\"381\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"431\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Degaussing</text><text x=\"602\" y=\"486\" fill=\"#fff\" font-size=\"24\">Magnetic field makes media</text><text x=\"602\" y=\"522\" fill=\"#fff\" font-size=\"24\">data useless; not</text><text x=\"602\" y=\"558\" fill=\"#fff\" font-size=\"24\">reversible; fails on SSDs</text><rect x=\"50\" y=\"627\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"677\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Medical device</text><text x=\"90\" y=\"732\" fill=\"#fff\" font-size=\"24\">Pacemakers, fetal monitors:</text><text x=\"90\" y=\"768\" fill=\"#fff\" font-size=\"24\">IoMT; often no antivirus or</text><text x=\"90\" y=\"804\" fill=\"#fff\" font-size=\"24\">encryption</text><rect x=\"562\" y=\"627\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"677\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">BYOD</text><text x=\"602\" y=\"732\" fill=\"#fff\" font-size=\"24\">Personal phone or tablet</text><text x=\"602\" y=\"768\" fill=\"#fff\" font-size=\"24\">for ePHI: needs encryption</text><text x=\"602\" y=\"804\" fill=\"#fff\" font-size=\"24\">and remote wipe</text></svg>",
@@ -9175,23 +9175,26 @@ window.HITT_1211_BOOK = {
       "question": "A clinic faxes a patient's lab results to a specialist. According to the textbook, which statement about the fax is true?",
       "options": [
         {
-          "text": "A fax is considered to be ePHI",
-          "correct": false
+          "text": "A fax is considered to be ePHI (electronic protected health information)",
+          "correct": false,
+          "why": "A fax is not ePHI. The Security Rule says fax, voicemail and copy machines (unless they store data) are not electronic protected health information."
         },
         {
-          "text": "A fax is not ePHI",
+          "text": "A fax is not ePHI (electronic protected health information)",
           "correct": true
         },
         {
-          "text": "Faxing is prohibited by HIPAA",
-          "correct": false
+          "text": "Faxing is prohibited by HIPAA (Health Insurance Portability and Accountability Act)",
+          "correct": false,
+          "why": "HIPAA does not ban faxing. It only says how PHI must be protected."
         },
         {
-          "text": "The use of a fax machine is mandated by HIPAA",
-          "correct": false
+          "text": "The use of a fax machine is mandated by HIPAA (Health Insurance Portability and Accountability Act)",
+          "correct": false,
+          "why": "HIPAA does not require any certain machine. The Security Rule is technology neutral."
         }
       ],
-      "explanation": "**A fax is not ePHI.** The Security Rule applies **only to electronic** PHI. It does not apply to PHI in other media such as paper, oral communication, and microfilm, and the book specifically says voicemail, fax, and copy machines (unless the copy machine stores data) are not considered ePHI. The tempting wrong answer is \"a fax is ePHI\" because it travels electronically over a line, but the book places it outside the Security Rule. HIPAA neither prohibits nor mandates faxing.",
+      "explanation": "**A fax is not ePHI (electronic protected health information).** The Security Rule applies **only to electronic** PHI (protected health information). It does not apply to PHI in other media such as paper, oral communication, and microfilm, and the book specifically says voicemail, fax, and copy machines (unless the copy machine stores data) are not considered ePHI. The tempting wrong answer is \"a fax is ePHI\" because it travels electronically over a line, but the book places it outside the Security Rule. HIPAA (Health Insurance Portability and Accountability Act) neither prohibits nor mandates faxing.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">KNOWLEDGE CHECK</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">HITT 1211 Final Exam</text><rect x=\"50\" y=\"522\" width=\"1000\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">ePHI and the Security Rule</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">Recall which media the Security Rule covers and which it</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">leaves out.</text></svg>",
@@ -9200,15 +9203,17 @@ window.HITT_1211_BOOK = {
     },
     {
       "type": "quiz",
-      "question": "One of the purposes of HIPAA Title II: Fraud and Abuse / Administrative Simplification is to ___.",
+      "question": "One of the purposes of HIPAA (Health Insurance Portability and Accountability Act) Title II: Fraud and Abuse / Administrative Simplification is to ___.",
       "options": [
         {
           "text": "Prevent security incidents from ever occurring in a healthcare organization",
-          "correct": false
+          "correct": false,
+          "why": "No law can stop every incident. Administrative simplification is about standardizing electronic data interchange, not preventing all incidents."
         },
         {
           "text": "Create socialized medicine in the US",
-          "correct": false
+          "correct": false,
+          "why": "HIPAA did not create socialized medicine. It sets rules for health information."
         },
         {
           "text": "Improve efficiency and effectiveness of healthcare business processes",
@@ -9216,10 +9221,11 @@ window.HITT_1211_BOOK = {
         },
         {
           "text": "Establish a prospective payment system",
-          "correct": false
+          "correct": false,
+          "why": "The prospective payment system is a Medicare payment method, not a goal of HIPAA Title II."
         }
       ],
-      "explanation": "**Improve efficiency and effectiveness of healthcare business processes.** Administrative simplification standardizes electronic data interchange so business processes such as **claims submission** run more efficiently. \"Prevent security incidents from ever occurring\" is tempting, but no rule can promise that; the Security Rule defines only the **minimum** a CE must do to protect ePHI. HIPAA did not create socialized medicine, and it did not establish a prospective payment system.",
+      "explanation": "**Improve efficiency and effectiveness of healthcare business processes.** Administrative simplification standardizes electronic data interchange so business processes such as **claims submission** run more efficiently. \"Prevent security incidents from ever occurring\" is tempting, but no rule can promise that; the Security Rule defines only the **minimum** a CE (covered entity) must do to protect ePHI (electronic protected health information). HIPAA did not create socialized medicine, and it did not establish a prospective payment system.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">KNOWLEDGE CHECK</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">HITT 1211 Final Exam</text><rect x=\"50\" y=\"522\" width=\"1000\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Administrative simplification</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">Think about what standardizing EDI does for claims and other</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">business processes.</text></svg>",
@@ -9232,7 +9238,8 @@ window.HITT_1211_BOOK = {
       "options": [
         {
           "text": "Technology neutral",
-          "correct": false
+          "correct": false,
+          "why": "Technology neutral means HIPAA (Health Insurance Portability and Accountability Act) says what to protect but not which product to use. It does not deal with the size of the organization."
         },
         {
           "text": "Scalable",
@@ -9240,14 +9247,16 @@ window.HITT_1211_BOOK = {
         },
         {
           "text": "Business associate",
-          "correct": false
+          "correct": false,
+          "why": "A business associate is an outside company that handles PHI (protected health information) for a covered entity. It has nothing to do with size."
         },
         {
           "text": "Covered entity",
-          "correct": false
+          "correct": false,
+          "why": "A covered entity is who must follow HIPAA. Both the doctor and the hospital are covered entities, so it does not explain the size difference."
         }
       ],
-      "explanation": "**Scalable.** The Security Rule lets CEs consider their **size, complexity, and capabilities** when developing their compliance strategy, so a solo practice and a large hospital can meet the same standards in different ways. \"Technology neutral\" is the tempting distractor because it also sounds flexible, but scalable is the book's answer for size and resources. Dr. Smith and Hospital X are both covered entities, but that term names who must comply, not how they adjust for size.",
+      "explanation": "**Scalable.** The Security Rule lets CEs (covered entitys) consider their **size, complexity, and capabilities** when developing their compliance strategy, so a solo practice and a large hospital can meet the same standards in different ways. \"Technology neutral\" is the tempting distractor because it also sounds flexible, but scalable is the book's answer for size and resources. Dr. Smith and Hospital X are both covered entities, but that term names who must comply, not how they adjust for size.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">KNOWLEDGE CHECK</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">HITT 1211 Final Exam</text><rect x=\"50\" y=\"522\" width=\"1000\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Size and resources</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">One rule, very different organizations: what lets each fit</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">the rule to itself?</text></svg>",
@@ -9260,11 +9269,13 @@ window.HITT_1211_BOOK = {
       "options": [
         {
           "text": "Emergency access procedure",
-          "correct": false
+          "correct": false,
+          "why": "Emergency access procedure is part of access control, which is a technical safeguard."
         },
         {
           "text": "Access controls",
-          "correct": false
+          "correct": false,
+          "why": "Access controls are a technical safeguard."
         },
         {
           "text": "Security awareness and training",
@@ -9272,7 +9283,8 @@ window.HITT_1211_BOOK = {
         },
         {
           "text": "Audit controls",
-          "correct": false
+          "correct": false,
+          "why": "Audit controls are a technical safeguard."
         }
       ],
       "explanation": "**Security awareness and training.** Administrative safeguards are the **people-focused** standards: policies, training, workforce clearance, information system activity review, and assigning someone responsible for security. The book's Table 12.1 lists security awareness and training as an administrative standard. The other three options are all **technical** safeguards. Emergency access procedure is the most tempting because it sounds like a policy, but it is the technical \"break the glass\" access that must be recorded and audited.",
@@ -9285,7 +9297,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 12: Access Controls & Authentication",
-      "content": "**Access controls** — a computer software program designed to **prevent unauthorized use** of an information resource. CEs must define in their policies who can **view, create, and modify** data in a system containing ePHI, then use access controls to grant or limit those rights.\n\n**Three kinds of authentication**\n• **User-based** — functions and data are based on the **individual** user's needs, not the job title (each coder has their own access).\n• **Role-based** — functions and data are based on the user's **role**.\n• **Context-based** — limits access by identity and role **and by the location and time** of access. Book example: a quality-management nurse who picks up nursing-unit shifts gets different functionality depending on how she logs in.\n\n**Factors**\n• **One-factor** — one level of access control, such as a username and password.\n• **Two-factor** — two of: something you **know**, something you **have**, something you **are**. Password + biometrics = two-factor.\n• **Token** — a physical device given to an authorized user to aid authentication. Smart cards and telephone callback are other methods.\n• **Biometric identifiers** — based on a physical characteristic (fingerprints, retina scans), so something you **are**; used to access secure areas such as the data center or an information system.\n\n**CAPTCHA** — used along with usernames and passwords to **prevent computerized attempts to break into a system**: pick out images, check a box, or type a word shown in wavy fonts. It also protects against **bots**.\n**Single sign-on** — log in once and move between applications; helps users who cannot remember many passwords.\n**Emergency access procedure** — \"break the glass\" access during an emergency; it must record **who** used it and **why**, and it is audited.\n\nNever use social security numbers for user identification (identity theft).",
+      "content": "**Access controls** — a computer software program designed to **prevent unauthorized use** of an information resource. CEs (covered entitys) must define in their policies who can **view, create, and modify** data in a system containing ePHI (electronic protected health information), then use access controls to grant or limit those rights.\n\n**Three kinds of authentication**\n• **User-based** — functions and data are based on the **individual** user's needs, not the job title (each coder has their own access).\n• **Role-based** — functions and data are based on the user's **role**.\n• **Context-based** — limits access by identity and role **and by the location and time** of access. Book example: a quality-management nurse who picks up nursing-unit shifts gets different functionality depending on how she logs in.\n\n**Factors**\n• **One-factor** — one level of access control, such as a username and password.\n• **Two-factor** — two of: something you **know**, something you **have**, something you **are**. Password + biometrics = two-factor.\n• **Token** — a physical device given to an authorized user to aid authentication. Smart cards and telephone callback are other methods.\n• **Biometric identifiers** — based on a physical characteristic (fingerprints, retina scans), so something you **are**; used to access secure areas such as the data center or an information system.\n\n**CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart)** — used along with usernames and passwords to **prevent computerized attempts to break into a system**: pick out images, check a box, or type a word shown in wavy fonts. It also protects against **bots**.\n**Single sign-on** — log in once and move between applications; helps users who cannot remember many passwords.\n**Emergency access procedure** — \"break the glass\" access during an emergency; it must record **who** used it and **why**, and it is audited.\n\nNever use social security numbers for user identification (identity theft).",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Who Gets In?</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Authentication types and factors</text><rect x=\"50\" y=\"312\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"362\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">User-based</text><text x=\"90\" y=\"417\" fill=\"#fff\" font-size=\"24\">Access fits the individual</text><text x=\"90\" y=\"453\" fill=\"#fff\" font-size=\"24\">user, not the job title</text><rect x=\"562\" y=\"312\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"362\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Role-based</text><text x=\"602\" y=\"417\" fill=\"#fff\" font-size=\"24\">Access fits the user's role</text><rect x=\"50\" y=\"522\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Context-based</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">Identity and role PLUS the</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">location and time of access</text><rect x=\"562\" y=\"522\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"572\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Two-factor</text><text x=\"602\" y=\"627\" fill=\"#fff\" font-size=\"24\">Two of: something you know,</text><text x=\"602\" y=\"663\" fill=\"#fff\" font-size=\"24\">have, or are</text><rect x=\"50\" y=\"732\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(59,130,246,0.15)\" stroke=\"#3b82f6\" stroke-width=\"3\"/><text x=\"90\" y=\"782\" fill=\"#3b82f6\" font-size=\"28\" font-weight=\"bold\">CAPTCHA</text><text x=\"90\" y=\"837\" fill=\"#fff\" font-size=\"24\">Blocks computerized</text><text x=\"90\" y=\"873\" fill=\"#fff\" font-size=\"24\">break-in attempts and bots</text><rect x=\"562\" y=\"732\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(236,72,153,0.1)\" stroke=\"#ec4899\" stroke-width=\"3\"/><text x=\"602\" y=\"782\" fill=\"#ec4899\" font-size=\"28\" font-weight=\"bold\">Break the glass</text><text x=\"602\" y=\"837\" fill=\"#fff\" font-size=\"24\">Emergency access: records</text><text x=\"602\" y=\"873\" fill=\"#fff\" font-size=\"24\">who and why; audited</text></svg>",
@@ -9305,7 +9317,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 12: Encryption & Network Security",
-      "content": "**Encryption** — encoding data; it protects data **at rest, in motion, and in use**. Encryption is an **addressable** standard.\n• **Symmetric** — one secret key: the sending computer scrambles the message and the receiving computer uses the **same** key to revert it.\n• **Asymmetric** (public key infrastructure) — **two keys**: a private key to convert the data and a public key to read it.\n\n**Network security** — uses technology to protect the data transmitted across the network, including firewalls and encryption. HIPAA mandates it.\n• **Firewall** — a computer system or combination of systems that provides a security barrier or supports an access control policy between two networks, or between a network and any other traffic outside it: the gatekeeper between a public and a private network (packet filtering). Chapter 1 defined a firewall as what controls data entering and leaving the network.\n• **Intrusion detection system (IDS)** — monitors and **notifies** staff of an intrusion. It does not stop it.\n• **Intrusion prevention system (IPS)** — monitors networks for possible malware threats, notifies, **and takes steps to stop** the threat.\n• **Data loss prevention (DLP)** — tools preventing data from leaving the organization improperly. When a breach of policy is identified, the software notifies the organization and acts to prevent the unauthorized sharing.\n• **Virtual private network (VPN)** — an encrypted tunnel through the internet, so two facilities can share ePHI securely over a public network.\n• **Penetration testing** — a cybersecurity professional tries to locate and take advantage of vulnerabilities so they can be fixed before a hacker uses them.\n• **Redundancy** — duplication of data, hardware, cables, or other hardware components of the information system.",
+      "content": "**Encryption** — encoding data; it protects data **at rest, in motion, and in use**. Encryption is an **addressable** standard.\n• **Symmetric** — one secret key: the sending computer scrambles the message and the receiving computer uses the **same** key to revert it.\n• **Asymmetric** (public key infrastructure) — **two keys**: a private key to convert the data and a public key to read it.\n\n**Network security** — uses technology to protect the data transmitted across the network, including firewalls and encryption. HIPAA (Health Insurance Portability and Accountability Act) mandates it.\n• **Firewall** — a computer system or combination of systems that provides a security barrier or supports an access control policy between two networks, or between a network and any other traffic outside it: the gatekeeper between a public and a private network (packet filtering). Chapter 1 defined a firewall as what controls data entering and leaving the network.\n• **Intrusion detection system (IDS)** — monitors and **notifies** staff of an intrusion. It does not stop it.\n• **Intrusion prevention system (IPS)** — monitors networks for possible malware threats, notifies, **and takes steps to stop** the threat.\n• **Data loss prevention (DLP)** — tools preventing data from leaving the organization improperly. When a breach of policy is identified, the software notifies the organization and acts to prevent the unauthorized sharing.\n• **Virtual private network (VPN)** — an encrypted tunnel through the internet, so two facilities can share ePHI (electronic protected health information) securely over a public network.\n• **Penetration testing** — a cybersecurity professional tries to locate and take advantage of vulnerabilities so they can be fixed before a hacker uses them.\n• **Redundancy** — duplication of data, hardware, cables, or other hardware components of the information system.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Network Defenses</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Protecting data across the network</text><rect x=\"50\" y=\"276\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"326\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Firewall</text><text x=\"90\" y=\"381\" fill=\"#fff\" font-size=\"24\">Gatekeeper between a public</text><text x=\"90\" y=\"417\" fill=\"#fff\" font-size=\"24\">and a private network</text><rect x=\"562\" y=\"276\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"326\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">IDS vs. IPS</text><text x=\"602\" y=\"381\" fill=\"#fff\" font-size=\"24\">IDS only notifies; IPS</text><text x=\"602\" y=\"417\" fill=\"#fff\" font-size=\"24\">notifies and acts to stop</text><text x=\"602\" y=\"453\" fill=\"#fff\" font-size=\"24\">the threat</text><rect x=\"50\" y=\"522\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">DLP</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">Stops data leaving</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">improperly: at rest, in</text><text x=\"90\" y=\"699\" fill=\"#fff\" font-size=\"24\">motion, in use</text><rect x=\"562\" y=\"522\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"572\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">VPN</text><text x=\"602\" y=\"627\" fill=\"#fff\" font-size=\"24\">Encrypted tunnel through</text><text x=\"602\" y=\"663\" fill=\"#fff\" font-size=\"24\">the internet</text><rect x=\"50\" y=\"768\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(59,130,246,0.15)\" stroke=\"#3b82f6\" stroke-width=\"3\"/><text x=\"90\" y=\"818\" fill=\"#3b82f6\" font-size=\"28\" font-weight=\"bold\">Encryption</text><text x=\"90\" y=\"873\" fill=\"#fff\" font-size=\"24\">Symmetric: one shared key.</text><text x=\"90\" y=\"909\" fill=\"#fff\" font-size=\"24\">Asymmetric: two keys.</text><rect x=\"562\" y=\"768\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(236,72,153,0.1)\" stroke=\"#ec4899\" stroke-width=\"3\"/><text x=\"602\" y=\"818\" fill=\"#ec4899\" font-size=\"28\" font-weight=\"bold\">Penetration testing</text><text x=\"602\" y=\"873\" fill=\"#fff\" font-size=\"24\">An expert tries to break in</text><text x=\"602\" y=\"909\" fill=\"#fff\" font-size=\"24\">before a hacker does</text></svg>",
@@ -9315,7 +9327,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 12: Security Threats & Malware",
-      "content": "**Malicious software (malware)** — software designed to damage an information system or gain unauthorized access to it. **I could not confirm the book's exact one-line definition**; the book teaches malware through its types. **HIPAA mandates** that CEs take steps to protect data and systems from malware, and once malware gets into one HIM computer it can spread to most, if not all, of the department.\n\n• **Virus** — needs a host.\n• **Worm** — self-propagates across networks without a host; can launch a distributed denial of service.\n• **Trojan** — masquerades as legitimate software.\n• **Spyware** — captures keystrokes and passwords, monitors websites visited, and reports them to someone else.\n• **Ransomware** — prohibits access to your own information systems; about **75 percent** is triggered by phishing.\n• **Bots** — perform **automated tasks**, such as gathering information and instant messaging, relieving a person of doing it. CAPTCHA protects against them.\n• **Denial of service (DoS)** — so many transactions hit the website or system that it **crashes**.\n\n**Other threats:** insider misuse, and **external threats** such as floods, tornadoes, and hurricanes that can destroy or disable the information system.\n\n**Security event vs. security incident**\n• **Event** — poor practice without harm: a monitor facing the public, a written-down password, a logged-in computer in a private office.\n• **Incident** — \"the attempted or successful unauthorized access, use, disclosure, modification, or destruction of information or interference with system operations in an information system.\" A hacker's failed **attempt** still counts.\n\n**Blockchain** — data shared across a network in a distributed ledger; **blocks** contain data made up of one or more transactions. Benefits: immediacy, security, traceability, and immutability.",
+      "content": "**Malicious software (malware)** — software designed to damage an information system or gain unauthorized access to it. **I could not confirm the book's exact one-line definition**; the book teaches malware through its types. **HIPAA (Health Insurance Portability and Accountability Act) mandates** that CEs (covered entitys) take steps to protect data and systems from malware, and once malware gets into one HIM (health information management) computer it can spread to most, if not all, of the department.\n\n• **Virus** — needs a host.\n• **Worm** — self-propagates across networks without a host; can launch a distributed denial of service.\n• **Trojan** — masquerades as legitimate software.\n• **Spyware** — captures keystrokes and passwords, monitors websites visited, and reports them to someone else.\n• **Ransomware** — prohibits access to your own information systems; about **75 percent** is triggered by phishing.\n• **Bots** — perform **automated tasks**, such as gathering information and instant messaging, relieving a person of doing it. CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart) protects against them.\n• **Denial of service (DoS)** — so many transactions hit the website or system that it **crashes**.\n\n**Other threats:** insider misuse, and **external threats** such as floods, tornadoes, and hurricanes that can destroy or disable the information system.\n\n**Security event vs. security incident**\n• **Event** — poor practice without harm: a monitor facing the public, a written-down password, a logged-in computer in a private office.\n• **Incident** — \"the attempted or successful unauthorized access, use, disclosure, modification, or destruction of information or interference with system operations in an information system.\" A hacker's failed **attempt** still counts.\n\n**Blockchain** — data shared across a network in a distributed ledger; **blocks** contain data made up of one or more transactions. Benefits: immediacy, security, traceability, and immutability.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Malware Lineup</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Know each threat by its behavior</text><rect x=\"50\" y=\"312\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"362\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Virus vs. worm</text><text x=\"90\" y=\"417\" fill=\"#fff\" font-size=\"24\">A virus needs a host; a</text><text x=\"90\" y=\"453\" fill=\"#fff\" font-size=\"24\">worm spreads by itself</text><rect x=\"562\" y=\"312\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"362\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Trojan</text><text x=\"602\" y=\"417\" fill=\"#fff\" font-size=\"24\">Pretends to be legitimate</text><text x=\"602\" y=\"453\" fill=\"#fff\" font-size=\"24\">software</text><rect x=\"50\" y=\"522\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Spyware</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">Captures keystrokes and</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">passwords</text><rect x=\"562\" y=\"522\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"572\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Ransomware</text><text x=\"602\" y=\"627\" fill=\"#fff\" font-size=\"24\">Prohibits access to your</text><text x=\"602\" y=\"663\" fill=\"#fff\" font-size=\"24\">own systems</text><rect x=\"50\" y=\"732\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(59,130,246,0.15)\" stroke=\"#3b82f6\" stroke-width=\"3\"/><text x=\"90\" y=\"782\" fill=\"#3b82f6\" font-size=\"28\" font-weight=\"bold\">Bots</text><text x=\"90\" y=\"837\" fill=\"#fff\" font-size=\"24\">Perform automated tasks;</text><text x=\"90\" y=\"873\" fill=\"#fff\" font-size=\"24\">CAPTCHA blocks them</text><rect x=\"562\" y=\"732\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(236,72,153,0.1)\" stroke=\"#ec4899\" stroke-width=\"3\"/><text x=\"602\" y=\"782\" fill=\"#ec4899\" font-size=\"28\" font-weight=\"bold\">Denial of service</text><text x=\"602\" y=\"837\" fill=\"#fff\" font-size=\"24\">So many transactions that</text><text x=\"602\" y=\"873\" fill=\"#fff\" font-size=\"24\">the system crashes</text></svg>",
@@ -9335,7 +9347,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 12: Contingency Planning & Incident Response",
-      "content": "**Contingency plan** — keeping the business running through downtime. When information systems are down, CEs must have a plan to continue business even though they cannot retrieve information, place orders, or perform other key tasks. A CE can reduce the risk of critical systems going down, but it **cannot eliminate** it. The plan must be **tested periodically** and revised as areas needing improvement are identified.\n\n**Emergency mode operation plan** — HIPAA's name for the contingency plan: the policies and procedures for how the CE reacts in an information system emergency, including the **manual processes** used during downtime.\n\n**Data recovery** — the process of recouping data lost in the information system crash, **plus entering the data captured during the downtime**, to bring the system back to its original state.\n\n**Hot site** — a **remote** location set up with an exact duplicate of the information systems and data.\n\n**When an incident happens**\n• **Mitigation** — reducing the harmful effects of a breach.\n• The investigation may require confiscating hardware, printing network logs, and backing up data.\n• **Spoliation** — information **inappropriately destroyed or hidden** when it is needed during discovery. Failure to protect data may result in the destruction of evidence. (Appendix B uses spoliation as the answer to the \"protect data needed in court\" question; see the conflicts card.)\n• **Forensics** — taking steps to look for proof of a cybercrime and gather evidence: **identification, preservation, analysis, documentation, presentation**.\n\nCEs must critique their security program through ongoing monitoring and evaluation.",
+      "content": "**Contingency plan** — keeping the business running through downtime. When information systems are down, CEs (covered entitys) must have a plan to continue business even though they cannot retrieve information, place orders, or perform other key tasks. A CE can reduce the risk of critical systems going down, but it **cannot eliminate** it. The plan must be **tested periodically** and revised as areas needing improvement are identified.\n\n**Emergency mode operation plan** — HIPAA (Health Insurance Portability and Accountability Act)'s name for the contingency plan: the policies and procedures for how the CE reacts in an information system emergency, including the **manual processes** used during downtime.\n\n**Data recovery** — the process of recouping data lost in the information system crash, **plus entering the data captured during the downtime**, to bring the system back to its original state.\n\n**Hot site** — a **remote** location set up with an exact duplicate of the information systems and data.\n\n**When an incident happens**\n• **Mitigation** — reducing the harmful effects of a breach.\n• The investigation may require confiscating hardware, printing network logs, and backing up data.\n• **Spoliation** — information **inappropriately destroyed or hidden** when it is needed during discovery. Failure to protect data may result in the destruction of evidence. (Appendix B uses spoliation as the answer to the \"protect data needed in court\" question; see the conflicts card.)\n• **Forensics** — taking steps to look for proof of a cybercrime and gather evidence: **identification, preservation, analysis, documentation, presentation**.\n\nCEs must critique their security program through ongoing monitoring and evaluation.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">When Systems Go Down</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Plan, recover, investigate</text><rect x=\"50\" y=\"381\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"431\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Contingency plan</text><text x=\"90\" y=\"486\" fill=\"#fff\" font-size=\"24\">Keeps business running in</text><text x=\"90\" y=\"522\" fill=\"#fff\" font-size=\"24\">downtime. HIPAA: emergency</text><text x=\"90\" y=\"558\" fill=\"#fff\" font-size=\"24\">mode operation plan</text><rect x=\"562\" y=\"381\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"431\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Data recovery</text><text x=\"602\" y=\"486\" fill=\"#fff\" font-size=\"24\">Recoup lost data plus enter</text><text x=\"602\" y=\"522\" fill=\"#fff\" font-size=\"24\">downtime data to restore</text><text x=\"602\" y=\"558\" fill=\"#fff\" font-size=\"24\">the original state</text><rect x=\"50\" y=\"627\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"677\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Hot site</text><text x=\"90\" y=\"732\" fill=\"#fff\" font-size=\"24\">Remote site with an exact</text><text x=\"90\" y=\"768\" fill=\"#fff\" font-size=\"24\">duplicate of the systems</text><text x=\"90\" y=\"804\" fill=\"#fff\" font-size=\"24\">and data</text><rect x=\"562\" y=\"627\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"677\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Forensics</text><text x=\"602\" y=\"732\" fill=\"#fff\" font-size=\"24\">Identification,</text><text x=\"602\" y=\"768\" fill=\"#fff\" font-size=\"24\">preservation, analysis,</text><text x=\"602\" y=\"804\" fill=\"#fff\" font-size=\"24\">documentation, presentation</text></svg>",
@@ -9344,8 +9356,8 @@ window.HITT_1211_BOOK = {
     },
     {
       "type": "concept",
-      "title": "Ch 12: OCR, Penalties & Credentials",
-      "content": "**HHS Office for Civil Rights (OCR)** — Chapter 12 says oversight of the HIPAA Security Rule \"has been given to the Office of Civil Rights.\" The OCR can award **civil and criminal penalties**. (Appendix B keys the oversight question to the OIG; see the conflicts card.)\n\n**Four tiers of civil penalties**\n1. Did not know\n2. Reasonable cause\n3. Willful neglect, corrected\n4. Willful neglect, not corrected\n\n**Accreditation standards** generally include broad security requirements that vary by accrediting organization.\n\n**Privacy and security credentials** — the book names **three** certifications:\n• **CHPS — Certified in Healthcare Privacy and Security** — **healthcare-specific**; offered by **AHIMA**.\n• **CISSP — Certified Information Systems Security Professional** — offered by **(ISC)²**; **generic** (not healthcare-specific) security.\n• **CISM — Certified Information Security Manager** — offered by **ISACA**; **international**.\n\n**Memory hook:** the only one with \"Healthcare\" in its name, CHPS, is the AHIMA credential.\n\n**Note:** my sources give only each credential's full name, sponsor, and scope. I could not confirm a longer book definition for CHPS, CISM, or CISSP.",
+      "title": "Ch 12: OCR (Office for Civil Rights), Penalties & Credentials",
+      "content": "**HHS (US Department of Health and Human Services) Office for Civil Rights (OCR)** — Chapter 12 says oversight of the HIPAA (Health Insurance Portability and Accountability Act) Security Rule \"has been given to the Office of Civil Rights.\" The OCR can award **civil and criminal penalties**. (Appendix B keys the oversight question to the OIG (Office of Inspector General); see the conflicts card.)\n\n**Four tiers of civil penalties**\n1. Did not know\n2. Reasonable cause\n3. Willful neglect, corrected\n4. Willful neglect, not corrected\n\n**Accreditation standards** generally include broad security requirements that vary by accrediting organization.\n\n**Privacy and security credentials** — the book names **three** certifications:\n• **CHPS — Certified in Healthcare Privacy and Security** — **healthcare-specific**; offered by **AHIMA (American Health Information Management Association)**.\n• **CISSP — Certified Information Systems Security Professional** — offered by **(ISC)²**; **generic** (not healthcare-specific) security.\n• **CISM — Certified Information Security Manager** — offered by **ISACA**; **international**.\n\n**Memory hook:** the only one with \"Healthcare\" in its name, CHPS, is the AHIMA credential.\n\n**Note:** my sources give only each credential's full name, sponsor, and scope. I could not confirm a longer book definition for CHPS, CISM, or CISSP.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Privacy &amp; Security Creds</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Three certifications in Chapter 12</text><rect x=\"50\" y=\"381\" width=\"488\" height=\"258\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"431\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">CHPS</text><text x=\"90\" y=\"486\" fill=\"#fff\" font-size=\"24\">Certified in Healthcare</text><text x=\"90\" y=\"522\" fill=\"#fff\" font-size=\"24\">Privacy and Security:</text><text x=\"90\" y=\"558\" fill=\"#fff\" font-size=\"24\">AHIMA, healthcare-specific</text><rect x=\"562\" y=\"381\" width=\"488\" height=\"258\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"431\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">CISSP</text><text x=\"602\" y=\"486\" fill=\"#fff\" font-size=\"24\">Certified Information</text><text x=\"602\" y=\"522\" fill=\"#fff\" font-size=\"24\">Systems Security</text><text x=\"602\" y=\"558\" fill=\"#fff\" font-size=\"24\">Professional: (ISC)2,</text><text x=\"602\" y=\"594\" fill=\"#fff\" font-size=\"24\">generic</text><rect x=\"50\" y=\"663\" width=\"1000\" height=\"186\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"713\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">CISM</text><text x=\"90\" y=\"768\" fill=\"#fff\" font-size=\"24\">Certified Information Security Manager: offered by ISACA;</text><text x=\"90\" y=\"804\" fill=\"#fff\" font-size=\"24\">international</text></svg>",
@@ -9358,11 +9370,13 @@ window.HITT_1211_BOOK = {
       "options": [
         {
           "text": "Role-based authentication",
-          "correct": false
+          "correct": false,
+          "why": "Role-based access is set by job title and stays the same no matter where she logs in. Her access changes by location and time, so it is context-based."
         },
         {
           "text": "User-based authentication",
-          "correct": false
+          "correct": false,
+          "why": "User-based access is set for one person no matter where they work. Her access changes when she works on a different unit."
         },
         {
           "text": "Context-based authentication",
@@ -9370,7 +9384,8 @@ window.HITT_1211_BOOK = {
         },
         {
           "text": "Emergency access procedure",
-          "correct": false
+          "correct": false,
+          "why": "Emergency access procedure is break-the-glass access in an emergency, not a normal shift change."
         }
       ],
       "explanation": "**Context-based authentication.** It limits access not only by identity and role but also by the **location and time** of access, and this nurse is the book's own example. Role-based is the tempting choice because her role does change, but role-based access alone does not account for where and when she logs in. User-based authentication tailors access to one individual's needs, and the emergency access procedure is \"break the glass\" access during an emergency.",
@@ -9382,15 +9397,17 @@ window.HITT_1211_BOOK = {
     },
     {
       "type": "quiz",
-      "question": "The access control used in the EHR requires a password and biometrics. This is an example of ___.",
+      "question": "The access control used in the EHR (electronic health record) requires a password and biometrics. This is an example of ___.",
       "options": [
         {
           "text": "Single-factor authentication",
-          "correct": false
+          "correct": false,
+          "why": "Single-factor uses only one type, like just a password. A password plus biometrics is two types."
         },
         {
           "text": "Audit trail",
-          "correct": false
+          "correct": false,
+          "why": "An audit trail records what users do. It does not control how they log in."
         },
         {
           "text": "Two-factor authentication",
@@ -9398,7 +9415,8 @@ window.HITT_1211_BOOK = {
         },
         {
           "text": "Tokens",
-          "correct": false
+          "correct": false,
+          "why": "A token is a device you carry (something you have). This question uses a password and biometrics, not a token."
         }
       ],
       "explanation": "**Two-factor authentication** uses two of the following: something you **know**, something you **have**, and something you **are**. A password is something you know; biometrics (such as fingerprints or retina scans) are something you are. Single-factor is tempting if you count \"one login,\" but one-factor authentication is a single level of control, such as a username and password. A token is a physical device (something you have), and an audit trail logs activity rather than granting access.",
@@ -9414,7 +9432,8 @@ window.HITT_1211_BOOK = {
       "options": [
         {
           "text": "Invalid data",
-          "correct": false
+          "correct": false,
+          "why": "Edit checks catch invalid data when it is entered. Audit-reduction tools work on the audit trail."
         },
         {
           "text": "Routine maintenance events",
@@ -9422,11 +9441,13 @@ window.HITT_1211_BOOK = {
         },
         {
           "text": "User's access",
-          "correct": false
+          "correct": false,
+          "why": "Removing a user's access is part of the termination process, not audit reduction."
         },
         {
           "text": "Outdated data",
-          "correct": false
+          "correct": false,
+          "why": "Outdated data is handled by retention policies, not audit-reduction tools."
         }
       ],
       "explanation": "**Routine maintenance events.** Audit-reduction tools review the audit trail, compare it to **facility-specific criteria**, and **eliminate routine entries**, such as periodic backups, so reviewers can focus on what matters, including trends and behavior outside the norm. They do not remove a user's access; that is the job of access controls and the termination process. They also do not judge data as invalid or outdated. The audit trail records all activity, and reduction tools filter the routine part out of the review.",
@@ -9442,18 +9463,21 @@ window.HITT_1211_BOOK = {
       "options": [
         {
           "text": "A monitor is turned toward the public",
-          "correct": false
+          "correct": false,
+          "why": "A monitor turned toward the public is poor practice with no harm done, so it is a security event, not an incident."
         },
         {
           "text": "A computer is not logged out, but it is located in a private office",
-          "correct": false
+          "correct": false,
+          "why": "A computer left logged in inside a private office is a security event. No one got in."
         },
         {
           "text": "An employee wrote down their password",
-          "correct": false
+          "correct": false,
+          "why": "Writing down a password is a security event as long as no one used it."
         },
         {
-          "text": "A hacker attempted, but did not succeed, in accessing ePHI",
+          "text": "A hacker attempted, but did not succeed, in accessing ePHI (electronic protected health information)",
           "correct": true
         }
       ],
@@ -9470,11 +9494,13 @@ window.HITT_1211_BOOK = {
       "options": [
         {
           "text": "Ransomware",
-          "correct": false
+          "correct": false,
+          "why": "Per the chapter text, ransomware is the malicious software that blocks access. But Appendix B keys this question to denial of service, so pick that on her test."
         },
         {
           "text": "Phishing",
-          "correct": false
+          "correct": false,
+          "why": "Phishing is a trick email to get you to give information or click a link. It does not shut down a system."
         },
         {
           "text": "Denial of service",
@@ -9482,7 +9508,8 @@ window.HITT_1211_BOOK = {
         },
         {
           "text": "Worm",
-          "correct": false
+          "correct": false,
+          "why": "A worm spreads itself across a network. It can launch a denial of service, but it is not the answer here."
         }
       ],
       "explanation": "**Denial of service** is the Appendix B answer: so many transactions hit a website that it crashes. Heads up: the chapter text defines **ransomware** as the malicious software that \"prohibits access to information systems in an organization,\" and describes a distributed denial of service as an attack a worm may launch rather than a type of software. There is no course quiz for this chapter, so give the Appendix B answer (denial of service) on the exam, but know ransomware's definition too. Phishing is social engineering, not malware.",
@@ -9498,11 +9525,13 @@ window.HITT_1211_BOOK = {
       "options": [
         {
           "text": "Vishing",
-          "correct": false
+          "correct": false,
+          "why": "Vishing is a scam over the phone (voice phishing)."
         },
         {
           "text": "Quid pro quo",
-          "correct": false
+          "correct": false,
+          "why": "Quid pro quo offers you something in exchange for information, like paying for access. Nothing was offered here."
         },
         {
           "text": "Baiting",
@@ -9510,7 +9539,8 @@ window.HITT_1211_BOOK = {
         },
         {
           "text": "Denial of service",
-          "correct": false
+          "correct": false,
+          "why": "Denial of service floods a system with traffic until it crashes. It is not a social engineering trick."
         }
       ],
       "explanation": "**Baiting.** The offender dangles a lure, such as a free music or video download, a too-good price, or a **thumb drive left in a public place**, hoping the victim takes it and gets infected with malware. Quid pro quo is tempting because the victim seems to get something, but quid pro quo proposes an **exchange** of a service. Vishing is phishing performed by **phone**, and denial of service floods a system with transactions until it crashes; it is not social engineering.",
@@ -9523,7 +9553,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 13: Compliance & the Compliance Plan",
-      "content": "**Compliance** — establishing an organizational culture that promotes the **prevention, detection, and resolution** of conduct that does not conform to law or policy. It **cannot be put off** or done only when convenient: it must be **ongoing and a priority**. Compliance is mandated by HIPAA.\n\n**Compliance plan** — a program a provider sets up to ensure compliance with regulations. The **OIG** (described as responsible for enforcement of the Security Rule) published tips for building a culture of compliance and recommends **seven elements**:\n1. Written policies and standards of conduct\n2. A compliance officer\n3. Training and education\n4. Effective communication\n5. Internal monitoring and auditing\n6. Enforcement\n7. Prompt response to noncompliance\n\n**Training**\n• Based on the **role** the workforce member has (IT technical support trains differently from housekeeping because of their role, not their department).\n• Must be **ongoing**, on a schedule, and **tracked** (a mechanism tracks who completed it).\n• Documentation is kept **six years**, not four.\n\n**Sanction policy** — the Security Rule mandates one; it defines the penalties if a workforce member fails to follow security measures. Using PHI to open a credit card in a patient's name would warrant termination.\n\n**Penalties** for noncompliance — **financial and/or prison**. A breach that makes the evening news can also drive patients to another hospital.\n\n**Engaged listener** — understands what is said **and what is not said**.",
+      "content": "**Compliance** — establishing an organizational culture that promotes the **prevention, detection, and resolution** of conduct that does not conform to law or policy. It **cannot be put off** or done only when convenient: it must be **ongoing and a priority**. Compliance is mandated by HIPAA (Health Insurance Portability and Accountability Act).\n\n**Compliance plan** — a program a provider sets up to ensure compliance with regulations. The **OIG (Office of Inspector General)** (described as responsible for enforcement of the Security Rule) published tips for building a culture of compliance and recommends **seven elements**:\n1. Written policies and standards of conduct\n2. A compliance officer\n3. Training and education\n4. Effective communication\n5. Internal monitoring and auditing\n6. Enforcement\n7. Prompt response to noncompliance\n\n**Training**\n• Based on the **role** the workforce member has (IT technical support trains differently from housekeeping because of their role, not their department).\n• Must be **ongoing**, on a schedule, and **tracked** (a mechanism tracks who completed it).\n• Documentation is kept **six years**, not four.\n\n**Sanction policy** — the Security Rule mandates one; it defines the penalties if a workforce member fails to follow security measures. Using PHI (protected health information) to open a credit card in a patient's name would warrant termination.\n\n**Penalties** for noncompliance — **financial and/or prison**. A breach that makes the evening news can also drive patients to another hospital.\n\n**Engaged listener** — understands what is said **and what is not said**.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">OIG's Seven Elements</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">What a compliance plan contains</text><rect x=\"50\" y=\"399\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"449\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Policies &amp; officer</text><text x=\"90\" y=\"504\" fill=\"#fff\" font-size=\"24\">Written policies and</text><text x=\"90\" y=\"540\" fill=\"#fff\" font-size=\"24\">standards of conduct; a</text><text x=\"90\" y=\"576\" fill=\"#fff\" font-size=\"24\">compliance officer</text><rect x=\"562\" y=\"399\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"449\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Training &amp; communication</text><text x=\"602\" y=\"504\" fill=\"#fff\" font-size=\"24\">Training and education;</text><text x=\"602\" y=\"540\" fill=\"#fff\" font-size=\"24\">effective communication</text><rect x=\"50\" y=\"645\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"695\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Monitoring &amp; auditing</text><text x=\"90\" y=\"750\" fill=\"#fff\" font-size=\"24\">Internal monitoring and</text><text x=\"90\" y=\"786\" fill=\"#fff\" font-size=\"24\">auditing</text><rect x=\"562\" y=\"645\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"695\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Enforcement &amp; response</text><text x=\"602\" y=\"750\" fill=\"#fff\" font-size=\"24\">Enforcement, plus prompt</text><text x=\"602\" y=\"786\" fill=\"#fff\" font-size=\"24\">response to noncompliance</text></svg>",
@@ -9532,8 +9562,8 @@ window.HITT_1211_BOOK = {
     },
     {
       "type": "concept",
-      "title": "Ch 13: OCR Oversight & Resolution Agreements",
-      "content": "**OCR's role (chapter text)** — the HHS Office for Civil Rights is **in charge of oversight** for the HIPAA Security Rule. It audits CEs and BAs (a **desk audit**, then an **on-site compliance review** if issues are found) and reviews complaints. (Appendix B keys oversight to the OIG: give the key's answer, know the text.)\n\n**Complaints** — reviewed in a process called **intake and review**. Then OCR does one of five things:\n• close the complaint\n• provide technical assistance\n• find no violation\n• obtain corrective action (a resolution agreement)\n• opt not to investigate further, such as **deferring to another agency** like the Department of Justice\n\n**Civil monetary penalties** are decided through settlements or negotiations.\n\n**Resolution agreement** — an agreement between the **OCR and a CE or BA** describing the failure to meet HIPAA requirements, any **civil monetary penalties**, and a **corrective action plan**.\n\n**Corrective action plan (CAP)** — a **written plan** of action taken in response to identified issues: specific, with **deadlines**, holding the CE accountable. When the CE finds a problem in its **own** audit, it creates a CAP. A resolution agreement comes from the OCR.\n\n**Breach** — an impermissible use or disclosure under the Privacy Rule that compromises the security or privacy of PHI.\n• **More than 500** patients: notify the **Secretary of HHS** as soon as possible (not to exceed **60 days**) and notify the **media**. (Appendix B words it as breaches of 500 or more reported immediately; either way, **500** is the number.)\n• Fewer than 500: notify the Secretary **electronically**.",
+      "title": "Ch 13: OCR (Office for Civil Rights) Oversight & Resolution Agreements",
+      "content": "**OCR's role (chapter text)** — the HHS (US Department of Health and Human Services) Office for Civil Rights is **in charge of oversight** for the HIPAA (Health Insurance Portability and Accountability Act) Security Rule. It audits CEs (covered entitys) and BAs (a **desk audit**, then an **on-site compliance review** if issues are found) and reviews complaints. (Appendix B keys oversight to the OIG (Office of Inspector General): give the key's answer, know the text.)\n\n**Complaints** — reviewed in a process called **intake and review**. Then OCR does one of five things:\n• close the complaint\n• provide technical assistance\n• find no violation\n• obtain corrective action (a resolution agreement)\n• opt not to investigate further, such as **deferring to another agency** like the Department of Justice\n\n**Civil monetary penalties** are decided through settlements or negotiations.\n\n**Resolution agreement** — an agreement between the **OCR and a CE or BA** describing the failure to meet HIPAA requirements, any **civil monetary penalties**, and a **corrective action plan**.\n\n**Corrective action plan (CAP)** — a **written plan** of action taken in response to identified issues: specific, with **deadlines**, holding the CE accountable. When the CE finds a problem in its **own** audit, it creates a CAP. A resolution agreement comes from the OCR.\n\n**Breach** — an impermissible use or disclosure under the Privacy Rule that compromises the security or privacy of PHI (protected health information).\n• **More than 500** patients: notify the **Secretary of HHS** as soon as possible (not to exceed **60 days**) and notify the **media**. (Appendix B words it as breaches of 500 or more reported immediately; either way, **500** is the number.)\n• Fewer than 500: notify the Secretary **electronically**.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">After a Complaint</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">OCR intake and review</text><rect x=\"50\" y=\"399\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"449\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Intake and review</text><text x=\"90\" y=\"504\" fill=\"#fff\" font-size=\"24\">OCR's first step with every</text><text x=\"90\" y=\"540\" fill=\"#fff\" font-size=\"24\">security complaint</text><rect x=\"562\" y=\"399\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"449\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Resolution agreement</text><text x=\"602\" y=\"504\" fill=\"#fff\" font-size=\"24\">OCR + CE or BA: the</text><text x=\"602\" y=\"540\" fill=\"#fff\" font-size=\"24\">failure, penalties, and a</text><text x=\"602\" y=\"576\" fill=\"#fff\" font-size=\"24\">CAP</text><rect x=\"50\" y=\"645\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"695\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Corrective action plan</text><text x=\"90\" y=\"750\" fill=\"#fff\" font-size=\"24\">Written fix with specific</text><text x=\"90\" y=\"786\" fill=\"#fff\" font-size=\"24\">steps and deadlines</text><rect x=\"562\" y=\"645\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"695\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Breach of 500+</text><text x=\"602\" y=\"750\" fill=\"#fff\" font-size=\"24\">Notify the HHS Secretary</text><text x=\"602\" y=\"786\" fill=\"#fff\" font-size=\"24\">(60 days max) and the media</text></svg>",
@@ -9546,22 +9576,25 @@ window.HITT_1211_BOOK = {
       "options": [
         {
           "text": "Compliance monitoring is performed annually",
-          "correct": false
+          "correct": false,
+          "why": "Monitoring is ongoing, not once a year. External audits are often yearly, but compliance never stops."
         },
         {
           "text": "Compliance only addresses the top three risks",
-          "correct": false
+          "correct": false,
+          "why": "Compliance covers all of the risks found and all HIPAA requirements, not just three."
         },
         {
           "text": "Security training is only required upon hiring",
-          "correct": false
+          "correct": false,
+          "why": "Training is given at hire and then on a regular basis, with reminders. It is not only at hire."
         },
         {
           "text": "Compliance must be a priority",
           "correct": true
         }
       ],
-      "explanation": "**Compliance must be a priority.** The book says compliance cannot be put off or conducted just when it is convenient; it must be an **ongoing** process and a priority. \"Performed annually\" is tempting because external audits are often annual, but monitoring and auditing are not one-and-done and must be ongoing. Training is ongoing too, not only at hire, and audit areas are based on both risk and HIPAA's requirements, not only the top three risks.",
+      "explanation": "**Compliance must be a priority.** The book says compliance cannot be put off or conducted just when it is convenient; it must be an **ongoing** process and a priority. \"Performed annually\" is tempting because external audits are often annual, but monitoring and auditing are not one-and-done and must be ongoing. Training is ongoing too, not only at hire, and audit areas are based on both risk and HIPAA (Health Insurance Portability and Accountability Act)'s requirements, not only the top three risks.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">KNOWLEDGE CHECK</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">HITT 1211 Final Exam</text><rect x=\"50\" y=\"522\" width=\"1000\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Compliance</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">Three options limit compliance to a time or a scope. One</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">does not.</text></svg>",
@@ -9573,23 +9606,26 @@ window.HITT_1211_BOOK = {
       "question": "Security training should be based on the ___.",
       "options": [
         {
-          "text": "Length of time the workforce member has worked at the CE",
-          "correct": false
+          "text": "Length of time the workforce member has worked at the CE (covered entity)",
+          "correct": false,
+          "why": "Time on the job does not decide training. A new IT employee still needs IT security training."
         },
         {
           "text": "Education of the workforce member",
-          "correct": false
+          "correct": false,
+          "why": "Education level does not decide training. The book bases it on the person's role."
         },
         {
           "text": "Department in which the employee works",
-          "correct": false
+          "correct": false,
+          "why": "Department is close but not the book's answer. People in the same department can have different roles, so training follows the role."
         },
         {
-          "text": "Role the workforce member has in the CE",
+          "text": "Role the workforce member has in the CE (covered entity)",
           "correct": true
         }
       ],
-      "explanation": "**The role the workforce member has in the CE.** The book's example: an IT technical support employee gets very different training than housekeeping, **not because of the department** but because of their role. That makes \"department\" the tempting wrong answer. Training must also be ongoing and tracked, and the documentation is kept for six years. IT staff, for example, are trained on data center access, terminating access, and monitoring the intrusion detection system.",
+      "explanation": "**The role the workforce member has in the CE (covered entity).** The book's example: an IT technical support employee gets very different training than housekeeping, **not because of the department** but because of their role. That makes \"department\" the tempting wrong answer. Training must also be ongoing and tracked, and the documentation is kept for six years. IT staff, for example, are trained on data center access, terminating access, and monitoring the intrusion detection system.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">KNOWLEDGE CHECK</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">HITT 1211 Final Exam</text><rect x=\"50\" y=\"522\" width=\"1000\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Security training</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">Two people in the same department can need very different</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">training. Why?</text></svg>",
@@ -9598,7 +9634,7 @@ window.HITT_1211_BOOK = {
     },
     {
       "type": "quiz",
-      "question": "Identify the entity with oversight of the HIPAA Security Rule.",
+      "question": "Identify the entity with oversight of the HIPAA (Health Insurance Portability and Accountability Act) Security Rule.",
       "options": [
         {
           "text": "Office of the Inspector General",
@@ -9606,18 +9642,21 @@ window.HITT_1211_BOOK = {
         },
         {
           "text": "Office of Civil Rights",
-          "correct": false
+          "correct": false,
+          "why": "The chapter text says the Office for Civil Rights has oversight, but Appendix B keys this question to the OIG. Pick OIG on her test and know OCR for real life."
         },
         {
           "text": "Centers for Medicare and Medicaid Services",
-          "correct": false
+          "correct": false,
+          "why": "CMS (Centers for Medicare & Medicaid Services) ran the Security Rule until 2009, but it is not the answer here."
         },
         {
           "text": "Office of the National Coordinator of Health Information Technology",
-          "correct": false
+          "correct": false,
+          "why": "The ONC (Office of the National Coordinator for Health Information Technology) handles health IT policy and EHR (electronic health record) certification, not the Security Rule."
         }
       ],
-      "explanation": "**Office of the Inspector General** is the Appendix B answer: the key says the OIG is \"the only one of these organizations that is in charge of the Security Rule.\" Heads up: the chapter text says otherwise. Page 330 says the Office of Civil Rights \"is in charge of oversight for the HIPAA Security Rule,\" and Chapter 12 says oversight \"has been given to the Office of Civil Rights.\" The chapter calls the OIG responsible for **enforcement**. With no course quiz for this chapter, give the Appendix B answer (OIG), but know the text says OCR.",
+      "explanation": "**Office of the Inspector General** is the Appendix B answer: the key says the OIG (Office of Inspector General) is \"the only one of these organizations that is in charge of the Security Rule.\" Heads up: the chapter text says otherwise. Page 330 says the Office of Civil Rights \"is in charge of oversight for the HIPAA Security Rule,\" and Chapter 12 says oversight \"has been given to the Office of Civil Rights.\" The chapter calls the OIG responsible for **enforcement**. With no course quiz for this chapter, give the Appendix B answer (OIG), but know the text says OCR (Office for Civil Rights).",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">KNOWLEDGE CHECK</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">HITT 1211 Final Exam</text><rect x=\"50\" y=\"522\" width=\"1000\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Answer-key conflict</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">This is one of the Appendix B conflicts. Check the conflicts</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">card: which office does the key name?</text></svg>",
@@ -9626,26 +9665,29 @@ window.HITT_1211_BOOK = {
     },
     {
       "type": "quiz",
-      "question": "When a CE identifies an issue during its own audit, it should create a(n) ___.",
+      "question": "When a CE (covered entity) identifies an issue during its own audit, it should create a(n) ___.",
       "options": [
         {
           "text": "Resolution agreement",
-          "correct": false
+          "correct": false,
+          "why": "A resolution agreement is between OCR and the covered entity after OCR finds a problem. This was the CE's own audit."
         },
         {
           "text": "Policy and procedure",
-          "correct": false
+          "correct": false,
+          "why": "Policies and procedures may be updated as part of the fix, but the written plan with deadlines is the corrective action plan."
         },
         {
           "text": "Compliance plan",
-          "correct": false
+          "correct": false,
+          "why": "A compliance plan is the whole program. It is not the fix for one problem."
         },
         {
           "text": "Corrective action plan",
           "correct": true
         }
       ],
-      "explanation": "**Corrective action plan (CAP).** When a problem is identified, a CAP is a written plan of action taken in response to the identified issues, **specific and with deadlines**, holding the CE accountable. A resolution agreement is the tempting wrong answer, but it is an agreement between the **OCR** and a CE or BA after a HIPAA failure; it contains a CAP along with any civil monetary penalties. A new policy may be part of the fix, and the compliance plan is the overall program.",
+      "explanation": "**Corrective action plan (CAP).** When a problem is identified, a CAP is a written plan of action taken in response to the identified issues, **specific and with deadlines**, holding the CE accountable. A resolution agreement is the tempting wrong answer, but it is an agreement between the **OCR (Office for Civil Rights)** and a CE or BA (business associate) after a HIPAA (Health Insurance Portability and Accountability Act) failure; it contains a CAP along with any civil monetary penalties. A new policy may be part of the fix, and the compliance plan is the overall program.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">KNOWLEDGE CHECK</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">HITT 1211 Final Exam</text><rect x=\"50\" y=\"522\" width=\"1000\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Fixing audit findings</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">The CE found the problem itself. No outside agency is</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">involved yet.</text></svg>",
@@ -9655,7 +9697,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 13: Auditing vs. Monitoring",
-      "content": "**Auditing** — the **retrospective reconstruction of events** and an independent review of system records and activities. Auditing reviews the monitoring program to make sure it is effective at getting the CE to its anticipated outcome.\n\n**Monitoring** — **assessing the effectiveness** of the compliance program and established controls. It is part of the auditing process, and important parts of it are **keeping current on laws and regulations**, establishing standards, developing policies and procedures, and training. Neither monitoring nor auditing is \"one and done\": HIPAA requires them to be ongoing.\n\n**Internal vs. external audit**\n• **Internal** — performed by the CE's **own staff** (daily, weekly, monthly).\n• **External** — performed by **consultants or others who do not work for the CE** (often annually), to confirm the internal audits are catching the risks. The consulting contract spells out deliverables, areas audited, the purpose of the audit, and clauses such as termination.\n\n**Three audit types**\n• **Process audit** — confirms performance of **tasks** meets established standards (e.g., 100 percent of triggers reviewed).\n• **Product audit** — evaluates a **product or service** against expected requirements (e.g., the firewall blocks spam and malware).\n• **System audit** — determines if the plan or **system** meets accepted standards and is appropriate and effective (e.g., is the **training program** working; a consultant reviewing the security program).\n\n**What gets audited** — areas based on **both risk and HIPAA's requirements**, covering all **three safeguard types** (administrative, physical, technical).",
+      "content": "**Auditing** — the **retrospective reconstruction of events** and an independent review of system records and activities. Auditing reviews the monitoring program to make sure it is effective at getting the CE (covered entity) to its anticipated outcome.\n\n**Monitoring** — **assessing the effectiveness** of the compliance program and established controls. It is part of the auditing process, and important parts of it are **keeping current on laws and regulations**, establishing standards, developing policies and procedures, and training. Neither monitoring nor auditing is \"one and done\": HIPAA (Health Insurance Portability and Accountability Act) requires them to be ongoing.\n\n**Internal vs. external audit**\n• **Internal** — performed by the CE's **own staff** (daily, weekly, monthly).\n• **External** — performed by **consultants or others who do not work for the CE** (often annually), to confirm the internal audits are catching the risks. The consulting contract spells out deliverables, areas audited, the purpose of the audit, and clauses such as termination.\n\n**Three audit types**\n• **Process audit** — confirms performance of **tasks** meets established standards (e.g., 100 percent of triggers reviewed).\n• **Product audit** — evaluates a **product or service** against expected requirements (e.g., the firewall blocks spam and malware).\n• **System audit** — determines if the plan or **system** meets accepted standards and is appropriate and effective (e.g., is the **training program** working; a consultant reviewing the security program).\n\n**What gets audited** — areas based on **both risk and HIPAA's requirements**, covering all **three safeguard types** (administrative, physical, technical).",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Three Audit Types</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Plus who performs the audit</text><rect x=\"50\" y=\"381\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"431\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Process audit</text><text x=\"90\" y=\"486\" fill=\"#fff\" font-size=\"24\">Are tasks done to standard?</text><text x=\"90\" y=\"522\" fill=\"#fff\" font-size=\"24\">e.g., 100% of triggers</text><text x=\"90\" y=\"558\" fill=\"#fff\" font-size=\"24\">reviewed</text><rect x=\"562\" y=\"381\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"431\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Product audit</text><text x=\"602\" y=\"486\" fill=\"#fff\" font-size=\"24\">Does a product meet</text><text x=\"602\" y=\"522\" fill=\"#fff\" font-size=\"24\">requirements? e.g.,</text><text x=\"602\" y=\"558\" fill=\"#fff\" font-size=\"24\">firewall blocks malware</text><rect x=\"50\" y=\"627\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"677\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">System audit</text><text x=\"90\" y=\"732\" fill=\"#fff\" font-size=\"24\">Is the system or plan</text><text x=\"90\" y=\"768\" fill=\"#fff\" font-size=\"24\">effective? e.g., is</text><text x=\"90\" y=\"804\" fill=\"#fff\" font-size=\"24\">training working</text><rect x=\"562\" y=\"627\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"677\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Internal vs. external</text><text x=\"602\" y=\"732\" fill=\"#fff\" font-size=\"24\">Internal: CE's own staff.</text><text x=\"602\" y=\"768\" fill=\"#fff\" font-size=\"24\">External: consultants who</text><text x=\"602\" y=\"804\" fill=\"#fff\" font-size=\"24\">don't work for the CE</text></svg>",
@@ -9665,7 +9707,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 13: The Audit Process & Fieldwork",
-      "content": "**Eight audit steps**\n1. Identify areas to be audited (based on risk and HIPAA's requirements)\n2. Determine frequency\n3. Schedule the audit (once frequency is set)\n4. Notify departments\n5. **Prepare for the audit** — ensure policies are current, staff are educated, the data collection tool and analysis plan are chosen, **the necessary data are available**, and the reporting format is created\n6. Conduct the audit\n7. Record findings\n8. Report results\n\n**Fieldwork** — the process of completing the audit: **data collection and data analysis**. It can include interviews, reviewing policies, and monitoring employee actions.\n\n**Data collection** — the data collected should **support the purpose of the audit**. Some data are captured automatically and some must be captured manually, and data can be **quantitative** (numerical) or **qualitative** (nonnumeric). Example: an access-control audit collects the access policies and procedures, the types of access controls used, termination of access, and appropriateness of access.\n\n**Data analysis** — the second half of fieldwork: examining the collected data to determine whether standards were met and to identify findings, problems, and trends. **I could not confirm the book's exact wording** for this term; my sources define it only as part of fieldwork.\n\n**Documentation** — the CE must be able to retrieve policies, procedures, and other documents when required by an **OCR investigation**, a corporate audit, or an external audit. Policies are retained **six years**.",
+      "content": "**Eight audit steps**\n1. Identify areas to be audited (based on risk and HIPAA (Health Insurance Portability and Accountability Act)'s requirements)\n2. Determine frequency\n3. Schedule the audit (once frequency is set)\n4. Notify departments\n5. **Prepare for the audit** — ensure policies are current, staff are educated, the data collection tool and analysis plan are chosen, **the necessary data are available**, and the reporting format is created\n6. Conduct the audit\n7. Record findings\n8. Report results\n\n**Fieldwork** — the process of completing the audit: **data collection and data analysis**. It can include interviews, reviewing policies, and monitoring employee actions.\n\n**Data collection** — the data collected should **support the purpose of the audit**. Some data are captured automatically and some must be captured manually, and data can be **quantitative** (numerical) or **qualitative** (nonnumeric). Example: an access-control audit collects the access policies and procedures, the types of access controls used, termination of access, and appropriateness of access.\n\n**Data analysis** — the second half of fieldwork: examining the collected data to determine whether standards were met and to identify findings, problems, and trends. **I could not confirm the book's exact wording** for this term; my sources define it only as part of fieldwork.\n\n**Documentation** — the CE (covered entity) must be able to retrieve policies, procedures, and other documents when required by an **OCR (Office for Civil Rights) investigation**, a corporate audit, or an external audit. Policies are retained **six years**.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Eight Audit Steps</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Fieldwork = collection + analysis</text><rect x=\"50\" y=\"399\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"449\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Plan (steps 1–2)</text><text x=\"90\" y=\"504\" fill=\"#fff\" font-size=\"24\">Identify areas to audit;</text><text x=\"90\" y=\"540\" fill=\"#fff\" font-size=\"24\">determine frequency</text><rect x=\"562\" y=\"399\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"449\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Schedule (steps 3–4)</text><text x=\"602\" y=\"504\" fill=\"#fff\" font-size=\"24\">Schedule the audit; notify</text><text x=\"602\" y=\"540\" fill=\"#fff\" font-size=\"24\">departments</text><rect x=\"50\" y=\"609\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"659\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Prepare (step 5)</text><text x=\"90\" y=\"714\" fill=\"#fff\" font-size=\"24\">Policies current, staff</text><text x=\"90\" y=\"750\" fill=\"#fff\" font-size=\"24\">educated, tools chosen,</text><text x=\"90\" y=\"786\" fill=\"#fff\" font-size=\"24\">data available</text><rect x=\"562\" y=\"609\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"659\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Do (steps 6–8)</text><text x=\"602\" y=\"714\" fill=\"#fff\" font-size=\"24\">Conduct the audit; record</text><text x=\"602\" y=\"750\" fill=\"#fff\" font-size=\"24\">findings; report results</text></svg>",
@@ -9675,7 +9717,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "concept",
       "title": "Ch 13: Audit Tools",
-      "content": "**Standard** — a scientifically based statement of expected behavior that outcomes can be measured against.\n\n**Metric** — used to track progress, identify problems and opportunities, and find areas to improve (a statement of expected behavior is a **standard**, not a metric); what you **measure** to \"track progress, identify problems and opportunities for improvement, and determine areas of improvement.\" If a policy changes, the metric is reassessed to see whether the expected change occurred.\n\n**Threshold** — the **desired level of performance** for a metric. The goal is to **meet or exceed** the threshold.\n\n**Benchmarking** — comparing your metrics against peers or standards: **similar** organizations or regional and national standards. A 900-bed teaching hospital compares itself to another large teaching hospital, not to a physician practice. It is a key part of any compliance program. (The guide says \"benchmark compliance\"; the book's term is benchmarking.)\n\n**Dashboard** — a **display of process measures** that helps leaders follow progress and assists with strategic planning. In security compliance it shows the metrics the CE has established so the **chief security officer** knows where the CE stands. (Earlier chapters: a dashboard is a collection of key performance indicators, and an EIS dashboard lets administrators monitor KPIs such as bed occupancy and length of stay.)\n\n**Data display** — a method for presenting or viewing data: **tables, graphs, infographics**, and other displays.\n\n**Audit trails, audit controls, and triggers** supply much of the automatically captured audit data (see Chapter 12).",
+      "content": "**Standard** — a scientifically based statement of expected behavior that outcomes can be measured against.\n\n**Metric** — used to track progress, identify problems and opportunities, and find areas to improve (a statement of expected behavior is a **standard**, not a metric); what you **measure** to \"track progress, identify problems and opportunities for improvement, and determine areas of improvement.\" If a policy changes, the metric is reassessed to see whether the expected change occurred.\n\n**Threshold** — the **desired level of performance** for a metric. The goal is to **meet or exceed** the threshold.\n\n**Benchmarking** — comparing your metrics against peers or standards: **similar** organizations or regional and national standards. A 900-bed teaching hospital compares itself to another large teaching hospital, not to a physician practice. It is a key part of any compliance program. (The guide says \"benchmark compliance\"; the book's term is benchmarking.)\n\n**Dashboard** — a **display of process measures** that helps leaders follow progress and assists with strategic planning. In security compliance it shows the metrics the CE (covered entity) has established so the **chief security officer** knows where the CE stands. (Earlier chapters: a dashboard is a collection of key performance indicators, and an EIS (executive information system) dashboard lets administrators monitor KPIs such as bed occupancy and length of stay.)\n\n**Data display** — a method for presenting or viewing data: **tables, graphs, infographics**, and other displays.\n\n**Audit trails, audit controls, and triggers** supply much of the automatically captured audit data (see Chapter 12).",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Measuring Compliance</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">Metric, threshold, benchmark, dashboard</text><rect x=\"50\" y=\"276\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"326\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Metric</text><text x=\"90\" y=\"381\" fill=\"#fff\" font-size=\"24\">What you measure to track</text><text x=\"90\" y=\"417\" fill=\"#fff\" font-size=\"24\">progress</text><rect x=\"562\" y=\"276\" width=\"488\" height=\"186\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"326\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Threshold</text><text x=\"602\" y=\"381\" fill=\"#fff\" font-size=\"24\">Desired performance level:</text><text x=\"602\" y=\"417\" fill=\"#fff\" font-size=\"24\">the goal to meet or exceed</text><rect x=\"50\" y=\"486\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"536\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Benchmarking</text><text x=\"90\" y=\"591\" fill=\"#fff\" font-size=\"24\">Compare with SIMILAR</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">organizations or standards</text><rect x=\"562\" y=\"486\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"536\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Dashboard</text><text x=\"602\" y=\"591\" fill=\"#fff\" font-size=\"24\">Shows current metric status</text><text x=\"602\" y=\"627\" fill=\"#fff\" font-size=\"24\">for the chief security</text><text x=\"602\" y=\"663\" fill=\"#fff\" font-size=\"24\">officer</text><rect x=\"50\" y=\"732\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(59,130,246,0.15)\" stroke=\"#3b82f6\" stroke-width=\"3\"/><text x=\"90\" y=\"782\" fill=\"#3b82f6\" font-size=\"28\" font-weight=\"bold\">Data display</text><text x=\"90\" y=\"837\" fill=\"#fff\" font-size=\"24\">Tables, graphs,</text><text x=\"90\" y=\"873\" fill=\"#fff\" font-size=\"24\">infographics</text><rect x=\"562\" y=\"732\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(236,72,153,0.1)\" stroke=\"#ec4899\" stroke-width=\"3\"/><text x=\"602\" y=\"782\" fill=\"#ec4899\" font-size=\"28\" font-weight=\"bold\">Standard</text><text x=\"602\" y=\"837\" fill=\"#fff\" font-size=\"24\">Scientific statement of</text><text x=\"602\" y=\"873\" fill=\"#fff\" font-size=\"24\">expected behavior to</text><text x=\"602\" y=\"909\" fill=\"#fff\" font-size=\"24\">measure against</text></svg>",
@@ -9698,11 +9740,13 @@ window.HITT_1211_BOOK = {
       "options": [
         {
           "text": "Product audit",
-          "correct": false
+          "correct": false,
+          "why": "A product audit checks whether a product meets requirements, like whether the firewall blocks spam."
         },
         {
           "text": "Process audit",
-          "correct": false
+          "correct": false,
+          "why": "A process audit checks whether tasks meet standards, like reviewing 100 percent of triggers. It does not check the whole program."
         },
         {
           "text": "System audit",
@@ -9710,7 +9754,8 @@ window.HITT_1211_BOOK = {
         },
         {
           "text": "Monitoring",
-          "correct": false
+          "correct": false,
+          "why": "Monitoring checks controls on an ongoing basis. The question asks for a type of audit."
         }
       ],
       "explanation": "**System audit.** A system audit reviews activities to make sure the system used is **appropriate and effective**; the book's example is checking how effective the training program is. A process audit is tempting, but it checks whether individual **tasks** meet established standards (such as 100 percent of triggers reviewed). A product audit checks whether a product or service meets requirements (such as the firewall blocking malware). Monitoring is part of the auditing process, not one of the three audit types.",
@@ -9726,7 +9771,8 @@ window.HITT_1211_BOOK = {
       "options": [
         {
           "text": "Metric",
-          "correct": false
+          "correct": false,
+          "why": "A metric is what you measure. The threshold is the level you want that measure to reach."
         },
         {
           "text": "Threshold",
@@ -9734,14 +9780,16 @@ window.HITT_1211_BOOK = {
         },
         {
           "text": "Selection",
-          "correct": false
+          "correct": false,
+          "why": "Selection is not a compliance term in this chapter."
         },
         {
           "text": "Resolution agreement",
-          "correct": false
+          "correct": false,
+          "why": "A resolution agreement is between OCR and a CE (covered entity) after a violation. It is not a goal."
         }
       ],
-      "explanation": "**Threshold.** The threshold is the **desired level of performance** for a metric, and the goal is to meet or exceed it. Metric is the tempting wrong answer, but the metric is the thing being **measured** (for example, the percentage of triggers reviewed); the threshold is the target level for that measurement. If a policy changes, the metric is reassessed to see whether the desired threshold is reached. A resolution agreement comes from the OCR after a HIPAA failure.",
+      "explanation": "**Threshold.** The threshold is the **desired level of performance** for a metric, and the goal is to meet or exceed it. Metric is the tempting wrong answer, but the metric is the thing being **measured** (for example, the percentage of triggers reviewed); the threshold is the target level for that measurement. If a policy changes, the metric is reassessed to see whether the desired threshold is reached. A resolution agreement comes from the OCR (Office for Civil Rights) after a HIPAA (Health Insurance Portability and Accountability Act) failure.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">KNOWLEDGE CHECK</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">HITT 1211 Final Exam</text><rect x=\"50\" y=\"522\" width=\"1000\" height=\"186\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"572\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Metric vs. threshold</text><text x=\"90\" y=\"627\" fill=\"#fff\" font-size=\"24\">One is what you measure; the other is the level you are</text><text x=\"90\" y=\"663\" fill=\"#fff\" font-size=\"24\">aiming for.</text></svg>",
@@ -9754,15 +9802,18 @@ window.HITT_1211_BOOK = {
       "options": [
         {
           "text": "Fact-based",
-          "correct": false
+          "correct": false,
+          "why": "Fact-based describes it, but objective is the book's term."
         },
         {
           "text": "Impartial",
-          "correct": false
+          "correct": false,
+          "why": "Impartial is not the book's term."
         },
         {
           "text": "Independent",
-          "correct": false
+          "correct": false,
+          "why": "Independent describes who does an external audit, not the evidence."
         },
         {
           "text": "Objective",
@@ -9778,19 +9829,22 @@ window.HITT_1211_BOOK = {
     },
     {
       "type": "quiz",
-      "question": "The CE has a suspected security breach. They need to conduct a forensic review of data on the hard drive. The first step of the forensic review is to ___.",
+      "question": "The CE (covered entity) has a suspected security breach. They need to conduct a forensic review of data on the hard drive. The first step of the forensic review is to ___.",
       "options": [
         {
           "text": "Check the database for signs of breaches",
-          "correct": false
+          "correct": false,
+          "why": "Checking the database comes later, after the drive is copied."
         },
         {
           "text": "Isolate storage media",
-          "correct": false
+          "correct": false,
+          "why": "The chapter text says to isolate the storage media first, but Appendix B keys this to copying the drive. Pick copy the hard drive on her test."
         },
         {
           "text": "Review the audit trail",
-          "correct": false
+          "correct": false,
+          "why": "Reviewing the audit trail is part of the investigation, but it is not the first step of the forensic review."
         },
         {
           "text": "Copy the hard drive",
@@ -9807,11 +9861,4409 @@ window.HITT_1211_BOOK = {
     {
       "type": "application",
       "title": "Final Exam Game Plan",
-      "content": "**Before the exam:**\n1. **Learn the answer-key conflicts first** (OIG vs. OCR, spoliation, denial of service vs. ransomware, copy vs. isolate). Give the Appendix B answer; know the chapter's version.\n2. **Memorize the lists:** three covered entities, three safeguard families, three states of data, six DSMOs, six code sets, four civil penalty tiers, three credentials, the OIG's seven compliance elements, eight audit steps, and five forensics steps.\n3. **Work the compare pairs:** required vs. addressable, user/role/context-based, IDS vs. IPS, symmetric vs. asymmetric, event vs. incident, internal vs. external audit, process/product/system audit, metric vs. threshold, resolution agreement vs. CAP, evidence vs. objective evidence.\n4. **Review the earlier-chapter items** on the final guide: dashboard, firewalls, and BYOD (the BYOD questions are in Chapter 11).\n5. **Do the Chapter 12 and 13 Check Your Understanding and Review questions**, plus the CoachMe items in VitalSource.\n6. **Retake this lesson's quizzes** until every answer feels automatic.\n\n**During the exam:** match scenario clues to the book's terms. *Attempted* means security incident; *location and time* means context-based; *lure or found thumb drive* means baiting; *by phone* means vishing; *an outside consultant doing the audit* means external audit, but if the question asks what kind of audit a consultant does to see whether the security program meets accepted standards, the Appendix B answer is system audit; *is the program working* means system audit; *goal to meet or exceed* means threshold; *the CE's own audit found a problem* means corrective action plan.",
+      "content": "**Before the exam:**\n1. **Learn the answer-key conflicts first** (OIG vs. OCR (Office for Civil Rights), spoliation, denial of service vs. ransomware, copy vs. isolate). Give the Appendix B answer; know the chapter's version.\n2. **Memorize the lists:** three covered entities, three safeguard families, three states of data, six DSMOs (designated standard maintenance organizations), six code sets, four civil penalty tiers, three credentials, the OIG's seven compliance elements, eight audit steps, and five forensics steps.\n3. **Work the compare pairs:** required vs. addressable, user/role/context-based, IDS (intrusion detection system) vs. IPS (intrusion prevention system), symmetric vs. asymmetric, event vs. incident, internal vs. external audit, process/product/system audit, metric vs. threshold, resolution agreement vs. CAP, evidence vs. objective evidence.\n4. **Review the earlier-chapter items** on the final guide: dashboard, firewalls, and BYOD (the BYOD questions are in Chapter 11).\n5. **Do the Chapter 12 and 13 Check Your Understanding and Review questions**, plus the CoachMe items in VitalSource.\n6. **Retake this lesson's quizzes** until every answer feels automatic.\n\n**During the exam:** match scenario clues to the book's terms. *Attempted* means security incident; *location and time* means context-based; *lure or found thumb drive* means baiting; *by phone* means vishing; *an outside consultant doing the audit* means external audit, but if the question asks what kind of audit a consultant does to see whether the security program meets accepted standards, the Appendix B answer is system audit; *is the program working* means system audit; *goal to meet or exceed* means threshold; *the CE (covered entity)'s own audit found a problem* means corrective action plan.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Final Exam Game Plan</text><text x=\"550\" y=\"115\" fill=\"#888\" font-size=\"22\" text-anchor=\"middle\">60 questions · Chapters 12–13</text><rect x=\"50\" y=\"381\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"90\" y=\"431\" fill=\"#6366f1\" font-size=\"28\" font-weight=\"bold\">Conflicts first</text><text x=\"90\" y=\"486\" fill=\"#fff\" font-size=\"24\">Give the Appendix B answer;</text><text x=\"90\" y=\"522\" fill=\"#fff\" font-size=\"24\">know the chapter text</text><rect x=\"562\" y=\"381\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(139,92,246,0.15)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"602\" y=\"431\" fill=\"#8b5cf6\" font-size=\"28\" font-weight=\"bold\">Memorize the lists</text><text x=\"602\" y=\"486\" fill=\"#fff\" font-size=\"24\">CEs, safeguards, data</text><text x=\"602\" y=\"522\" fill=\"#fff\" font-size=\"24\">states, DSMOs, OIG's 7, 8</text><text x=\"602\" y=\"558\" fill=\"#fff\" font-size=\"24\">audit steps</text><rect x=\"50\" y=\"627\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(16,185,129,0.15)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"90\" y=\"677\" fill=\"#10b981\" font-size=\"28\" font-weight=\"bold\">Compare pairs</text><text x=\"90\" y=\"732\" fill=\"#fff\" font-size=\"24\">IDS/IPS, event/incident,</text><text x=\"90\" y=\"768\" fill=\"#fff\" font-size=\"24\">internal/external,</text><text x=\"90\" y=\"804\" fill=\"#fff\" font-size=\"24\">metric/threshold</text><rect x=\"562\" y=\"627\" width=\"488\" height=\"222\" rx=\"20\" fill=\"rgba(245,158,11,0.15)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"602\" y=\"677\" fill=\"#f59e0b\" font-size=\"28\" font-weight=\"bold\">Scenario clues</text><text x=\"602\" y=\"732\" fill=\"#fff\" font-size=\"24\">Attempt = incident; lure =</text><text x=\"602\" y=\"768\" fill=\"#fff\" font-size=\"24\">baiting; goal = threshold</text></svg>",
         "caption": "Final exam study steps"
+      }
+    }
+  ]
+},
+{
+  "id": "hitt-1211-final-review",
+  "title": "Final Review: Quizlet, Book & Quiz Questions",
+  "duration": 95,
+  "sections": [
+    {
+      "t": "Intro",
+      "start": 0
+    },
+    {
+      "t": "Final checklist, 5 cards",
+      "start": 1
+    },
+    {
+      "t": "Final Quizlet, 60 questions",
+      "start": 6
+    },
+    {
+      "t": "Ch 12 course quiz (graded 100/100)",
+      "start": 66
+    },
+    {
+      "t": "Ch 13 course quiz (graded)",
+      "start": 76
+    },
+    {
+      "t": "Ch 12 Check Your Understanding",
+      "start": 86
+    },
+    {
+      "t": "Ch 13 Check Your Understanding",
+      "start": 106
+    },
+    {
+      "t": "Ch 12 Review Questions",
+      "start": 116
+    },
+    {
+      "t": "Ch 13 Review Questions",
+      "start": 130
+    },
+    {
+      "t": "Game plan",
+      "start": 144
+    }
+  ],
+  "completed": false,
+  "cards": [
+    {
+      "type": "intro",
+      "title": "Final Review: Quizlet, Book and Quiz Questions",
+      "content": "Everything that could feed the **HITT 1211 Final** (Chapters 12 and 13) in one lesson, starting with your instructor's **Final Review Checklist**. Use the **Section** menu at the top of any card to jump straight to a part or restart it.\n\n• **Checklist:** five cards cover all 61 lines, each with a one-sentence answer from the book.\n• **Final Quizlet (60):** items 166–225 of the course homework Quizlet her tests are drawn from. Only 16 of them land on checklist lines; the other 44 are standards and vocabularies, information governance from an older edition, and HIM (health information management) careers (Chapter 6 in your book). They show her question style but do not cover the Final on their own.\n• **Ch 12 and Ch 13 course quizzes (20):** your graded quizzes, every key instructor-confirmed (Ch 13 Q5 = observations).\n• **Check Your Understanding (30):** the in-chapter boxes, keys from Appendix B. Where Appendix B and the chapter disagree, the note says so.\n• **Review Questions (28):** end-of-chapter questions; the book has no key, so each answer is worked from the text and the note gives the page.\n\nTextbook: Sayles & Barefield, *Introduction to Information Systems for Health Information Technology*, 5th ed.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Final Review</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">What is inside</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">138 questions + 61 checklist lines</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"174\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Checklist, then the Final Quizlet, the Ch 12 and 13 graded</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">quizzes, the Check Your Understanding boxes and the Review</text><text x=\"110\" y=\"435\" fill=\"#bbb\" font-size=\"22\">Questions. Use the Section menu to jump.</text></svg>",
+        "caption": "How this review is built"
+      }
+    },
+    {
+      "type": "concept",
+      "title": "Final checklist, lines 1–12",
+      "content": "Her Final Review Checklist, lines 1–12 of 61 (Access controls to Biometric identifiers). Say each answer out loud before reading it:\n\n• **Access controls** — software and policies that decide who can view, create or change data, and grant or limit those rights; a HIPAA (Health Insurance Portability and Accountability Act) technical safeguard (unique user ID, emergency access, automatic log-off, encryption) (Ch 12).\n• **Addressable vs. required standards** — required = every CE (covered entity) must do it; addressable = the CE decides if it is reasonable and appropriate, documents the decision, and uses an equivalent if not. Addressable never means optional (Ch 12).\n• **Administrative standards** — the book's term is administrative safeguards: policies and procedures that manage security and staff conduct, such as security management, workforce security, information access management, training and the contingency plan (Ch 12).\n• **Administrative simplification** — HIPAA Title II. Its purpose is to make healthcare business processes such as claims more efficient by standardizing EDI (electronic data interchange); it holds the Transaction and Code Sets, Privacy and Security Rules (Ch 12).\n• **Audit controls** — the HIPAA-required mechanisms that record and examine activity in information systems, so users are held responsible and problems can be investigated (Ch 12).\n• **Audit reduction tools** — review the audit trail against facility criteria and remove routine entries such as backups, so reviewers see only unusual activity (p. 305).\n• **Audit trails** — the log of who did what and when; triggers flag entries to investigate, such as an employee looking up a patient with the same last name (Ch 12).\n• **Auditing** — a retrospective reconstruction of events and independent review of system records and activities (Ch 13).\n• **Baiting** — a social engineering trick that dangles a lure, such as a free download or a thumb drive left in a public place, hoping someone takes it and lets malware in (p. 310).\n• **Benchmark compliance** — the book's term is benchmarking: comparing your results with a similar organization or with regional or national standards (Ch 13).\n• **Biomedical device** — the book calls it a medical device: any instrument, machine or implant used for a medical purpose, such as a pacemaker or fetal monitor; a risk because many lack antivirus and encryption (p. 308).\n• **Biometric identifiers** — physical traits used to prove identity, such as fingerprints, retinal scans, face or voice; something you ARE (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist 1–12</text><text x=\"550\" y=\"112\" fill=\"#888\" font-size=\"23\" text-anchor=\"middle\">Access controls to Biometric identifiers</text><rect x=\"60\" y=\"150\" width=\"980\" height=\"544\" rx=\"20\" fill=\"rgba(99,102,241,0.12)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"100\" y=\"200\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">1.</text><text x=\"150\" y=\"200\" fill=\"#fff\" font-size=\"22\">Access controls</text><text x=\"100\" y=\"242\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">2.</text><text x=\"150\" y=\"242\" fill=\"#fff\" font-size=\"22\">Addressable vs. required standards</text><text x=\"100\" y=\"284\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">3.</text><text x=\"150\" y=\"284\" fill=\"#fff\" font-size=\"22\">Administrative standards</text><text x=\"100\" y=\"326\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">4.</text><text x=\"150\" y=\"326\" fill=\"#fff\" font-size=\"22\">Administrative simplification</text><text x=\"100\" y=\"368\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">5.</text><text x=\"150\" y=\"368\" fill=\"#fff\" font-size=\"22\">Audit controls</text><text x=\"100\" y=\"410\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">6.</text><text x=\"150\" y=\"410\" fill=\"#fff\" font-size=\"22\">Audit reduction tools</text><text x=\"100\" y=\"452\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">7.</text><text x=\"150\" y=\"452\" fill=\"#fff\" font-size=\"22\">Audit trails</text><text x=\"100\" y=\"494\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">8.</text><text x=\"150\" y=\"494\" fill=\"#fff\" font-size=\"22\">Auditing</text><text x=\"100\" y=\"536\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">9.</text><text x=\"150\" y=\"536\" fill=\"#fff\" font-size=\"22\">Baiting</text><text x=\"100\" y=\"578\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">10.</text><text x=\"150\" y=\"578\" fill=\"#fff\" font-size=\"22\">Benchmark compliance</text><text x=\"100\" y=\"620\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">11.</text><text x=\"150\" y=\"620\" fill=\"#fff\" font-size=\"22\">Biomedical device</text><text x=\"100\" y=\"662\" fill=\"#6366f1\" font-size=\"22\" font-weight=\"bold\">12.</text><text x=\"150\" y=\"662\" fill=\"#fff\" font-size=\"22\">Biometric identifiers</text></svg>",
+        "caption": "Final checklist lines 1–12"
+      }
+    },
+    {
+      "type": "concept",
+      "title": "Final checklist, lines 13–24",
+      "content": "Her Final Review Checklist, lines 13–24 of 61 (Bots to Context-based authentication). Say each answer out loud before reading it:\n\n• **Bots** — programs that do automated tasks; good ones fill forms, bad ones steal passwords, record keystrokes or form botnets; CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart) and firewalls block them (Ch 12).\n• **Bring your own device (BYOD)** — providers using their personal phone or tablet to reach ePHI (electronic protected health information); if allowed, policy must cover encryption and remote wipe (p. 314).\n• **Business associate agreement (BAA)** — the contract that has the business associate protect ePHI, report breaches to the CE (covered entity), and return or destroy PHI (protected health information) at the end (p. 301).\n• **Examples of business associates** — outside companies that handle PHI for a CE: contract coders, transcription services, billing companies, consultants, cloud and shredding vendors (Ch 12).\n• **Compliance plan** — a program set up to make sure the organization follows the regulations; the OIG (Office of Inspector General)'s seven elements include written policies, a compliance officer, training, communication, auditing and monitoring, enforcement and prompt response (Ch 13).\n• **Corrective action plan (CAP)** — the written, specific plan with deadlines that fixes what an audit or OCR (Office for Civil Rights) found wrong; it is part of a resolution agreement (Ch 13).\n• **CAPTCHA** — used with usernames and passwords to stop computerized break-in attempts: pick images, check a box, or type wavy text (p. 303).\n• **CHPS** — Certified in Healthcare Privacy and Security, AHIMA (American Health Information Management Association)'s healthcare-specific privacy and security credential (Ch 12).\n• **CISM** — Certified Information Security Manager, ISACA's international security management credential (Ch 12).\n• **CISSP** — Certified Information Systems Security Professional, the generic security credential from (ISC)2 (Ch 12).\n• **Code set** — a set of codes used to encode data elements; HIPAA (Health Insurance Portability and Accountability Act) mandates ICD-10-CM (International Classification of Diseases, 10th Revision, Clinical Modification), ICD-10-PCS (International Classification of Diseases, 10th Revision, Procedure Coding System), CPT-4 (Current Procedural Terminology, 4th edition), HCPCS (Healthcare Common Procedure Coding System), CDT-2 (Code on Dental Procedures and Nomenclature) and NDC (p. 288).\n• **Context-based authentication** — limits access by identity and role and also by location and time; the quality nurse who works shifts on a nursing unit is the book's example (p. 302).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist 13–24</text><text x=\"550\" y=\"112\" fill=\"#888\" font-size=\"23\" text-anchor=\"middle\">Bots to Context-based authentication</text><rect x=\"60\" y=\"150\" width=\"980\" height=\"544\" rx=\"20\" fill=\"rgba(139,92,246,0.12)\" stroke=\"#8b5cf6\" stroke-width=\"3\"/><text x=\"100\" y=\"200\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">1.</text><text x=\"150\" y=\"200\" fill=\"#fff\" font-size=\"22\">Bots</text><text x=\"100\" y=\"242\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">2.</text><text x=\"150\" y=\"242\" fill=\"#fff\" font-size=\"22\">Bring your own device (BYOD)</text><text x=\"100\" y=\"284\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">3.</text><text x=\"150\" y=\"284\" fill=\"#fff\" font-size=\"22\">Business associate agreement (BAA)</text><text x=\"100\" y=\"326\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">4.</text><text x=\"150\" y=\"326\" fill=\"#fff\" font-size=\"22\">Examples of business associates</text><text x=\"100\" y=\"368\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">5.</text><text x=\"150\" y=\"368\" fill=\"#fff\" font-size=\"22\">Compliance plan</text><text x=\"100\" y=\"410\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">6.</text><text x=\"150\" y=\"410\" fill=\"#fff\" font-size=\"22\">Corrective action plan (CAP)</text><text x=\"100\" y=\"452\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">7.</text><text x=\"150\" y=\"452\" fill=\"#fff\" font-size=\"22\">CAPTCHA</text><text x=\"100\" y=\"494\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">8.</text><text x=\"150\" y=\"494\" fill=\"#fff\" font-size=\"22\">CHPS</text><text x=\"100\" y=\"536\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">9.</text><text x=\"150\" y=\"536\" fill=\"#fff\" font-size=\"22\">CISM</text><text x=\"100\" y=\"578\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">10.</text><text x=\"150\" y=\"578\" fill=\"#fff\" font-size=\"22\">CISSP</text><text x=\"100\" y=\"620\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">11.</text><text x=\"150\" y=\"620\" fill=\"#fff\" font-size=\"22\">Code set</text><text x=\"100\" y=\"662\" fill=\"#8b5cf6\" font-size=\"22\" font-weight=\"bold\">12.</text><text x=\"150\" y=\"662\" fill=\"#fff\" font-size=\"22\">Context-based authentication</text></svg>",
+        "caption": "Final checklist lines 13–24"
+      }
+    },
+    {
+      "type": "concept",
+      "title": "Final checklist, lines 25–36",
+      "content": "Her Final Review Checklist, lines 25–36 of 61 (Contingency plan to HHS (US Department of Health and Human Services) Office for Civil Rights). Say each answer out loud before reading it:\n\n• **Contingency plan** — how the business keeps running during an information system emergency: data backup, manual downtime processes, testing, and an application priority list with the EHR (electronic health record) first (Ch 12).\n• **Covered entity (CE)** — a health plan, a healthcare clearinghouse, or a healthcare provider that sends health information electronically for a covered transaction (Ch 12).\n• **Dashboard** — displays the metrics so the chief security officer can see at a glance where the CE stands (Ch 13).\n• **Data analysis** — methods that describe facts, find patterns, develop explanations and test ideas; in an audit it shows what is working and what needs fixing (Ch 13).\n• **Data display** — a way of presenting data: tables, graphs, infographics and other displays (p. 338).\n• **Data at rest vs. data in motion** — at rest = stored on media such as a hard drive; in motion = moving from point A to point B; in use = being looked at or updated (p. 287).\n• **Data loss prevention (DLP)** — tools that keep data at rest, in motion and in use from leaving the organization improperly (Ch 12).\n• **Data recovery** — getting back the data lost in a crash and entering the data captured on paper during the downtime (p. 299).\n• **Degaussing** — using a magnetic field to make the data on media useless; it does not work on solid-state drives (Ch 12).\n• **Denial of service (DoS)** — sending so many transactions that the website or system crashes; DDoS (distributed denial of service) is the same attack from many sources (Ch 12).\n• **DSMOs (designated standard maintenance organizations)** — the six organizations HHS named to maintain the Transaction and Code Sets standards: ASC (Accredited Standards Committee) X12, the ADA (American Dental Association)'s Dental Content Committee, HL7 (Health Level Seven), NCPDP (National Council for Prescription Drug Programs), NUBC (National Uniform Billing Committee) and NUCC (p. 288).\n• **HHS Office for Civil Rights (OCR)** — oversees and enforces the HIPAA (Health Insurance Portability and Accountability Act) Security Rule: takes complaints through intake and review, audits, and awards civil and criminal penalties (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist 25–36</text><text x=\"550\" y=\"112\" fill=\"#888\" font-size=\"23\" text-anchor=\"middle\">Contingency plan to HHS Office for Civil Rights</text><rect x=\"60\" y=\"150\" width=\"980\" height=\"544\" rx=\"20\" fill=\"rgba(59,130,246,0.12)\" stroke=\"#3b82f6\" stroke-width=\"3\"/><text x=\"100\" y=\"200\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">1.</text><text x=\"150\" y=\"200\" fill=\"#fff\" font-size=\"22\">Contingency plan</text><text x=\"100\" y=\"242\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">2.</text><text x=\"150\" y=\"242\" fill=\"#fff\" font-size=\"22\">Covered entity (CE)</text><text x=\"100\" y=\"284\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">3.</text><text x=\"150\" y=\"284\" fill=\"#fff\" font-size=\"22\">Dashboard</text><text x=\"100\" y=\"326\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">4.</text><text x=\"150\" y=\"326\" fill=\"#fff\" font-size=\"22\">Data analysis</text><text x=\"100\" y=\"368\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">5.</text><text x=\"150\" y=\"368\" fill=\"#fff\" font-size=\"22\">Data display</text><text x=\"100\" y=\"410\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">6.</text><text x=\"150\" y=\"410\" fill=\"#fff\" font-size=\"22\">Data at rest vs. data in motion</text><text x=\"100\" y=\"452\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">7.</text><text x=\"150\" y=\"452\" fill=\"#fff\" font-size=\"22\">Data loss prevention (DLP)</text><text x=\"100\" y=\"494\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">8.</text><text x=\"150\" y=\"494\" fill=\"#fff\" font-size=\"22\">Data recovery</text><text x=\"100\" y=\"536\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">9.</text><text x=\"150\" y=\"536\" fill=\"#fff\" font-size=\"22\">Degaussing</text><text x=\"100\" y=\"578\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">10.</text><text x=\"150\" y=\"578\" fill=\"#fff\" font-size=\"22\">Denial of service (DoS)</text><text x=\"100\" y=\"620\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">11.</text><text x=\"150\" y=\"620\" fill=\"#fff\" font-size=\"22\">DSMOs</text><text x=\"100\" y=\"662\" fill=\"#3b82f6\" font-size=\"22\" font-weight=\"bold\">12.</text><text x=\"150\" y=\"662\" fill=\"#fff\" font-size=\"22\">HHS Office for Civil Rights (OCR)</text></svg>",
+        "caption": "Final checklist lines 25–36"
+      }
+    },
+    {
+      "type": "concept",
+      "title": "Final checklist, lines 37–48",
+      "content": "Her Final Review Checklist, lines 37–48 of 61 (Electronic protected health information to Information access management). Say each answer out loud before reading it:\n\n• **Electronic protected health information (ePHI)** — PHI in electronic form; the Security Rule protects only ePHI, not paper or spoken PHI (Ch 12).\n• **Emergency access procedure** — break-the-glass access to ePHI in an emergency; it must record who used it and why, and be audited (Ch 12).\n• **Emergency mode operation plan** — HIPAA's name for the contingency plan: how the CE reacts in an information system emergency (p. 299).\n• **Encryption** — encoding data so only authorized users can read it; symmetric uses one shared key, asymmetric uses a private and a public key (Ch 12).\n• **Evidence** — proof that can be used in a court of law (Ch 13).\n• **External vs. internal audit** — internal = done by the CE's own staff (daily, weekly, monthly); external = done by consultants who do not work for the CE, often yearly (Ch 13).\n• **Field work** — completing the audit: collecting the data and analyzing it, through interviews, reviewing policies and observing staff (p. 335). Your quiz keyed observations as fieldwork.\n• **Firewalls** — the gatekeeper between a public and a private network that controls traffic in and out; part of network security (Ch 12).\n• **Forensics** — finding and keeping proof of a cybercrime: identification, preservation, analysis, documentation, presentation (Ch 12).\n• **HIPAA 1996** — the Health Insurance Portability and Accountability Act; Title II, Administrative Simplification, created the Transaction and Code Sets, Privacy and Security Rules (Ch 12).\n• **Health plan** — pays for the healthcare given to the people it covers (medical, dental, vision); one of the three kinds of covered entity (p. 287).\n• **Information access management** — policies that decide which employees may see what information and what they may do with it (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist 37–48</text><text x=\"550\" y=\"112\" fill=\"#888\" font-size=\"23\" text-anchor=\"middle\">Electronic protected health information to Information access management</text><rect x=\"60\" y=\"150\" width=\"980\" height=\"544\" rx=\"20\" fill=\"rgba(16,185,129,0.12)\" stroke=\"#10b981\" stroke-width=\"3\"/><text x=\"100\" y=\"200\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">1.</text><text x=\"150\" y=\"200\" fill=\"#fff\" font-size=\"22\">Electronic protected health information (ePHI)</text><text x=\"100\" y=\"242\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">2.</text><text x=\"150\" y=\"242\" fill=\"#fff\" font-size=\"22\">Emergency access procedure</text><text x=\"100\" y=\"284\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">3.</text><text x=\"150\" y=\"284\" fill=\"#fff\" font-size=\"22\">Emergency mode operation plan</text><text x=\"100\" y=\"326\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">4.</text><text x=\"150\" y=\"326\" fill=\"#fff\" font-size=\"22\">Encryption</text><text x=\"100\" y=\"368\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">5.</text><text x=\"150\" y=\"368\" fill=\"#fff\" font-size=\"22\">Evidence</text><text x=\"100\" y=\"410\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">6.</text><text x=\"150\" y=\"410\" fill=\"#fff\" font-size=\"22\">External vs. internal audit</text><text x=\"100\" y=\"452\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">7.</text><text x=\"150\" y=\"452\" fill=\"#fff\" font-size=\"22\">Field work</text><text x=\"100\" y=\"494\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">8.</text><text x=\"150\" y=\"494\" fill=\"#fff\" font-size=\"22\">Firewalls</text><text x=\"100\" y=\"536\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">9.</text><text x=\"150\" y=\"536\" fill=\"#fff\" font-size=\"22\">Forensics</text><text x=\"100\" y=\"578\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">10.</text><text x=\"150\" y=\"578\" fill=\"#fff\" font-size=\"22\">HIPAA 1996</text><text x=\"100\" y=\"620\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">11.</text><text x=\"150\" y=\"620\" fill=\"#fff\" font-size=\"22\">Health plan</text><text x=\"100\" y=\"662\" fill=\"#10b981\" font-size=\"22\" font-weight=\"bold\">12.</text><text x=\"150\" y=\"662\" fill=\"#fff\" font-size=\"22\">Information access management</text></svg>",
+        "caption": "Final checklist lines 37–48"
+      }
+    },
+    {
+      "type": "concept",
+      "title": "Final checklist, lines 49–61",
+      "content": "Her Final Review Checklist, lines 49–61 of 61 (Information system activity review to Visual observation). Say each answer out loud before reading it:\n\n• **Information system activity review** — the required review of logs, access reports and incident reports for inappropriate use of ePHI (electronic protected health information); HIPAA (Health Insurance Portability and Accountability Act) does not say how often (Ch 12).\n• **Integrity** — protecting data from improper change or corruption, stored or in transmission; part of the CIA (confidentiality, integrity, availability) triad (Ch 12).\n• **Intrusion detection system (IDS)** — watches for intruders and notifies staff; an IPS (intrusion prevention system) also acts to stop them (Ch 12).\n• **Malicious software** — malware: virus, worm, Trojan, spyware (captures keystrokes), ransomware (locks you out), bots, and phishing as the delivery trick (Ch 12).\n• **Metrics** — what you measure to track progress and find problems (Ch 13).\n• **Monitoring** — assessing whether the compliance program and its controls are working; part of the auditing process (Ch 13).\n• **Network security** — protecting data moving across the network with firewalls and encryption; HIPAA requires it, and penetration testing checks it (p. 306).\n• **Objective evidence** — fact-based proof that standards were either met or not (p. 336).\n• **Process, product and system audit** — process = tasks meet standards; product = a product or service meets requirements; system = the system or program used is appropriate and effective (Ch 13).\n• **Resolution agreement** — the agreement between OCR (Office for Civil Rights) and a CE (covered entity) or BA (business associate) that describes the failure, any civil money penalty, and a corrective action plan (Ch 13).\n• **Standard** — a scientifically based statement of expected behavior that outcomes can be measured against (Ch 13).\n• **Threshold** — the desired level of performance for a metric, the goal to meet or exceed (Ch 13).\n• **Visual observation** — gathering evidence by watching, such as walking the floor to check monitors are turned away and no passwords are written down (p. 336).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist 49–61</text><text x=\"550\" y=\"112\" fill=\"#888\" font-size=\"23\" text-anchor=\"middle\">Information system activity review to Visual observation</text><rect x=\"60\" y=\"150\" width=\"980\" height=\"586\" rx=\"20\" fill=\"rgba(245,158,11,0.12)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"100\" y=\"200\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">1.</text><text x=\"150\" y=\"200\" fill=\"#fff\" font-size=\"22\">Information system activity review</text><text x=\"100\" y=\"242\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">2.</text><text x=\"150\" y=\"242\" fill=\"#fff\" font-size=\"22\">Integrity</text><text x=\"100\" y=\"284\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">3.</text><text x=\"150\" y=\"284\" fill=\"#fff\" font-size=\"22\">Intrusion detection system (IDS)</text><text x=\"100\" y=\"326\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">4.</text><text x=\"150\" y=\"326\" fill=\"#fff\" font-size=\"22\">Malicious software</text><text x=\"100\" y=\"368\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">5.</text><text x=\"150\" y=\"368\" fill=\"#fff\" font-size=\"22\">Metrics</text><text x=\"100\" y=\"410\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">6.</text><text x=\"150\" y=\"410\" fill=\"#fff\" font-size=\"22\">Monitoring</text><text x=\"100\" y=\"452\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">7.</text><text x=\"150\" y=\"452\" fill=\"#fff\" font-size=\"22\">Network security</text><text x=\"100\" y=\"494\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">8.</text><text x=\"150\" y=\"494\" fill=\"#fff\" font-size=\"22\">Objective evidence</text><text x=\"100\" y=\"536\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">9.</text><text x=\"150\" y=\"536\" fill=\"#fff\" font-size=\"22\">Process, product and system audit</text><text x=\"100\" y=\"578\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">10.</text><text x=\"150\" y=\"578\" fill=\"#fff\" font-size=\"22\">Resolution agreement</text><text x=\"100\" y=\"620\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">11.</text><text x=\"150\" y=\"620\" fill=\"#fff\" font-size=\"22\">Standard</text><text x=\"100\" y=\"662\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">12.</text><text x=\"150\" y=\"662\" fill=\"#fff\" font-size=\"22\">Threshold</text><text x=\"100\" y=\"704\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">13.</text><text x=\"150\" y=\"704\" fill=\"#fff\" font-size=\"22\">Visual observation</text></svg>",
+        "caption": "Final checklist lines 49–61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The CE (covered entity) has a policy that only authorized individuals will be allowed in the data center. This is known as _____.",
+      "options": [
+        {
+          "text": "Audit trail",
+          "correct": false,
+          "why": "An audit trail records who did what in the system. It does not control who walks into the data center."
+        },
+        {
+          "text": "Facility access control",
+          "correct": true
+        },
+        {
+          "text": "Risk analysis",
+          "correct": false,
+          "why": "A risk analysis finds the threats and weak spots. It is not the rule that limits who enters a room."
+        },
+        {
+          "text": "Security management plan",
+          "correct": false,
+          "why": "A security management plan holds the overall security policies. Limiting entry to a room is facility access control, a physical safeguard."
+        }
+      ],
+      "explanation": "**Facility access control.** **Checklist: Define and explain access controls.** Facility access controls are a HIPAA (Health Insurance Portability and Accountability Act) physical safeguard: policies limiting physical access to systems and the places they are housed (Ch 12). The checklist's access controls line covers the technical side (software limiting who can view or modify data).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q1 · Quizlet HW #188</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Access controls</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 188 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #188: question 1"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "What is the phrase used to describe the generic routine transactions between any computer or information systems, between healthcare facilities, using standards communication methods?",
+      "options": [
+        {
+          "text": "UMLS (Unified Medical Language System)",
+          "correct": false,
+          "why": "UMLS (Unified Medical Language System) links medical vocabularies. It is not the term for routine electronic transactions."
+        },
+        {
+          "text": "GEMS (General Equivalence Mappings)",
+          "correct": false,
+          "why": "GEMs (General Equivalence Mappings) map ICD-9-CM (International Classification of Diseases, 9th Revision, Clinical Modification) codes to ICD-10-CM (International Classification of Diseases, 10th Revision, Clinical Modification). They are not transactions."
+        },
+        {
+          "text": "EDI (electronic data interchange)",
+          "correct": true
+        },
+        {
+          "text": "ICD-10-CM (International Classification of Diseases, 10th Revision, Clinical Modification)",
+          "correct": false,
+          "why": "ICD-10-CM (International Classification of Diseases, 10th Revision, Clinical Modification) is a diagnosis code set, not a way to send transactions."
+        }
+      ],
+      "explanation": "**EDI.** **Checklist: Describe administrative simplification.** Electronic data interchange is the point of HIPAA (Health Insurance Portability and Accountability Act) administrative simplification: standardizing the electronic transactions (claims, eligibility, remittance) so business processes are efficient (Ch 12, p. 287).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q2 · Quizlet HW #174</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Administrative simplification</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 174 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #174: question 2"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The computer notified me that a user accessed the PHI (protected health information) of a patient who is a celebrity. This is an example of a(n) _____.",
+      "options": [
+        {
+          "text": "Authentication",
+          "correct": false,
+          "why": "Authentication proves a user is who they say they are. It does not flag what they looked at."
+        },
+        {
+          "text": "Trigger",
+          "correct": true
+        },
+        {
+          "text": "Transmission security",
+          "correct": false,
+          "why": "Transmission security protects data while it moves across a network."
+        },
+        {
+          "text": "Integrity",
+          "correct": false,
+          "why": "Integrity means data was not changed without permission. The alert about a celebrity record is a trigger."
+        }
+      ],
+      "explanation": "**Trigger.** **Checklist: Explain audit trails.** A trigger is an audit-trail rule that flags an entry needing investigation, such as a celebrity's record being opened (Ch 12, p. 305).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q3 · Quizlet HW #189</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Audit trails</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 189 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #189: question 3"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "What process must Colin, the HIM (health information management) operations manager, perform to ensure that all patient information is contained within the correct electronic file in the EHR (electronic health record)?",
+      "options": [
+        {
+          "text": "Data modeling",
+          "correct": false,
+          "why": "Data modeling plans how a database is built. It does not check that records are in the right file."
+        },
+        {
+          "text": "Data mapping",
+          "correct": false,
+          "why": "Data mapping links matching terms or codes between two systems."
+        },
+        {
+          "text": "Data audit",
+          "correct": true
+        },
+        {
+          "text": "Data architecture",
+          "correct": false,
+          "why": "Data architecture is the overall design of how data is stored and moves."
+        }
+      ],
+      "explanation": "**Data audit.** **Checklist: Define auditing.** A data audit checks that patient information sits in the correct record. Chapter 13 defines auditing as the retrospective reconstruction of events and independent review of records and activities.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q4 · Quizlet HW #208</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Auditing</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 208 of 166–225 · Chapter 13 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #208: question 4"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "To access PHI (protected health information), the user enters a user name and places their thumb in a reader. This is an example of what?",
+      "options": [
+        {
+          "text": "Two-factor authentication",
+          "correct": true
+        },
+        {
+          "text": "Token",
+          "correct": false,
+          "why": "A token is a device you carry, something you have. This question uses a user name and a thumbprint, not a token."
+        },
+        {
+          "text": "Biometric",
+          "correct": false,
+          "why": "The thumbprint is a biometric, but the user name plus the thumbprint together make two-factor authentication."
+        },
+        {
+          "text": "One factor authentication",
+          "correct": false,
+          "why": "One-factor uses only one type. A user name (something you know) and a thumbprint (something you are) are two types."
+        }
+      ],
+      "explanation": "**Two-factor authentication.** **Checklist: Explain biometric identifiers.** Username (something you know) plus thumbprint (something you are) = two-factor authentication. The thumbprint alone is a biometric identifier (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q5 · Quizlet HW #192</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Biometric identifiers</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 192 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #192: question 5"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A nurse who works in quality improvement also works on the nursing unit on occasion. Identify the authentication method that would give her access based on her role at the time.",
+      "options": [
+        {
+          "text": "Context-based",
+          "correct": true
+        },
+        {
+          "text": "Role-based",
+          "correct": false,
+          "why": "Role-based access is set by job title and does not change by where she works."
+        },
+        {
+          "text": "Emergency access procedure",
+          "correct": false,
+          "why": "Emergency access procedure is break-the-glass access in an emergency, not a normal shift."
+        },
+        {
+          "text": "User-based",
+          "correct": false,
+          "why": "User-based access is set for one person and does not change by where or when she works."
+        }
+      ],
+      "explanation": "**Context-based.** **Checklist: Describe context-based authentication.** Context-based authentication limits access by identity, role, and location and time; the nurse gets unit access only when working the unit (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q6 · Quizlet HW #182</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Context-based authentication</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 182 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #182: question 6"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The information system crashed. It is now working but data was lost. Identify the process that needs to be performed.",
+      "options": [
+        {
+          "text": "Data integrity",
+          "correct": false,
+          "why": "Data integrity means data was not changed without permission. It is not the process of getting lost data back."
+        },
+        {
+          "text": "Data recovery",
+          "correct": true
+        },
+        {
+          "text": "Firewall",
+          "correct": false,
+          "why": "A firewall controls traffic coming into a network. It does not restore lost data."
+        },
+        {
+          "text": "Audit trail",
+          "correct": false,
+          "why": "An audit trail records what users did. It does not bring back lost data."
+        }
+      ],
+      "explanation": "**Data recovery.** **Checklist: Describe data recovery.** Data recovery: recouping data lost in a crash plus entering the data captured during the downtime to restore the system to its original state (Ch 12, p. 299).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q7 · Quizlet HW #191</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Data recovery</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 191 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #191: question 7"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "When Walgreens and CVS fill prescriptions for their older customers and then electronically bill Medicare for reimbursement, which messaging standards do they use?",
+      "options": [
+        {
+          "text": "NDC (National Drug Code)",
+          "correct": false,
+          "why": "NDC (National Drug Code) identifies the drug itself. It is a code set, not the billing message standard."
+        },
+        {
+          "text": "NCPDP (National Council for Prescription Drug Programs)",
+          "correct": true
+        },
+        {
+          "text": "RxNorm",
+          "correct": false,
+          "why": "RxNorm names clinical drugs. It is not the standard pharmacies use to bill."
+        },
+        {
+          "text": "LOINC (Logical Observation Identifiers Names and Codes)",
+          "correct": false,
+          "why": "LOINC (Logical Observation Identifiers Names and Codes) is for lab tests, not pharmacy billing."
+        }
+      ],
+      "explanation": "**NCPDP (National Council for Prescription Drug Programs).** **Checklist: Define DSMOs (designated standard maintenance organizations).** NCPDP is the pharmacy transaction standard and one of the six DSMOs HHS (US Department of Health and Human Services) assigned to maintain the Transaction and Code Sets standards (Ch 12, p. 288).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q8 · Quizlet HW #176</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">DSMOs</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 176 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #176: question 8"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which organization is heavily involved in data content standards for the exchange of clinical documents?",
+      "options": [
+        {
+          "text": "SDO (standards development organization)",
+          "correct": false,
+          "why": "SDO (standards development organization) is a type of group, not a specific one. HL7 is the SDO for clinical documents."
+        },
+        {
+          "text": "SNOMED-CT (Systematized Nomenclature of Medicine Clinical Terms)",
+          "correct": false,
+          "why": "SNOMED CT (Systematized Nomenclature of Medicine Clinical Terms) is a vocabulary of medical terms, not a document standard."
+        },
+        {
+          "text": "ANSI (American National Standards Institute)",
+          "correct": false,
+          "why": "ANSI (American National Standards Institute) accredits SDOs. It does not write clinical document standards."
+        },
+        {
+          "text": "HL7 (Health Level Seven)",
+          "correct": true
+        }
+      ],
+      "explanation": "**HL7 (Health Level Seven).** **Checklist: Define DSMOs (designated standard maintenance organizations).** HL7 is the ANSI-accredited SDO (standards development organization) for exchanging electronic health information and one of the six DSMOs (Ch 9, p. 212; Ch 12, p. 288).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q9 · Quizlet HW #177</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">DSMOs</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 177 of 166–225 · Chapter 9 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #177: question 9"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "What information process must the legal counsel of Smithville Hospital perform in order to prepare a lawsuit against the hospital?",
+      "options": [
+        {
+          "text": "IG (information governance)",
+          "correct": false,
+          "why": "IG (information governance) is managing information across the organization. It is not the legal process of gathering records for a lawsuit."
+        },
+        {
+          "text": "e-discovery",
+          "correct": true
+        },
+        {
+          "text": "Transparency",
+          "correct": false,
+          "why": "Transparency means being open. It is not a legal process."
+        },
+        {
+          "text": "EIM (enterprise information management)",
+          "correct": false,
+          "why": "EIM (enterprise information management) is managing information across the organization, not preparing for a lawsuit."
+        }
+      ],
+      "explanation": "**e-discovery.** **Checklist: Explain what counts as evidence.** e-Discovery is the legal process of producing electronic records as evidence for litigation; Chapter 12 discusses discovery when defining spoliation (p. 298).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q10 · Quizlet HW #207</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Evidence</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 207 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #207: question 10"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Data required by a court case was deleted by the attending physician. The attorney for the opposing side has found out that the data has been deleted and has accused the CE (covered entity) of _____.",
+      "options": [
+        {
+          "text": "A security breech",
+          "correct": false,
+          "why": "A breach is unauthorized access or release of PHI (protected health information). Deleting data needed for court is spoliation."
+        },
+        {
+          "text": "Mitigation",
+          "correct": false,
+          "why": "Mitigation lessens the harm after a breach, like credit monitoring."
+        },
+        {
+          "text": "Spoliation",
+          "correct": true
+        },
+        {
+          "text": "Information access management",
+          "correct": false,
+          "why": "Information access management decides who can see what. It is not destroying evidence."
+        }
+      ],
+      "explanation": "**Spoliation.** **Checklist: Define forensics.** Spoliation: evidence inappropriately destroyed or hidden when it is needed during discovery (Ch 12, p. 298). Forensics is the process of preserving and gathering that evidence.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q11 · Quizlet HW #186</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Forensics</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 186 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #186: question 11"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Unfortunately the facility had a hacker invade the EHR (electronic health record). What is the process that should be used to gather evidence?",
+      "options": [
+        {
+          "text": "Spoliation",
+          "correct": false,
+          "why": "Spoliation is destroying evidence. Forensics is gathering it."
+        },
+        {
+          "text": "Mitigation",
+          "correct": false,
+          "why": "Mitigation lessens the harm after a breach. It does not gather evidence."
+        },
+        {
+          "text": "Security event",
+          "correct": false,
+          "why": "A security event is poor practice with no harm. A hacker getting in is an incident, and forensics gathers the evidence."
+        },
+        {
+          "text": "Forensics",
+          "correct": true
+        }
+      ],
+      "explanation": "**Forensics.** **Checklist: Define forensics.** Forensics: identification, preservation, analysis, documentation and presentation of evidence of a cybercrime (Ch 12, p. 340 steps in Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q12 · Quizlet HW #193</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Forensics</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 193 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #193: question 12"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An employee received an email that he thought was from the information technology department. He provided personal information. He was tricked by _____.",
+      "options": [
+        {
+          "text": "Phishing",
+          "correct": true
+        },
+        {
+          "text": "Ransomware",
+          "correct": false,
+          "why": "Ransomware locks you out of your system until you pay. It does not trick you into giving information."
+        },
+        {
+          "text": "Virus",
+          "correct": false,
+          "why": "A virus is malware that attaches to a file. Being tricked by an email is phishing."
+        },
+        {
+          "text": "Bot",
+          "correct": false,
+          "why": "A bot does automated tasks. Being tricked by a fake email is phishing."
+        }
+      ],
+      "explanation": "**Phishing.** **Checklist: Explain malicious software.** Phishing is social engineering by e-mail: tricking the user into giving information. The book lists ten social-engineering types including phishing, vishing, baiting, pretexting and quid pro quo (Ch 12, p. 310).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q13 · Quizlet HW #184</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Malicious software</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 184 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #184: question 13"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Our CE (covered entity) cannot access the data in the EHR (electronic health record) due a type of malware. The CE has been asked to pay $10,000 to get access back. This is known as _____.",
+      "options": [
+        {
+          "text": "Phishing",
+          "correct": false,
+          "why": "Phishing is a trick email. It can deliver ransomware, but being locked out until you pay is ransomware."
+        },
+        {
+          "text": "Ransomware",
+          "correct": true
+        },
+        {
+          "text": "Bot",
+          "correct": false,
+          "why": "A bot does automated tasks. Demanding payment to unlock data is ransomware."
+        },
+        {
+          "text": "Virus",
+          "correct": false,
+          "why": "A virus attaches to a file and spreads. Demanding payment to unlock data is ransomware."
+        }
+      ],
+      "explanation": "**Ransomware.** **Checklist: Explain malicious software.** Ransomware is malware that prohibits access to information systems until payment is made; about 75 percent is triggered by phishing (Ch 12, p. 309).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q14 · Quizlet HW #187</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Malicious software</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 187 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #187: question 14"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "One of the challenges of standards is _____.",
+      "options": [
+        {
+          "text": "They are very expensive to implement",
+          "correct": false,
+          "why": "Cost is not the challenge her key names. The problem is that standards can be read in different ways."
+        },
+        {
+          "text": "The Joint Commission must approve all of them",
+          "correct": false,
+          "why": "The Joint Commission does not approve standards."
+        },
+        {
+          "text": "Some can be interpreted differently by different entities",
+          "correct": true
+        },
+        {
+          "text": "They must all be approved by the ONC (Office of the National Coordinator for Health Information Technology)",
+          "correct": false,
+          "why": "The ONC (Office of the National Coordinator for Health Information Technology) does not approve all standards. Standards come from SDOs (standards development organizations)."
+        }
+      ],
+      "explanation": "**Some can be interpreted differently by different entities.** **Checklist: Define standard.** The nearest 5th-edition statement is that EHR (electronic health record) standards lack specificity (Ch 9, slide 22); Chapter 13 defines a standard as a scientifically based statement of expected behavior that outcomes are measured against.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q15 · Quizlet HW #169</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Standard</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 169 of 166–225 · Chapter 9 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #169: question 15"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The term used to describe an evidenced-based statement that identifies the ideal against which other things are measured is a _____.",
+      "options": [
+        {
+          "text": "Outcome",
+          "correct": false,
+          "why": "An outcome is the result of care. The standard is what outcomes are measured against."
+        },
+        {
+          "text": "Standard",
+          "correct": true
+        },
+        {
+          "text": "Process",
+          "correct": false,
+          "why": "A process is how something is done. It is not the ideal used to measure."
+        },
+        {
+          "text": "Criteria",
+          "correct": false,
+          "why": "Criteria are details used in measuring, but the book's term for the ideal is standard."
+        }
+      ],
+      "explanation": "**Standard.** **Checklist: Define standard.** Chapter 13: a standard is a scientifically based statement of expected behavior against which outcomes can be measured; metrics and thresholds measure performance against it.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q16 · Quizlet HW #173</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Standard</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 173 of 166–225 · Chapter 13 · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #173: question 16"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A letter was sent to patients telling them their PHI (protected health information) had been accessed by a hacker and that the healthcare facility would provide monitoring of their credit for one year. This is an example of what?",
+      "options": [
+        {
+          "text": "Forensics method",
+          "correct": false,
+          "why": "Forensics gathers evidence of a cybercrime. Telling patients and paying for credit monitoring lessens the harm."
+        },
+        {
+          "text": "Audit control",
+          "correct": false,
+          "why": "Audit controls record activity in the system."
+        },
+        {
+          "text": "Mitigation",
+          "correct": true
+        },
+        {
+          "text": "Risk assessment",
+          "correct": false,
+          "why": "A risk assessment finds risks before something happens. This was a response after the breach."
+        }
+      ],
+      "explanation": "**Mitigation.** **Not a checklist line (Chapter 12 security).** Mitigation: reducing the harmful effects of a breach after it happens, such as notifying patients and offering credit monitoring (Ch 12). Forensics gathers evidence; audit controls record activity.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q17 · Quizlet HW #181</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Chapter 12</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">security</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 181 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #181: question 17"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A user had trouble remembering his password so he decided to write it down. No one obtained access to it and used it, so this is a _____.",
+      "options": [
+        {
+          "text": "Security incident",
+          "correct": false,
+          "why": "A security incident is an attempted or successful unauthorized access. No one used the password, so it is only an event."
+        },
+        {
+          "text": "Security event",
+          "correct": true
+        },
+        {
+          "text": "Audit control",
+          "correct": false,
+          "why": "Audit controls record activity in the system. Writing down a password is not an audit control."
+        },
+        {
+          "text": "Information system activity review",
+          "correct": false,
+          "why": "Information system activity review is checking logs and reports. It is not what this situation is called."
+        }
+      ],
+      "explanation": "**Security event.** **Not a checklist line (Chapter 12 security).** A security **event** is poor practice with no harm (a written-down password nobody used). A security **incident** is attempted or successful unauthorized access, use, disclosure, modification or destruction (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q18 · Quizlet HW #183</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Chapter 12</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">security</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 183 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #183: question 18"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Connection to ePHI (electronic protected health information) via the Internet has benefits but it is also a(n) _____.",
+      "options": [
+        {
+          "text": "Vulnerability",
+          "correct": true
+        },
+        {
+          "text": "Integrity issues",
+          "correct": false,
+          "why": "Integrity issues are about data being changed without permission. Internet connection is a weak spot, which is a vulnerability."
+        },
+        {
+          "text": "Threat",
+          "correct": false,
+          "why": "A threat is what could take advantage of a weak spot, like a hacker. The internet connection is the weak spot itself."
+        },
+        {
+          "text": "Security incident",
+          "correct": false,
+          "why": "A security incident is when something actually happens. Nothing happened yet."
+        }
+      ],
+      "explanation": "**Vulnerability.** **Not a checklist line (Chapter 12 security).** A vulnerability is a weakness that could be exploited (internet connectivity); a threat is what could exploit it (a hacker); an incident is when it happens (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q19 · Quizlet HW #185</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Chapter 12</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">security</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 185 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #185: question 19"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The healthcare facility wants to do all it can to prevent downtime. Identify the concept that can help with this goal.",
+      "options": [
+        {
+          "text": "Facility access control",
+          "correct": false,
+          "why": "Facility access control limits who enters a room. It does not keep systems running."
+        },
+        {
+          "text": "Emergency access procedures",
+          "correct": false,
+          "why": "Emergency access procedure gives access in an emergency. It does not prevent downtime."
+        },
+        {
+          "text": "Redundancy",
+          "correct": true
+        },
+        {
+          "text": "Integrity",
+          "correct": false,
+          "why": "Integrity is about data not being changed. It does not prevent downtime."
+        }
+      ],
+      "explanation": "**Redundancy.** **Not a checklist line (Chapter 12 security).** Redundancy duplicates data, hardware, cables and other components so a single failure does not cause downtime (Ch 12). Emergency access procedures are for break-the-glass access, not prevention.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q20 · Quizlet HW #190</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Chapter 12</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">security</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 190 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #190: question 20"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which of the following is a strong password?",
+      "options": [
+        {
+          "text": "1234",
+          "correct": false,
+          "why": "1234 is a simple number sequence, which is easy to guess."
+        },
+        {
+          "text": "jsmith",
+          "correct": false,
+          "why": "jsmith is a name and user ID, which is easy to guess."
+        },
+        {
+          "text": "rachel",
+          "correct": false,
+          "why": "rachel is a name, which is easy to guess."
+        },
+        {
+          "text": "Xerh54=",
+          "correct": true
+        }
+      ],
+      "explanation": "**Xerh54=.** **Not a checklist line (Chapter 12 security).** A strong password mixes upper and lower case, numbers and symbols and is not a name or sequence. Not a checklist line, but basic Chapter 12 security.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q21 · Quizlet HW #194</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Chapter 12</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">security</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 194 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #194: question 21"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which of the following is an example of a security incident?",
+      "options": [
+        {
+          "text": "Shared log-on",
+          "correct": false,
+          "why": "A shared log-on is poor practice, but nothing was destroyed or accessed by someone else, so it is a security event."
+        },
+        {
+          "text": "Monitor left on and unattended however no one accessed the information",
+          "correct": false,
+          "why": "A monitor left on with no one accessing the information is a security event, not an incident."
+        },
+        {
+          "text": "Contract maintenance staff repairing computer without supervision by your staff",
+          "correct": false,
+          "why": "Unsupervised repair staff is poor practice, but nothing happened, so it is a security event."
+        },
+        {
+          "text": "Virus attack that destroyed files",
+          "correct": true
+        }
+      ],
+      "explanation": "**Virus attack that destroyed files.** **Not a checklist line (Chapter 12 security).** A virus attack that destroyed files is a security incident (actual unauthorized destruction). The other three are security events: poor practice with no harm done (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q22 · Quizlet HW #195</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Chapter 12</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">security</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 195 of 166–225 · Chapter 12 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #195: question 22"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "ABC Hospital needs to buy a new EHR (electronic health record) system. To make sure that the EHR meets all HIT (health information technology)/HIE (health information exchange) standards, the hospital should do which of the following?",
+      "options": [
+        {
+          "text": "Purchase a CEHRT (certified electronic health record technology)",
+          "correct": true
+        },
+        {
+          "text": "Verify the choice of EHR (electronic health record) with The Joint Commission",
+          "correct": false,
+          "why": "The Joint Commission accredits hospitals. It does not certify EHRs."
+        },
+        {
+          "text": "Take the vendor's word for it",
+          "correct": false,
+          "why": "Taking the vendor's word does not prove anything. A CEHRT (certified electronic health record technology) is tested and certified."
+        },
+        {
+          "text": "Verify the choice of EHR (electronic health record) with AHIMA (American Health Information Management Association)",
+          "correct": false,
+          "why": "AHIMA (American Health Information Management Association) does not certify EHRs."
+        }
+      ],
+      "explanation": "**Purchase a CEHRT (certified electronic health record technology).** **Not a checklist line (Standards and vocabularies).** CEHRT: certified EHR technology, tested by an accredited lab and certified by an ONC-Authorized Certification Body (Ch 9). An Exam 3 topic that reappears here.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q23 · Quizlet HW #166</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Standards and</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">vocabularies</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 166 of 166–225 · Chapter 9 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #166: question 23"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An independent lab provides most of the lab facilities and testing procedures for the outpatient physician practices in your city. What vocabulary standards must they adhere to?",
+      "options": [
+        {
+          "text": "DICOM (Digital Imaging and Communications in Medicine)",
+          "correct": false,
+          "why": "DICOM (Digital Imaging and Communications in Medicine) is for images like x-rays, not lab tests."
+        },
+        {
+          "text": "NCPDP (National Council for Prescription Drug Programs)",
+          "correct": false,
+          "why": "NCPDP (National Council for Prescription Drug Programs) is for pharmacy transactions."
+        },
+        {
+          "text": "LOINC (Logical Observation Identifiers Names and Codes)",
+          "correct": true
+        },
+        {
+          "text": "NLM (National Library of Medicine)",
+          "correct": false,
+          "why": "NLM (National Library of Medicine) is a library and agency, not a lab vocabulary standard."
+        }
+      ],
+      "explanation": "**LOINC (Logical Observation Identifiers Names and Codes).** **Not a checklist line (Standards and vocabularies).** LOINC is the laboratory and clinical-test terminology used by the LIS (Ch 8).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q24 · Quizlet HW #167</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Standards and</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">vocabularies</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 167 of 166–225 · Chapter 8 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #167: question 24"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Committee E31 on Healthcare Informatics belongs to which of the following organizations?",
+      "options": [
+        {
+          "text": "HL-7 (Health Level Seven)",
+          "correct": false,
+          "why": "HL7 (Health Level Seven) is a different standards group. Committee E31 is part of ASTM."
+        },
+        {
+          "text": "ASTM (ASTM International, formerly the American Society for Testing and Materials)",
+          "correct": true
+        },
+        {
+          "text": "ANSI (American National Standards Institute)",
+          "correct": false,
+          "why": "ANSI (American National Standards Institute) accredits standards groups. It does not have Committee E31."
+        },
+        {
+          "text": "SNOMED (Systematized Nomenclature of Medicine)",
+          "correct": false,
+          "why": "SNOMED (Systematized Nomenclature of Medicine) is a vocabulary, not an organization with committees like E31."
+        }
+      ],
+      "explanation": "**ASTM.** **Not a checklist line (Standards and vocabularies).** ASTM International's Committee E31 is its healthcare informatics committee; the 5th edition mentions ASTM only as the SDO (standards development organization) behind the CCR (Ch 9, p. 212).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q25 · Quizlet HW #168</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Standards and</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">vocabularies</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 168 of 166–225 · Chapter 9 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #168: question 25"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Radiology Associates is a large group practice of radiologist that provide outpatient services for x-rays, MRIs (magnetic resonance imagings), CT (computed tomography) and PET (positron emission tomography) scans, and ultrasounds for local hospitals and clinics. Which messaging standards do they abide by?",
+      "options": [
+        {
+          "text": "DICOM (Digital Imaging and Communications in Medicine)",
+          "correct": true
+        },
+        {
+          "text": "NCPDP (National Council for Prescription Drug Programs)",
+          "correct": false,
+          "why": "NCPDP (National Council for Prescription Drug Programs) is for pharmacy, not imaging."
+        },
+        {
+          "text": "LOINC (Logical Observation Identifiers Names and Codes)",
+          "correct": false,
+          "why": "LOINC (Logical Observation Identifiers Names and Codes) is for lab tests, not images."
+        },
+        {
+          "text": "UMLS (Unified Medical Language System)",
+          "correct": false,
+          "why": "UMLS (Unified Medical Language System) links vocabularies. It is not an imaging standard."
+        }
+      ],
+      "explanation": "**DICOM (Digital Imaging and Communications in Medicine).** **Not a checklist line (Standards and vocabularies).** DICOM is the imaging standard behind PACS (picture archiving and communication system). Not in the transcribed 5th-edition text; treat as older-edition material.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q26 · Quizlet HW #170</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Standards and</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">vocabularies</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 170 of 166–225 · Chapter 8 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #170: question 26"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The In-Between Clinic specializes in treating adolescents and teenagers for depression, eating disorders, drug addiction, and attempted suicides. What vocabulary standards are incorporated into their EHR (electronic health record)?",
+      "options": [
+        {
+          "text": "DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, 5th edition)",
+          "correct": true
+        },
+        {
+          "text": "UMLS (Unified Medical Language System)",
+          "correct": false,
+          "why": "UMLS (Unified Medical Language System) links many vocabularies. It is not the psychiatric diagnosis manual."
+        },
+        {
+          "text": "NCPDP (National Council for Prescription Drug Programs)",
+          "correct": false,
+          "why": "NCPDP (National Council for Prescription Drug Programs) is for pharmacy transactions."
+        },
+        {
+          "text": "ICD-10-CM (International Classification of Diseases, 10th Revision, Clinical Modification)",
+          "correct": false,
+          "why": "ICD-10-CM (International Classification of Diseases, 10th Revision, Clinical Modification) is used too, but her key wants DSM-5, the mental health diagnosis manual."
+        }
+      ],
+      "explanation": "**DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, 5th edition).** **Not a checklist line (Standards and vocabularies).** DSM-5 is the psychiatric diagnostic manual. Not in the transcribed 5th-edition text.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q27 · Quizlet HW #171</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Standards and</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">vocabularies</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 171 of 166–225 · Chapter 9 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #171: question 27"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The group process of developing a solution where all members agree and that benefits all stakeholders at a specific time is termed _____.",
+      "options": [
+        {
+          "text": "Interoperable",
+          "correct": false,
+          "why": "Interoperable means systems can share data. It is not the group agreement process."
+        },
+        {
+          "text": "Approval",
+          "correct": false,
+          "why": "Approval is a yes from someone in charge. Consensus means everyone agrees."
+        },
+        {
+          "text": "Coordinated",
+          "correct": false,
+          "why": "Coordinated means working together. It is not the term for everyone agreeing."
+        },
+        {
+          "text": "Consensus",
+          "correct": true
+        }
+      ],
+      "explanation": "**Consensus.** **Not a checklist line (Standards and vocabularies).** Consensus is how standards development organizations such as HL7 (Health Level Seven) and ASTM (ASTM International, formerly the American Society for Testing and Materials) adopt standards; the word is not in the transcribed 5th-edition text.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q28 · Quizlet HW #172</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Standards and</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">vocabularies</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 172 of 166–225 · Chapter 9 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #172: question 28"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "What is the process for mapping all old ICD-9-CM (International Classification of Diseases, 9th Revision, Clinical Modification) codes to the new ICD-10-CM (International Classification of Diseases, 10th Revision, Clinical Modification) codes in the US?",
+      "options": [
+        {
+          "text": "CMS (Centers for Medicare & Medicaid Services)",
+          "correct": false,
+          "why": "CMS (Centers for Medicare and Medicaid Services) made the maps, but the maps themselves are GEMs."
+        },
+        {
+          "text": "UMLS (Unified Medical Language System)",
+          "correct": false,
+          "why": "UMLS (Unified Medical Language System) links vocabularies. It is not the ICD-9 (International Classification of Diseases, 9th Revision) to ICD-10 (International Classification of Diseases, 10th Revision) map."
+        },
+        {
+          "text": "DSM (Diagnostic and Statistical Manual of Mental Disorders)",
+          "correct": false,
+          "why": "DSM (Diagnostic and Statistical Manual of Mental Disorders) is the mental health diagnosis manual."
+        },
+        {
+          "text": "GEMS (General Equivalence Mappings)",
+          "correct": true
+        }
+      ],
+      "explanation": "**GEMS.** **Not a checklist line (Standards and vocabularies).** GEMs are CMS (Centers for Medicare & Medicaid Services)'s General Equivalence Mappings between ICD-9-CM and ICD-10-CM/PCS; data mapping is a Chapter 2 topic. Not in the transcribed 5th-edition text.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q29 · Quizlet HW #175</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Standards and</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">vocabularies</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 175 of 166–225 · Chapter 2 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #175: question 29"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which organization is heavily involved in vocabulary standards for words, terms, names, and phrases used in the language of medicine?",
+      "options": [
+        {
+          "text": "SDO (standards development organization)",
+          "correct": false,
+          "why": "SDO (standards development organization) is a type of group, not a vocabulary."
+        },
+        {
+          "text": "SNOMED-CT (Systematized Nomenclature of Medicine Clinical Terms)",
+          "correct": true
+        },
+        {
+          "text": "ANSI (American National Standards Institute)",
+          "correct": false,
+          "why": "ANSI (American National Standards Institute) accredits standards groups. It does not write medical vocabulary."
+        },
+        {
+          "text": "HL7 (Health Level Seven)",
+          "correct": false,
+          "why": "HL7 (Health Level Seven) writes data exchange standards, not medical vocabulary."
+        }
+      ],
+      "explanation": "**SNOMED-CT (Systematized Nomenclature of Medicine Clinical Terms).** **Not a checklist line (Standards and vocabularies).** SNOMED CT (Systematized Nomenclature of Medicine Clinical Terms): the most comprehensive multilingual clinical terminology in the world (Ch 3, p. 50).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q30 · Quizlet HW #178</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Standards and</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">vocabularies</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 178 of 166–225 · Chapter 3 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #178: question 30"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Within the mapping process, under what category would a non-specific ICD-9-CM (International Classification of Diseases, 9th Revision, Clinical Modification) code mapped to a very specific or definitive code in ICD-10-CM (International Classification of Diseases, 10th Revision, Clinical Modification) fall under?",
+      "options": [
+        {
+          "text": "One-to-one",
+          "correct": false,
+          "why": "One-to-one means one old code matches exactly one new code."
+        },
+        {
+          "text": "Narrow-to-broad",
+          "correct": false,
+          "why": "Narrow-to-broad is the opposite: a specific old code going to a more general new code."
+        },
+        {
+          "text": "Broad-to-narrow",
+          "correct": true
+        },
+        {
+          "text": "Unmappable",
+          "correct": false,
+          "why": "Unmappable means there is no match at all. Here there is a match, just more specific."
+        }
+      ],
+      "explanation": "**Broad-to-narrow.** **Not a checklist line (Standards and vocabularies).** Data mapping categories (one-to-one, broad-to-narrow, narrow-to-broad, unmappable) are not in the transcribed 5th-edition text; mapping itself is Chapter 2 (ICD-9-CM to ICD-10-CM).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q31 · Quizlet HW #179</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Standards and</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">vocabularies</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 179 of 166–225 · Chapter 2 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #179: question 31"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Your state is looking to develop ways to encourage healthy behaviors and preventive medicine activities. The state Department of Health and a private gym/spa that has many branches facilities around the state have formally agreed to coordinate services and resources to deliver specially designed preventive health services. This is an example of a_____.",
+      "options": [
+        {
+          "text": "Public-private partnership",
+          "correct": true
+        },
+        {
+          "text": "HIE (health information exchange)",
+          "correct": false,
+          "why": "HIE (health information exchange) is sharing health records between providers. This is a health department working with a private company."
+        },
+        {
+          "text": "Coordinated relationship",
+          "correct": false,
+          "why": "Coordinated relationship describes working together, but the book's term is public-private partnership."
+        },
+        {
+          "text": "Strategic planning",
+          "correct": false,
+          "why": "Strategic planning is setting long-term goals. It is not the type of partnership."
+        }
+      ],
+      "explanation": "**Public-private partnership.** **Not a checklist line (Standards and vocabularies).** A government agency and a private company formally coordinating services is a public-private partnership, the structure the book gives for an HIO (Ch 11). Exam 3 material reappearing.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q32 · Quizlet HW #180</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Standards and</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">vocabularies</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 180 of 166–225 · Chapter 11 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #180: question 32"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Another title for a job description within HIM (health information management) regarding the management, support, protection, and maintenance of databases and ROI (release of information) functions could be _____.",
+      "options": [
+        {
+          "text": "CDI (clinical documentation integrity) coordinator",
+          "correct": false,
+          "why": "A CDI (clinical documentation integrity) coordinator works on physician documentation, not databases and ROI."
+        },
+        {
+          "text": "Health data analyst",
+          "correct": false,
+          "why": "A health data analyst studies data. The steward manages, supports and protects it."
+        },
+        {
+          "text": "EIM (enterprise information management) coordinator",
+          "correct": false,
+          "why": "An EIM (enterprise information management) coordinator is a broader role. Her key wants health data steward."
+        },
+        {
+          "text": "Health data steward",
+          "correct": true
+        }
+      ],
+      "explanation": "**Health data steward.** **Not a checklist line (Information governance (older edition)).** Information governance roles (older-edition chapter). The 5th edition's Chapter 6 lists data integrity analyst, data quality manager, mapping specialist and data analyst; EIM (enterprise information management) coordinator is not in the transcribed text.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q33 · Quizlet HW #196</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 196 of 166–225 · Chapter 13 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #196: question 33"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "As CIO (chief information officer), you have initiated discussions of information governance with your C-suite colleagues. Since your background is in HIM (health information management), you stress the importance of information protection and data quality. You mention all of the following in your discussion as to why quality data is important to DG (data governance) and IG, but as an HIM professional, you feel the most important is _____.",
+      "options": [
+        {
+          "text": "To make informed decisions",
+          "correct": false,
+          "why": "Making informed decisions is a reason for information governance."
+        },
+        {
+          "text": "To evaluate patient care and population health",
+          "correct": false,
+          "why": "Evaluating patient care and population health is a reason for information governance."
+        },
+        {
+          "text": "To decrease security breaches",
+          "correct": true
+        },
+        {
+          "text": "To evaluate business processes",
+          "correct": false,
+          "why": "Evaluating business processes is a reason for information governance."
+        }
+      ],
+      "explanation": "**To decrease security breaches.** **Not a checklist line (Information governance (older edition)).** Information governance (older-edition chapter): HIM stresses information protection and data quality to reduce security breaches. The 5th edition covers governance under data stewardship (Ch 3) and compliance culture (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q34 · Quizlet HW #197</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 197 of 166–225 · Chapter 13 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #197: question 34"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Emelia, the clinical IT database manager, is also responsible for the data dictionary within the EHR (electronic health record) system for Smithville Hospital. Which type of metadata does the data dictionary fall under?",
+      "options": [
+        {
+          "text": "Descriptive metadata",
+          "correct": true
+        },
+        {
+          "text": "Structural metadata",
+          "correct": false,
+          "why": "Structural metadata shows how data is put together, like pages in order. A data dictionary describes the data, so it is descriptive."
+        },
+        {
+          "text": "Adminstrative metadata",
+          "correct": false,
+          "why": "Administrative metadata helps manage a resource, like who created it and when."
+        },
+        {
+          "text": "Semantic metadata",
+          "correct": false,
+          "why": "Semantic metadata is not one of the book's metadata types."
+        }
+      ],
+      "explanation": "**Descriptive metadata.** **Not a checklist line (Information governance (older edition)).** Metadata types (Ch 2, p. 23): descriptive metadata is used to find and retrieve data (the data dictionary's names and definitions); structural describes how data are organized; administrative covers file type, dates and permissions.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q35 · Quizlet HW #198</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 198 of 166–225 · Chapter 2 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #198: question 35"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Jim, the IT director, is able to complete IT management task very well but is usually two weeks late in submitting results compared to other department directors. He is _____.",
+      "options": [
+        {
+          "text": "Not effective nor efficient",
+          "correct": false,
+          "why": "He does get the work done well, so he is effective. Only the timing is a problem."
+        },
+        {
+          "text": "Effective and efficient",
+          "correct": false,
+          "why": "He is late, so he wastes time. That means he is not efficient."
+        },
+        {
+          "text": "Effective but not efficient",
+          "correct": true
+        },
+        {
+          "text": "Efficient but not effective",
+          "correct": false,
+          "why": "It is the other way around. He gets good results (effective) but takes too long (not efficient)."
+        }
+      ],
+      "explanation": "**Effective but not efficient.** **Not a checklist line (Information governance (older edition)).** Chapter 6: effectiveness = the degree to which the stated outcome is attained; efficiency = achieving it without wasting resources such as time. Good work delivered late is effective but not efficient.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q36 · Quizlet HW #199</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 199 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #199: question 36"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Ruth, the HIM (health information management) assistant director, is evaluating the retention policies for the telehealth visits at the new outpatient clinic affiliated with Smithville Hospital. Which building block of EIM (enterprise information management) being addressed in this situation?",
+      "options": [
+        {
+          "text": "Privacy, security, and confidentiality",
+          "correct": false,
+          "why": "Privacy, security and confidentiality is about protecting information, not how long it is kept."
+        },
+        {
+          "text": "Integrity and quality",
+          "correct": false,
+          "why": "Integrity and quality is about data being accurate, not how long it is kept."
+        },
+        {
+          "text": "Content and records management",
+          "correct": true
+        },
+        {
+          "text": "Access and use",
+          "correct": false,
+          "why": "Access and use is about who can see information, not how long it is kept."
+        }
+      ],
+      "explanation": "**Content and records management.** **Not a checklist line (Information governance (older edition)).** EIM (enterprise information management) building blocks are an older-edition framework; retention policy belongs to content and records management. Not in the 5th edition's Exam chapters.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q37 · Quizlet HW #200</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 200 of 166–225 · Chapter 13 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #200: question 37"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Sam, the ROI (release of information) manager, is evaluating all information requests and disclosures and results of HIPAA (Health Insurance Portability and Accountability Act) compliance audits for the last three years. Under which one of the ten core competencies in the IGAM (Information Governance Adoption Model) do these activities fall?",
+      "options": [
+        {
+          "text": "Privacy and security",
+          "correct": false,
+          "why": "Privacy and security is about protecting information. Reviewing disclosures and HIPAA audit results is about following the law."
+        },
+        {
+          "text": "Legal and regulatory",
+          "correct": true
+        },
+        {
+          "text": "Analytics",
+          "correct": false,
+          "why": "Analytics is about studying data for decisions, not checking legal compliance."
+        },
+        {
+          "text": "Awareness and adherence",
+          "correct": false,
+          "why": "Awareness and adherence is about staff knowing and following IG (information governance) policies, not reviewing HIPAA audits."
+        }
+      ],
+      "explanation": "**Legal and regulatory.** **Not a checklist line (Information governance (older edition)).** AHIMA (American Health Information Management Association)'s Information Governance Adoption Model (IGAM) competencies; evaluating disclosures and HIPAA audit results falls under legal and regulatory. Older-edition material.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q38 · Quizlet HW #201</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 201 of 166–225 · Chapter 13 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #201: question 38"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Tayler is compiling a dataset on all criteria used to purchase any hardware used in the last five years at Smithville hospital. Under what part of EIM (enterprise information management) would this activity fall?",
+      "options": [
+        {
+          "text": "ITG (information technology governance)",
+          "correct": true
+        },
+        {
+          "text": "IG (information governance)",
+          "correct": false,
+          "why": "IG (information governance) is the broad program. Hardware buying decisions fall under ITG (information technology governance)."
+        },
+        {
+          "text": "DG (data governance)",
+          "correct": false,
+          "why": "DG (data governance) is about managing the data itself, not hardware."
+        },
+        {
+          "text": "HIM (health information management)",
+          "correct": false,
+          "why": "HIM (health information management) is the profession, not the part of EIM (enterprise information management) for hardware."
+        }
+      ],
+      "explanation": "**ITG.** **Not a checklist line (Information governance (older edition)).** Information technology governance (ITG) covers hardware and technology decisions within enterprise information management. Older-edition material.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q39 · Quizlet HW #202</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 202 of 166–225 · Chapter 13 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #202: question 39"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The HIM (health information management) Logistics Manager, Tim, is working with the IT Workflow Analyst, Kristen, to develop entity-relationship diagrams and dataflow diagrams to evaluate HIM procedures prior to the implemenation of the new EHR (electronic health record). What type of metadata is being created during this process?",
+      "options": [
+        {
+          "text": "Structural",
+          "correct": true
+        },
+        {
+          "text": "Descriptive",
+          "correct": false,
+          "why": "Descriptive metadata helps you find data, like a data dictionary. Diagrams of how data is organized are structural."
+        },
+        {
+          "text": "Adminstrative",
+          "correct": false,
+          "why": "Administrative metadata helps manage a resource, like who made it and when."
+        },
+        {
+          "text": "Modeling",
+          "correct": false,
+          "why": "Modeling is not one of the three metadata types."
+        }
+      ],
+      "explanation": "**Structural.** **Not a checklist line (Information governance (older edition)).** Entity-relationship and data flow diagrams describe how data are organized and move, which is structural metadata (Ch 2, p. 23; Ch 3 ERD (entity-relationship diagram) and DFD).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q40 · Quizlet HW #203</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 203 of 166–225 · Chapter 2 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #203: question 40"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The IG (information governance) Steering Committee has decided to develop a specific webpage for the Smithville Hospital's internal website to post the IG organizational chart and all of the minutes to their weekly meetings. What IGPHC (Information Governance Principles for Healthcare) principle is this an example?",
+      "options": [
+        {
+          "text": "Transparency",
+          "correct": true
+        },
+        {
+          "text": "Accountability",
+          "correct": false,
+          "why": "Accountability means someone is in charge and answers for the program. Posting minutes for everyone to see is transparency."
+        },
+        {
+          "text": "Compliance",
+          "correct": false,
+          "why": "Compliance means following laws and rules. Sharing documents openly is transparency."
+        },
+        {
+          "text": "Retention",
+          "correct": false,
+          "why": "Retention is about how long records are kept."
+        }
+      ],
+      "explanation": "**Transparency.** **Not a checklist line (Information governance (older edition)).** Transparency: an IG principle, making governance documents and decisions openly available. Older-edition material; Chapter 13 covers compliance culture instead.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q41 · Quizlet HW #204</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 204 of 166–225 · Chapter 13 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #204: question 41"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The IG (information governance) Steering Committee is trying to clarify the specific problems within the CDI (clinical documentation integrity) process to make sure they understand the difficulties these personnel are having. What part of SBAR are they currently addressing?",
+      "options": [
+        {
+          "text": "Situation",
+          "correct": true
+        },
+        {
+          "text": "Background",
+          "correct": false,
+          "why": "Background is the history behind the problem. They are still naming the problem itself."
+        },
+        {
+          "text": "Assessment",
+          "correct": false,
+          "why": "Assessment is deciding what the problem means. They have not gotten there yet."
+        },
+        {
+          "text": "Recommendation",
+          "correct": false,
+          "why": "Recommendation is the fix. They are still figuring out the problem."
+        }
+      ],
+      "explanation": "**Situation.** **Not a checklist line (Information governance (older edition)).** SBAR (Situation, Background, Assessment, Recommendation): clarifying the specific problem is the Situation step. Older-edition material.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q42 · Quizlet HW #205</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 205 of 166–225 · Chapter 13 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #205: question 42"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The physical therapy department keeps a separate database on patient outcomes for physical therapy. Most of the other health professionals do not have access to it. This is an example of a _____.",
+      "options": [
+        {
+          "text": "Registry",
+          "correct": false,
+          "why": "A registry is a planned collection of data on one disease or condition, like cancer. A database others cannot reach is a data silo."
+        },
+        {
+          "text": "Choice",
+          "correct": false,
+          "why": "Choice is not an HIM (health information management) term."
+        },
+        {
+          "text": "Answer",
+          "correct": false,
+          "why": "Answer is not an HIM term."
+        },
+        {
+          "text": "Data silo",
+          "correct": true
+        }
+      ],
+      "explanation": "**Data silo.** **Not a checklist line (Information governance (older edition)).** A data silo: data kept in a separate system others cannot access, the opposite of the enterprise data repository and warehouse (Ch 3).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q43 · Quizlet HW #206</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 206 of 166–225 · Chapter 3 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #206: question 43"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "What process must Emelia, the clinical IT database manager, perform to ensure that all specific data elements are captured within the newly developed database on influenza tracking within the EHR (electronic health record)?",
+      "options": [
+        {
+          "text": "Data modeling",
+          "correct": false,
+          "why": "Data modeling is close, but her key says data architecture."
+        },
+        {
+          "text": "Data mapping",
+          "correct": false,
+          "why": "Data mapping links matching terms between two systems. It does not decide which elements a new database captures."
+        },
+        {
+          "text": "Data audit",
+          "correct": false,
+          "why": "A data audit checks that existing data is correct. It does not design what a new database will hold."
+        },
+        {
+          "text": "Data architecture",
+          "correct": true
+        }
+      ],
+      "explanation": "**Data architecture.** **Not a checklist line (Information governance (older edition)).** Data architecture / data modeling define which elements a database captures (Ch 3 data modeling, ERDs (entity-relationship diagrams)). The Quizlet keys architecture; the 5th edition's term is data modeling.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q44 · Quizlet HW #209</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 209 of 166–225 · Chapter 3 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #209: question 44"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "What professional credential shows that Michael has the skills and knowledge to manage, interpret, and compile epidemiology databases and studies in cardiology, neurology, and oncology for those respective departments to analyze patient care patterns?",
+      "options": [
+        {
+          "text": "RHIA (Registered Health Information Administrator)",
+          "correct": false,
+          "why": "RHIA (Registered Health Information Administrator) is the general bachelor's HIM (health information management) credential, not the data analysis one."
+        },
+        {
+          "text": "CHDA (certified health data analyst)",
+          "correct": true
+        },
+        {
+          "text": "CDIP (Certified Documentation Integrity Practitioner)",
+          "correct": false,
+          "why": "CDIP (Certified Documentation Integrity Practitioner) is for clinical documentation, not data analysis."
+        },
+        {
+          "text": "CHTS (Certified Healthcare Technology Specialist)",
+          "correct": false,
+          "why": "CHTS (Certified Healthcare Technology Specialist) is a health IT workforce credential, not the data analysis one."
+        }
+      ],
+      "explanation": "**CHDA.** **Not a checklist line (Information governance (older edition)).** CHDA (certified health data analyst): AHIMA (American Health Information Management Association)'s credential for acquiring, managing, analyzing and interpreting data (Ch 1).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q45 · Quizlet HW #210</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: Information</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">governance (older edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 210 of 166–225 · Chapter 1 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #210: question 45"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A college has developed a new bachelor of science in HIM (health information management) program. They need to know what curriculum to use. What organization should be contacted?",
+      "options": [
+        {
+          "text": "CCHIIM (Commission on Certification for Health Informatics and Information Management)",
+          "correct": false,
+          "why": "CCHIIM (Commission on Certification for Health Informatics and Information Management) runs certification exams, not school programs."
+        },
+        {
+          "text": "CAHIIM (Commission on Accreditation for Health Informatics and Information Management Education)",
+          "correct": true
+        },
+        {
+          "text": "HIMSS (Healthcare Information and Management Systems Society)",
+          "correct": false,
+          "why": "HIMSS (Healthcare Information and Management Systems Society) is a health IT group. It does not accredit HIM schools."
+        },
+        {
+          "text": "AHIMA (American Health Information Management Association)",
+          "correct": false,
+          "why": "AHIMA (American Health Information Management Association) is the professional group, but CAHIIM is the one that accredits HIM programs."
+        }
+      ],
+      "explanation": "**CAHIIM (Commission on Accreditation for Health Informatics and Information Management Education).** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** CAHIIM accredits HIM education programs and sets curriculum requirements; CCHIIM (Commission on Certification for Health Informatics and Information Management) is AHIMA (American Health Information Management Association)'s certification commission.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q46 · Quizlet HW #211</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 211 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #211: question 46"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An HIM (health information management) professional takes data on denials that have been received by the healthcare over the past year. After manipulating the data, she learns that Dr. Smith's patient's account for 30 percent of all of the denials. She schedules a meeting with Dr. Smith to discuss the matter. What is the HIM professional conducting?",
+      "options": [
+        {
+          "text": "Informatics",
+          "correct": false,
+          "why": "Informatics is the wider field of using IT in healthcare. Finding a pattern in denial data is analytics."
+        },
+        {
+          "text": "Data use",
+          "correct": false,
+          "why": "Data use is too general. Studying the data to find a pattern is analytics."
+        },
+        {
+          "text": "Analytics",
+          "correct": true
+        },
+        {
+          "text": "Revenue management",
+          "correct": false,
+          "why": "Revenue management is managing claims and payments. Studying the data to find the cause is analytics."
+        }
+      ],
+      "explanation": "**Analytics.** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** Chapter 6 defines analytics as using data and information to achieve the organization's strategy, goals and mission; patterns of denials are a data-mining example in Chapter 3.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q47 · Quizlet HW #212</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 212 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #212: question 47"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An HIM (health information management) professional was hired as a coder and then became a supervisor in the HIM department. In what type of environment would this person work?",
+      "options": [
+        {
+          "text": "Healthcare facility",
+          "correct": true
+        },
+        {
+          "text": "Consultant",
+          "correct": false,
+          "why": "A consultant works for an outside firm, not inside a coding department."
+        },
+        {
+          "text": "Vendor",
+          "correct": false,
+          "why": "A vendor sells software or services. A coder who becomes an HIM supervisor works in a facility."
+        },
+        {
+          "text": "Standards development organization",
+          "correct": false,
+          "why": "A standards development organization writes standards. It does not have coders and HIM supervisors."
+        }
+      ],
+      "explanation": "**Healthcare facility.** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** HIM work settings: healthcare facility, vendor, consultant, SDO (standards development organization), government agency, education.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q48 · Quizlet HW #213</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 213 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #213: question 48"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Development of the data model is performed by the _____.",
+      "options": [
+        {
+          "text": "Data quality manager",
+          "correct": false,
+          "why": "A data quality manager makes sure data is accurate. They do not design the data model."
+        },
+        {
+          "text": "Data architect",
+          "correct": true
+        },
+        {
+          "text": "Content analyst",
+          "correct": false,
+          "why": "A content analyst reviews and organizes content. They do not build the data model."
+        },
+        {
+          "text": "Data analyst",
+          "correct": false,
+          "why": "A data analyst studies data. The architect designs how it is set up."
+        }
+      ],
+      "explanation": "**Data architect.** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** Older-edition role item. The 5th edition gives data modeling to the database design process led by the DBA (database administrator) and does not name a data architect in the transcribed text.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q49 · Quizlet HW #214</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 214 of 166–225 · Chapter 3 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #214: question 49"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Grace went to the associate degree program at College A in Illinois. Her friend Brian went to an associate degree program at College B in Kansas. They are both taking the RHIT (Registered Health Information Technician) certification but a different specialty certification. Explain this difference.",
+      "options": [
+        {
+          "text": "The track that the two students took are different.",
+          "correct": true
+        },
+        {
+          "text": "Their proposed graduate programs' requirements are different.",
+          "correct": false,
+          "why": "Graduate programs are not part of an associate degree or the RHIT."
+        },
+        {
+          "text": "State law controls the content of the curriculum.",
+          "correct": false,
+          "why": "State law does not control HIM curriculum. CAHIIM (Commission on Accreditation for Health Informatics and Information Management Education) accreditation sets it."
+        },
+        {
+          "text": "Their research on job opportunities in their respective areas yielded different results.",
+          "correct": false,
+          "why": "Job research does not change the certification track they took."
+        }
+      ],
+      "explanation": "**The track that the two students took are different..** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** HIM Reimagined specialty tracks (AHIMA, 2017). Older-edition material.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q50 · Quizlet HW #215</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 215 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #215: question 50"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "How do HIM (health information management) staff contribute to system development?",
+      "options": [
+        {
+          "text": "Computer programming",
+          "correct": false,
+          "why": "HIM staff are not programmers. IT does the programming."
+        },
+        {
+          "text": "Assisting users",
+          "correct": false,
+          "why": "Assisting users is a help desk job. HIM brings knowledge of HIM processes."
+        },
+        {
+          "text": "An understanding of the HIM (health information management) processes.",
+          "correct": true
+        },
+        {
+          "text": "Controlling the resources allocated to the efforts",
+          "correct": false,
+          "why": "Controlling resources is the project manager's job."
+        }
+      ],
+      "explanation": "**An understanding of the HIM processes..** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** Chapter 4 (p. 76): the HIM professional on the project team brings understanding of HIM processes, compliance, privacy, security and data quality.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q51 · Quizlet HW #216</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 216 of 166–225 · Chapter 4 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #216: question 51"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the HIM (health information management) role that applies data and content standards.",
+      "options": [
+        {
+          "text": "Data architect",
+          "correct": false,
+          "why": "A data architect designs databases. The data integrity analyst applies data standards and edits."
+        },
+        {
+          "text": "Content analyst",
+          "correct": false,
+          "why": "A content analyst reviews content. Applying data standards and edits is the data integrity analyst."
+        },
+        {
+          "text": "Data integrity analyst",
+          "correct": true
+        },
+        {
+          "text": "Data analyst",
+          "correct": false,
+          "why": "A data analyst studies data. Applying the standards is the data integrity analyst."
+        }
+      ],
+      "explanation": "**Data integrity analyst.** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** Chapter 6: the data integrity analyst ensures the quality of data in HIM systems and applies and controls data edits.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q52 · Quizlet HW #217</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 217 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #217: question 52"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the HIM (health information management) role that creates new functions in health information technology.",
+      "options": [
+        {
+          "text": "Clinical informatics coordinator",
+          "correct": false,
+          "why": "A clinical informatics coordinator helps clinicians use IT systems. They do not create new functions."
+        },
+        {
+          "text": "Informatics researcher",
+          "correct": false,
+          "why": "An informatics researcher studies how IT is used. Creating new functions is research and development."
+        },
+        {
+          "text": "Content analyst",
+          "correct": false,
+          "why": "A content analyst reviews content."
+        },
+        {
+          "text": "Research and development scientist",
+          "correct": true
+        }
+      ],
+      "explanation": "**Research and development scientist.** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** AHIMA (American Health Information Management Association) emerging roles; the research and development scientist creates new HIT (health information technology) functions. Older-edition material.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q53 · Quizlet HW #218</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 218 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #218: question 53"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the career that is an allied health professional that addresses the availability, accuracy, and protection of information in healthcare.",
+      "options": [
+        {
+          "text": "Health information management",
+          "correct": true
+        },
+        {
+          "text": "Health informatics",
+          "correct": false,
+          "why": "Health informatics uses IT and data to improve care. The allied health profession for protecting information is HIM."
+        },
+        {
+          "text": "Information science",
+          "correct": false,
+          "why": "Information science is a general field, not an allied health profession."
+        },
+        {
+          "text": "Clinical health informatics",
+          "correct": false,
+          "why": "Clinical health informatics focuses on clinical IT use, not on protecting health information."
+        }
+      ],
+      "explanation": "**Health information management.** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** HIM: the allied health profession managing the availability, accuracy and protection of health information.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q54 · Quizlet HW #219</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 219 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #219: question 54"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the true statement regarding HIM (health information management) skills.",
+      "options": [
+        {
+          "text": "HIM (health information management) skills include computer programming.",
+          "correct": false,
+          "why": "HIM professionals are not programmers. Their skills apply to technology, but they do not write code."
+        },
+        {
+          "text": "HIM (health information management) skills generally apply to technology.",
+          "correct": true
+        },
+        {
+          "text": "HIM (health information management) skills have remained stagnant over the past 10 years.",
+          "correct": false,
+          "why": "HIM skills have changed a lot as records moved from paper to electronic."
+        },
+        {
+          "text": "HIM (health information management) skills are expected to become less dependent on technology.",
+          "correct": false,
+          "why": "HIM is becoming more tied to technology, not less."
+        }
+      ],
+      "explanation": "**HIM skills generally apply to technology..** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** Chapter 1: contemporary HIM practice shifted to data, systems, governance and analytics; HIM skills apply to technology.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q55 · Quizlet HW #220</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 220 of 166–225 · Chapter 1 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #220: question 55"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The HIM (health information management) Reimagined initiative is influenced by _____.",
+      "options": [
+        {
+          "text": "Job titles",
+          "correct": false,
+          "why": "Job titles did not shape the initiative. Her key says trends at colleges and universities."
+        },
+        {
+          "text": "CAHIIM (Commission on Accreditation for Health Informatics and Information Management Education) standards",
+          "correct": false,
+          "why": "CAHIIM (Commission on Accreditation for Health Informatics and Information Management Education) standards are for accreditation, not what shaped HIM Reimagined."
+        },
+        {
+          "text": "Trends at colleges and universities",
+          "correct": true
+        },
+        {
+          "text": "Characteristics of Generation Z",
+          "correct": false,
+          "why": "Generation Z is not what her key names."
+        }
+      ],
+      "explanation": "**Trends at colleges and universities.** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** HIM Reimagined was shaped by trends at colleges and universities. Older-edition material.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q56 · Quizlet HW #221</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 221 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #221: question 56"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The certification exam that contains data analysis and database management is _____.",
+      "options": [
+        {
+          "text": "CPHI (Certified Professional in Health Informatics)",
+          "correct": true
+        },
+        {
+          "text": "CDIP (Certified Documentation Integrity Practitioner)",
+          "correct": false,
+          "why": "CDIP (Certified Documentation Integrity Practitioner) is about documentation, not data analysis."
+        },
+        {
+          "text": "CHDA (certified health data analyst)",
+          "correct": false,
+          "why": "The book describes CHDA (Certified Health Data Analyst) as the data analysis credential, but the Quizlet keys CPHI (Certified Professional in Health Informatics). Use CPHI on her test."
+        },
+        {
+          "text": "CCS (Certified Coding Specialist)",
+          "correct": false,
+          "why": "CCS (Certified Coding Specialist) is a coding credential."
+        }
+      ],
+      "explanation": "**CPHI.** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** Watch this one. The Quizlet keys CPHI (Certified Professional in Health Informatics). The 5th edition's Chapter 1 describes CHDA (certified health data analyst) as the data-analysis credential. If it appears, the key says CPHI.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q57 · Quizlet HW #222</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 222 of 166–225 · Chapter 1 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #222: question 57"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The purpose of the four HIMR (HIM Reimagined) recommendations is to sort the transition to skills that focus on _____.",
+      "options": [
+        {
+          "text": "Technology",
+          "correct": true
+        },
+        {
+          "text": "Lifelong learning",
+          "correct": false,
+          "why": "Lifelong learning matters, but the recommendations focus on technology skills."
+        },
+        {
+          "text": "Research",
+          "correct": false,
+          "why": "Research is not the focus of the four recommendations."
+        },
+        {
+          "text": "Analytics",
+          "correct": false,
+          "why": "Analytics is part of technology, but her key says technology."
+        }
+      ],
+      "explanation": "**Technology.** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** HIM Reimagined's four recommendations push the profession toward technology skills. Older-edition material.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q58 · Quizlet HW #223</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 223 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #223: question 58"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The setting that allows HIM (health information management) professional to work for public health agencies is _____.",
+      "options": [
+        {
+          "text": "Governmental agencies",
+          "correct": true
+        },
+        {
+          "text": "Standards development organization",
+          "correct": false,
+          "why": "A standards development organization writes standards. It is not a public health agency."
+        },
+        {
+          "text": "Consulting firm",
+          "correct": false,
+          "why": "A consulting firm works for clients, not as a public health agency."
+        },
+        {
+          "text": "Vendors",
+          "correct": false,
+          "why": "Vendors sell products and services. They are not public health agencies."
+        }
+      ],
+      "explanation": "**Governmental agencies.** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** Governmental agencies are the HIM setting for public health work.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q59 · Quizlet HW #224</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 224 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #224: question 59"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which of the following settings provides services that the healthcare facility may not have time or expertise to perform?",
+      "options": [
+        {
+          "text": "Consulting firm",
+          "correct": true
+        },
+        {
+          "text": "Vendor",
+          "correct": false,
+          "why": "A vendor sells products like software. A consulting firm brings expertise the facility does not have."
+        },
+        {
+          "text": "Educational facilities",
+          "correct": false,
+          "why": "Educational facilities teach students. They do not provide services to the hospital."
+        },
+        {
+          "text": "Governmental agencies",
+          "correct": false,
+          "why": "Governmental agencies make rules and run public programs. They do not fill in for the hospital."
+        }
+      ],
+      "explanation": "**Consulting firm.** **Not a checklist line (HIM careers (5th-ed Chapter 6)).** Consulting firms supply services the facility lacks time or expertise for.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q60 · Quizlet HW #225</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"172\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Checklist line</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Not on her checklist: HIM careers (Ch 6</text><text x=\"110\" y=\"281\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">in your edition)</text><rect x=\"80\" y=\"357\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"405\" fill=\"#bbb\" font-size=\"22\">Final Quizlet item 225 of 166–225 · Chapter 6 · The answer</text><text x=\"110\" y=\"443\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Quizlet HW #225: question 60"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify where ePHI (electronic protected health information) is stored.",
+      "options": [
+        {
+          "text": "voicemail",
+          "correct": false,
+          "why": "Voicemail is not ePHI. The book says voicemail, fax and copy machines (unless they store data) are not ePHI."
+        },
+        {
+          "text": "paper health record",
+          "correct": false,
+          "why": "A paper record is PHI but not electronic, so it is not ePHI."
+        },
+        {
+          "text": "fax machines and EHR (electronic health record)",
+          "correct": false,
+          "why": "Fax machines are not ePHI, so this choice is only half right."
+        },
+        {
+          "text": "EHR (electronic health record)",
+          "correct": true
+        }
+      ],
+      "explanation": "**EHR (electronic health record).** Confirmed. ePHI is electronic PHI (protected health information), and the Security Rule applies only to electronic PHI, not paper or oral PHI (Ch 12). Slide 16: voicemail, fax and copy machines (unless they store data) are not ePHI, so (c) fails because it pairs the EHR with fax machines. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q61 · Ch 12 course quiz Q1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 12 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 1 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 course quiz Q1: question 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A former employee is angry at the CE (covered entity) because he was terminated. He hacked into the EHR (electronic health record) and destroyed ePHI (electronic protected health information). What type of threat is this?",
+      "options": [
+        {
+          "text": "purposeful",
+          "correct": false,
+          "why": "Purposeful is not the book's term. The book uses intentional or unintentional."
+        },
+        {
+          "text": "Intentional",
+          "correct": true
+        },
+        {
+          "text": "calculated",
+          "correct": false,
+          "why": "Calculated is not the book's term."
+        },
+        {
+          "text": "premeditated",
+          "correct": false,
+          "why": "Premeditated is not the book's term."
+        }
+      ],
+      "explanation": "**Intentional.** Confirmed. Human threats are either intentional (sabotage, identity theft, viruses) or unintentional honest mistakes (Ch 12; slides 19–20). A fired employee destroying data is sabotage, so intentional. The other three words are not the book's terms. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q62 · Ch 12 course quiz Q2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 12 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 2 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 course quiz Q2: question 62"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the true statement about integrity.",
+      "options": [
+        {
+          "text": "the CE (covered entity) only has to address data integrity for data stored in the database",
+          "correct": false,
+          "why": "The CE must protect data both when stored and when sent, not only stored."
+        },
+        {
+          "text": "the CE (covered entity) only has to address data integrity for data transmitted across a network",
+          "correct": false,
+          "why": "The CE must protect data both when stored and when sent, not only when sent."
+        },
+        {
+          "text": "the CE (covered entity) has to address data integrity for data stored and in transmission",
+          "correct": true
+        },
+        {
+          "text": "HIPAA (Health Insurance Portability and Accountability Act) does not require CEs (covered entitys) to address data integrity",
+          "correct": false,
+          "why": "HIPAA (Health Insurance Portability and Accountability Act) does require integrity. It is one of the technical safeguards."
+        }
+      ],
+      "explanation": "**the CE (covered entity) has to address data integrity for data stored and in transmission.** Confirmed. Integrity means data are not altered during transmission or storage (CIA triad, slide 21). The Security Rule has an integrity standard for stored data and a transmission security standard for data in motion (Table 12.1, p. 294). The book also names three data states: at rest, in motion, in use. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q63 · Ch 12 course quiz Q3</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 12 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 3 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 course quiz Q3: question 63"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "HIPAA (Health Insurance Portability and Accountability Act) security standards whereby the CE (covered entity) can determine if the standard is reasonable and appropriate is known as _____________",
+      "options": [
+        {
+          "text": "addressable",
+          "correct": true
+        },
+        {
+          "text": "optional",
+          "correct": false,
+          "why": "Addressable never means optional. The CE must decide and document its choice."
+        },
+        {
+          "text": "noncompulsory",
+          "correct": false,
+          "why": "Noncompulsory is not the HIPAA term."
+        },
+        {
+          "text": "voluntary",
+          "correct": false,
+          "why": "Voluntary is not the HIPAA term."
+        }
+      ],
+      "explanation": "**addressable.** Confirmed. Required standards must be implemented by every CE; addressable standards let the CE decide whether the measure is reasonable and appropriate, document the decision, and implement an equivalent if not. Addressable never means optional (Ch 12). (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q64 · Ch 12 course quiz Q4</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 12 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 4 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 course quiz Q4: question 64"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Administrative safeguards include which of the following?",
+      "options": [
+        {
+          "text": "emergency access procedure",
+          "correct": false,
+          "why": "Emergency access procedure is part of access control, a technical safeguard."
+        },
+        {
+          "text": "mechanism to authenticate ePHI (electronic protected health information)",
+          "correct": false,
+          "why": "A mechanism to authenticate ePHI is a technical safeguard for integrity."
+        },
+        {
+          "text": "security awareness and training",
+          "correct": true
+        },
+        {
+          "text": "audit controls",
+          "correct": false,
+          "why": "Audit controls are a technical safeguard."
+        }
+      ],
+      "explanation": "**security awareness and training.** Confirmed. Table 12.1 (p. 294): security awareness and training is an administrative safeguard standard. Emergency access procedure (under access control) and audit controls are technical safeguards, and a mechanism to authenticate ePHI (electronic protected health information) is the technical integrity specification. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q65 · Ch 12 course quiz Q5</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 12 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 5 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 course quiz Q5: question 65"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Access controls are classified as something you know, something you have, and something you _______",
+      "options": [
+        {
+          "text": "are",
+          "correct": true
+        },
+        {
+          "text": "choose",
+          "correct": false,
+          "why": "Choose is not one of the three factors."
+        },
+        {
+          "text": "design",
+          "correct": false,
+          "why": "Design is not one of the three factors."
+        },
+        {
+          "text": "develop",
+          "correct": false,
+          "why": "Develop is not one of the three factors."
+        }
+      ],
+      "explanation": "**are.** Confirmed. Something you know (username, password, security question), something you have (card key, token), something you are (fingerprint, retinal scan, face or voice) (Table 12.4; slide 46). (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q66 · Ch 12 course quiz Q6</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 12 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 6 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 course quiz Q6: question 66"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A username and password is an example of a ________________",
+      "options": [
+        {
+          "text": "one-factor authentication",
+          "correct": true
+        },
+        {
+          "text": "two-factor authentication",
+          "correct": false,
+          "why": "A user name and password are both something you know, so it is only one factor. Two-factor needs two different types."
+        },
+        {
+          "text": "call back",
+          "correct": false,
+          "why": "Call back is when the system calls the user back at a known number."
+        },
+        {
+          "text": "single sign-on",
+          "correct": false,
+          "why": "Single sign-on is one login for many systems."
+        }
+      ],
+      "explanation": "**one-factor authentication.** Confirmed. A username and a password are both something you know, so together they are still one factor (Ch 12; slide 46). Two-factor adds something you have or something you are. Single sign-on is one login for many applications (p. 303). (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q67 · Ch 12 course quiz Q7</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 12 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 7 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 course quiz Q7: question 67"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "One of the nurses in the quality management department has decided to work a few shifts on the nursing units in order to earn some extra money. When she logs in with her normal sign-in, she has certain functionality; when she logs in differently to work on the nursing unit, she has different functionality. This is known as __________.",
+      "options": [
+        {
+          "text": "role-based authentication",
+          "correct": false,
+          "why": "Role-based access is set by job title and does not change by where she works."
+        },
+        {
+          "text": "user-based authentication",
+          "correct": false,
+          "why": "User-based access is set for one person and does not change by location or time."
+        },
+        {
+          "text": "context-based authentication",
+          "correct": true
+        },
+        {
+          "text": "emergency access procedure",
+          "correct": false,
+          "why": "Emergency access procedure is break-the-glass access in an emergency."
+        }
+      ],
+      "explanation": "**context-based authentication.** Confirmed. Context-based authentication limits access by identity and role and also by the location and time of access; the quality nurse who picks up nursing unit shifts is the book's own example (p. 302). This stem also appears in CYU (Check Your Understanding) 12.3. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q68 · Ch 12 course quiz Q8</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 12 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 8 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 course quiz Q8: question 68"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the true statement about audit logs.",
+      "options": [
+        {
+          "text": "audit logs should be stored on a different server than the ePHI (electronic protected health information)",
+          "correct": true
+        },
+        {
+          "text": "audit logs only capture actions that are outside the norm",
+          "correct": false,
+          "why": "Audit logs record all activity. Audit-reduction tools later remove routine entries."
+        },
+        {
+          "text": "audit logs monitor only user actions",
+          "correct": false,
+          "why": "Audit logs work at the system, application and user levels, not only user actions."
+        },
+        {
+          "text": "audit logs should be available to a wide range of employees to facilitate audits.",
+          "correct": false,
+          "why": "Access to audit logs should be limited to those who need it."
+        }
+      ],
+      "explanation": "**audit logs should be stored on a different server than the ePHI (electronic protected health information).** Confirmed. Slide 50: audit logs should sit on a separate server with access limited to those who need it, and be kept six years. Logs record all activity (audit-reduction tools later strip routine entries, p. 305), they work at system, application and user level, and they are not open to a wide range of staff. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q69 · Ch 12 course quiz Q9</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 12 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 9 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 course quiz Q9: question 69"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Firewalls are part of ___________",
+      "options": [
+        {
+          "text": "physical security",
+          "correct": false,
+          "why": "Physical security covers buildings, rooms and equipment. A firewall protects the network."
+        },
+        {
+          "text": "network security",
+          "correct": true
+        },
+        {
+          "text": "administrative safeguards",
+          "correct": false,
+          "why": "Administrative safeguards are policies and training. A firewall is technology."
+        },
+        {
+          "text": "encryption",
+          "correct": false,
+          "why": "Encryption is a separate network security tool. Firewalls are not part of encryption."
+        }
+      ],
+      "explanation": "**network security.** Confirmed. Network security uses technology such as firewalls and encryption to protect data moving across the network (Ch 12). A firewall is the gatekeeper between a public and a private network (packet filtering); encryption is a separate tool, not the category firewalls belong to. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q70 · Ch 12 course quiz Q10</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 12 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 10 of 10 · instructor-confirmed key · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 course quiz Q10: question 70"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An engaged listener",
+      "options": [
+        {
+          "text": "Understands only the words.",
+          "correct": false,
+          "why": "An engaged listener takes in more than just the words."
+        },
+        {
+          "text": "Understands what is said and not said",
+          "correct": true
+        },
+        {
+          "text": "Interprets nonverbal communications",
+          "correct": false,
+          "why": "Reading body language is part of it, but her key says understanding what is said and not said."
+        },
+        {
+          "text": "Is stressed by the message received",
+          "correct": false,
+          "why": "Being stressed is not what makes someone an engaged listener."
+        }
+      ],
+      "explanation": "**Understands what is said and not said.** Confirmed. Chapter 13 covers communicating audit findings. An engaged (active) listener takes in the whole message, what is said and what is left unsaid, not just the words. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q71 · Ch 13 course quiz Q1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 13 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 1 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 course quiz Q1: question 71"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An audit is conducted to determine if the security compliance program is working. This type of audit is known as:",
+      "options": [
+        {
+          "text": "Product audit",
+          "correct": false,
+          "why": "A product audit checks whether a product meets requirements."
+        },
+        {
+          "text": "Process audit",
+          "correct": false,
+          "why": "A process audit checks whether tasks meet standards, not the whole program."
+        },
+        {
+          "text": "System audit",
+          "correct": true
+        },
+        {
+          "text": "Monitoring",
+          "correct": false,
+          "why": "Monitoring checks controls on an ongoing basis. The question asks for a type of audit."
+        }
+      ],
+      "explanation": "**System audit.** Confirmed. The book's three audit types (Ch 13): process audit = tasks meet standards; product audit = a product or service meets requirements; system audit = the system or program used is appropriate and effective, for example whether the training program is working. Monitoring also assesses the compliance program, but the stem asks for a type of audit, and monitoring is not one of the three. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q72 · Ch 13 course quiz Q2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 13 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 2 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 course quiz Q2: question 72"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Security complaints are reviewed in a process known as:",
+      "options": [
+        {
+          "text": "Intake & review",
+          "correct": true
+        },
+        {
+          "text": "Resolution agreement",
+          "correct": false,
+          "why": "A resolution agreement comes later, after OCR (Office for Civil Rights) finds a problem."
+        },
+        {
+          "text": "Investigation",
+          "correct": false,
+          "why": "Investigation can happen after intake and review, but the first review of a complaint is intake and review."
+        },
+        {
+          "text": "Compliance",
+          "correct": false,
+          "why": "Compliance is following the rules. It is not the step where complaints are reviewed."
+        }
+      ],
+      "explanation": "**Intake & review.** Confirmed. When the Office for Civil Rights receives a complaint it goes through intake and review, then one of five outcomes: close it, give technical assistance, find no violation, obtain corrective action through a resolution agreement, or defer to another agency (Ch 13, p. 330). (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q73 · Ch 13 course quiz Q3</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 13 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 3 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 course quiz Q3: question 73"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The goal to meet or exceed is known as:",
+      "options": [
+        {
+          "text": "Metric",
+          "correct": false,
+          "why": "A metric is what you measure. The threshold is the level you want that measure to reach."
+        },
+        {
+          "text": "Threshold",
+          "correct": true
+        },
+        {
+          "text": "Selection",
+          "correct": false,
+          "why": "Selection is not a compliance term in this chapter."
+        },
+        {
+          "text": "Resolution agreement",
+          "correct": false,
+          "why": "A resolution agreement is between OCR (Office for Civil Rights) and a CE (covered entity) after a violation."
+        }
+      ],
+      "explanation": "**Threshold.** Confirmed. A metric is what you measure to track progress; a threshold is the desired level of performance for that metric, the goal to meet or exceed (Ch 13). (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q74 · Ch 13 course quiz Q4</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 13 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 4 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 course quiz Q4: question 74"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Field work would include:",
+      "options": [
+        {
+          "text": "Developing thresholds",
+          "correct": false,
+          "why": "Thresholds are set before the audit, during planning."
+        },
+        {
+          "text": "Observations",
+          "correct": true
+        },
+        {
+          "text": "Data analysis",
+          "correct": false,
+          "why": "The book lists data analysis as part of fieldwork, but her key says observations. Pick observations on her test."
+        },
+        {
+          "text": "Planning",
+          "correct": false,
+          "why": "Planning happens before fieldwork starts."
+        }
+      ],
+      "explanation": "**Observations.** Corrected to the key: **observations** (you chose data analysis). Fieldwork is the process of completing the audit, and the book's examples of how the data are collected are interviews, reviewing policies, observing or monitoring employee actions (p. 335). The instructor treats observation as the fieldwork activity; the data analysis that follows is reported separately. Learn: fieldwork = collecting the evidence on site, including observations. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q75 · Ch 13 course quiz Q5</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 13 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 5 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 course quiz Q5: question 75"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Unbiased, factual, first hand, traceable, and impersonal evidence is known as ________ evidence.",
+      "options": [
+        {
+          "text": "Fact-based",
+          "correct": false,
+          "why": "Fact-based describes it, but objective is the book's term."
+        },
+        {
+          "text": "Impartial",
+          "correct": false,
+          "why": "Impartial is not the book's term."
+        },
+        {
+          "text": "Independent",
+          "correct": false,
+          "why": "Independent describes who does an external audit, not the evidence."
+        },
+        {
+          "text": "Objective",
+          "correct": true
+        }
+      ],
+      "explanation": "**Objective.** Confirmed. Objective evidence is proof, based on facts, that standards were either met or not (Ch 13). The stem lists the qualities of objective evidence. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q76 · Ch 13 course quiz Q6</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 13 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 6 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 course quiz Q6: question 76"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The data collected for an audit should",
+      "options": [
+        {
+          "text": "Address what happened today",
+          "correct": false,
+          "why": "Audit data can cover a past period, not only today."
+        },
+        {
+          "text": "Support the purpose of the audit",
+          "correct": true
+        },
+        {
+          "text": "Be easy to collect",
+          "correct": false,
+          "why": "Easy to collect is not the rule. The data has to fit the purpose of the audit."
+        },
+        {
+          "text": "All be electronically captured",
+          "correct": false,
+          "why": "Some data is collected by hand, like observations, so it is not all electronic."
+        }
+      ],
+      "explanation": "**Support the purpose of the audit.** Confirmed. From the text (p. 336): the data collected should support the purpose of the audit. Some data are captured automatically and some must be captured manually, so (d) is wrong. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q77 · Ch 13 course quiz Q7</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 13 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 7 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 course quiz Q7: question 77"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The audit step that requires the CE (covered entity) to determine if a change in policy worked is known as:",
+      "options": [
+        {
+          "text": "Follow-up",
+          "correct": true
+        },
+        {
+          "text": "Planning",
+          "correct": false,
+          "why": "Planning is the first step, before anything changes."
+        },
+        {
+          "text": "Field work",
+          "correct": false,
+          "why": "Fieldwork is collecting and analyzing the data."
+        },
+        {
+          "text": "Reporting",
+          "correct": false,
+          "why": "Reporting shares the findings. Follow-up checks whether the fix worked."
+        }
+      ],
+      "explanation": "**Follow-up.** Confirmed. Audit phases run planning, fieldwork, reporting, then follow-up. Follow-up checks whether the corrective action or policy change fixed the problem (Ch 13). (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q78 · Ch 13 course quiz Q8</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 13 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 8 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 course quiz Q8: question 78"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Training documentation must be retained for __________ years.",
+      "options": [
+        {
+          "text": "4",
+          "correct": false,
+          "why": "Four years is too short. HIPAA (Health Insurance Portability and Accountability Act) says six years."
+        },
+        {
+          "text": "6",
+          "correct": true
+        },
+        {
+          "text": "8",
+          "correct": false,
+          "why": "Eight years is not the HIPAA rule. It is six years."
+        },
+        {
+          "text": "10",
+          "correct": false,
+          "why": "Ten years is not the HIPAA rule. It is six years."
+        }
+      ],
+      "explanation": "**6.** Confirmed. Policies, procedures and training documentation are kept six years from the date last in effect (Ch 12 slide 35 and Ch 13; 45 CFR (Code of Federal Regulations) 164.316). (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q79 · Ch 13 course quiz Q9</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 13 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 9 of 10 · instructor-confirmed key · The answer and</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 course quiz Q9: question 79"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The tool used to display current status of metrics is known as:",
+      "options": [
+        {
+          "text": "Database",
+          "correct": false,
+          "why": "A database stores the data. The dashboard shows the current status."
+        },
+        {
+          "text": "Report",
+          "correct": false,
+          "why": "A report is a one-time document. A dashboard shows the current status at a glance."
+        },
+        {
+          "text": "Dashboard",
+          "correct": true
+        },
+        {
+          "text": "Computer forensics",
+          "correct": false,
+          "why": "Computer forensics gathers evidence of a cybercrime."
+        }
+      ],
+      "explanation": "**Dashboard.** Confirmed. A dashboard displays the metrics so the chief security officer can see where the CE (covered entity) stands at a glance (Ch 13). A report is a one-time document; forensics gathers evidence. (Answer confirmed from your graded chapter quiz.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q80 · Ch 13 course quiz Q10</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Your graded Chapter 13 course quiz</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Question 10 of 10 · instructor-confirmed key · The answer</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 course quiz Q10: question 80"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the true statement regarding faxes.",
+      "options": [
+        {
+          "text": "A fax is considered to be ePHI (electronic protected health information).",
+          "correct": false,
+          "why": "A fax is not ePHI (electronic protected health information). The book names fax, voicemail and copy machines as not ePHI."
+        },
+        {
+          "text": "A fax is not ePHI (electronic protected health information)",
+          "correct": true
+        },
+        {
+          "text": "Faxing is prohibited by HIPAA (Health Insurance Portability and Accountability Act).",
+          "correct": false,
+          "why": "HIPAA (Health Insurance Portability and Accountability Act) does not ban faxing. It only says how PHI (protected health information) must be protected."
+        },
+        {
+          "text": "The use of a fax machine is mandated by HIPAA (Health Insurance Portability and Accountability Act).",
+          "correct": false,
+          "why": "HIPAA does not require any certain machine."
+        }
+      ],
+      "explanation": "**A fax is not ePHI (electronic protected health information).** Key: the Security Rule does not apply to PHI (protected health information) in other media such as paper, oral communication, and microfilm. Voicemail, fax, and copy machines (unless the copy machine stores data) are not considered ePHI (p.290).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q81 · Ch 12 CYU 12.1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.1 · p.290 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.1: question 81"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "One of the purposes of Title II: Fraud and Abuse/Administrative Simplification is to ___.",
+      "options": [
+        {
+          "text": "Prevent security incidents from ever occurring in a healthcare organization",
+          "correct": false,
+          "why": "No law can stop every incident. Administrative simplification is about standardizing electronic transactions."
+        },
+        {
+          "text": "Create socialized medicine in the US",
+          "correct": false,
+          "why": "HIPAA (Health Insurance Portability and Accountability Act) did not create socialized medicine."
+        },
+        {
+          "text": "Improve efficiency and effectiveness of healthcare business processes",
+          "correct": true
+        },
+        {
+          "text": "Establish a prospective payment system",
+          "correct": false,
+          "why": "The prospective payment system is a Medicare payment method, not part of HIPAA Title II."
+        }
+      ],
+      "explanation": "**Improve efficiency and effectiveness of healthcare business processes.** Key: one of the purposes of administrative simplification is to improve the efficiency and effectiveness of healthcare business processes such as claims submission.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q82 · Ch 12 CYU 12.1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.1 · p.290 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.1: question 82"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify a HIPAA-granted patient right.",
+      "options": [
+        {
+          "text": "Amend their health record",
+          "correct": false,
+          "why": "Patients have the right to ask for an amendment, but not to amend the record themselves."
+        },
+        {
+          "text": "Access their health record",
+          "correct": true
+        },
+        {
+          "text": "To be notified that Medicare may not pay for healthcare services",
+          "correct": false,
+          "why": "Being told Medicare may not pay is a Medicare notice, not a HIPAA right."
+        },
+        {
+          "text": "Delete information that the patient disagrees with",
+          "correct": false,
+          "why": "Patients cannot delete information. They can only ask for an amendment."
+        }
+      ],
+      "explanation": "**Access their health record.** Key: one of the rights HIPAA (Health Insurance Portability and Accountability Act) gives patients is the ability to access their health record. The answer cannot be (a) amend — the right is to REQUEST an amendment, not demand one.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q83 · Ch 12 CYU 12.1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.1 · p.290 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.1: question 83"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Dr. Smith is a solo practitioner. Hospital X is a 500-bed hospital. The concept that allows them consider to their size and resources when complying with the Security Rule is known as ___.",
+      "options": [
+        {
+          "text": "Technology neutral",
+          "correct": false,
+          "why": "Technology neutral means HIPAA (Health Insurance Portability and Accountability Act) does not name products. It does not deal with size."
+        },
+        {
+          "text": "Scalable",
+          "correct": true
+        },
+        {
+          "text": "Business associate",
+          "correct": false,
+          "why": "A business associate is an outside company that handles PHI (protected health information) for a CE (covered entity)."
+        },
+        {
+          "text": "Covered entity",
+          "correct": false,
+          "why": "Both of them are covered entities, so that does not explain the size difference."
+        }
+      ],
+      "explanation": "**Scalable.** Key: the concept that allows CEs (covered entitys) to consider their size, complexity, and capabilities when developing the compliance strategy is known as scalable.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q84 · Ch 12 CYU 12.1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.1 · p.291 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.1: question 84"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The EHR (electronic health record) does not have the ability to print out patient reports, so the clinic is unable to provide patient information to patients and other users. This is known as ___.",
+      "options": [
+        {
+          "text": "Information blocking",
+          "correct": true
+        },
+        {
+          "text": "Safeguard",
+          "correct": false,
+          "why": "A safeguard protects information. Not being able to print blocks sharing, which is information blocking."
+        },
+        {
+          "text": "Scalable",
+          "correct": false,
+          "why": "Scalable means fitting the rules to the size of the organization."
+        },
+        {
+          "text": "Information technology failure",
+          "correct": false,
+          "why": "Information technology failure is not the book's term. The book calls this information blocking."
+        }
+      ],
+      "explanation": "**Information blocking.** Key: information blocking is anything that interferes with the sharing of electronic health information. The book's own example is a vendor designing an EHR that cannot print the health record (p.291).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q85 · Ch 12 CYU 12.1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.1 · p.291 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.1: question 85"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify a security incident.",
+      "options": [
+        {
+          "text": "A monitor is turned toward the public.",
+          "correct": false,
+          "why": "A monitor turned toward the public is a security event. No one accessed anything."
+        },
+        {
+          "text": "A computer is not logged out, but it is located in a private office.",
+          "correct": false,
+          "why": "A computer left logged in inside a private office is a security event."
+        },
+        {
+          "text": "An employee wrote down their password.",
+          "correct": false,
+          "why": "A written-down password is a security event if no one used it."
+        },
+        {
+          "text": "A hacker attempted, but did not succeed, in accessing ePHI (electronic protected health information).",
+          "correct": true
+        }
+      ],
+      "explanation": "**A hacker attempted, but did not succeed, in accessing ePHI (electronic protected health information)..** Key: the hacker attempted to access ePHI — the attempt does not have to be successful to meet the definition of a security incident. The other three options are security EVENTS (poor practice without a breach).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q86 · Ch 12 CYU 12.2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.2 · p.300 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.2: question 86"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The process of developing policies used in determining what employees have access to is ___.",
+      "options": [
+        {
+          "text": "Information access management",
+          "correct": true
+        },
+        {
+          "text": "Workforce clearance procedure",
+          "correct": false,
+          "why": "Workforce clearance makes sure each person's access level is right. Setting up the policies for who gets access is information access management."
+        },
+        {
+          "text": "Termination process",
+          "correct": false,
+          "why": "The termination process removes access when someone leaves."
+        },
+        {
+          "text": "Business associate",
+          "correct": false,
+          "why": "A business associate is an outside company that handles PHI (protected health information) for a CE (covered entity)."
+        }
+      ],
+      "explanation": "**Information access management.** Key: information access management is establishing the process for determining what employees will have access to. (The workforce clearance procedure then ensures each member's level of access is appropriate.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q87 · Ch 12 CYU 12.2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.2 · p.300 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.2: question 87"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The CE (covered entity) needs to protect data from alteration or deletion in case it is needed in court. This is known as ___.",
+      "options": [
+        {
+          "text": "Workforce clearance procedure",
+          "correct": false,
+          "why": "Workforce clearance checks that each person's access level is right. It does not protect evidence."
+        },
+        {
+          "text": "Forensics",
+          "correct": false,
+          "why": "Forensics gathers and protects evidence. The chapter text fits forensics best, but Appendix B keys spoliation. Pick spoliation on her test."
+        },
+        {
+          "text": "Spoliation",
+          "correct": true
+        },
+        {
+          "text": "Mitigation",
+          "correct": false,
+          "why": "Mitigation lessens the harm after a breach."
+        }
+      ],
+      "explanation": "**Spoliation.** Appendix B says (c): “spoliation is when data is destroyed inappropriately.” Heads up: by the chapter's own definition, spoliation is the thing you are trying to PREVENT — information inappropriately destroyed or hidden when it is needed during discovery (p.298) — while protecting and preserving the data is a forensics step. Answer c if your instructor grades by the key; know that spoliation is the destruction, not the protection.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q88 · Ch 12 CYU 12.2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.2 · p.300 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.2: question 88"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Ensuring that data are not altered either during transmission across a network or during storage is ___.",
+      "options": [
+        {
+          "text": "Integrity",
+          "correct": true
+        },
+        {
+          "text": "Accessibility",
+          "correct": false,
+          "why": "Accessibility means data is there when needed. It does not mean data was not changed."
+        },
+        {
+          "text": "Confidentiality",
+          "correct": false,
+          "why": "Confidentiality means only the right people see data. It does not mean data was not changed."
+        },
+        {
+          "text": "Privacy",
+          "correct": false,
+          "why": "Privacy is the patient's right to control their information. It does not mean data was not changed."
+        }
+      ],
+      "explanation": "**Integrity.** Key: integrity is ensuring that data has not been altered by an unauthorized individual.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q89 · Ch 12 CYU 12.2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.2 · p.300 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.2: question 89"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the true statement regarding redundancy.",
+      "options": [
+        {
+          "text": "Only hardware needs redundancy.",
+          "correct": false,
+          "why": "Redundancy covers data, hardware and cables, not only hardware."
+        },
+        {
+          "text": "Redundancy is not necessary.",
+          "correct": false,
+          "why": "Redundancy is needed so one failure does not stop the system."
+        },
+        {
+          "text": "Redundancy includes data.",
+          "correct": true
+        },
+        {
+          "text": "Redundancy is used at hospitals but not in other healthcare settings.",
+          "correct": false,
+          "why": "Redundancy is used in every healthcare setting, not only hospitals."
+        }
+      ],
+      "explanation": "**Redundancy includes data..** Key: redundancy is the duplication of data, hardware, cables, or other hardware components of the information system.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q90 · Ch 12 CYU 12.2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.2 · p.300 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.2: question 90"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An audit-reduction tool will remove ___.",
+      "options": [
+        {
+          "text": "Invalid data",
+          "correct": false,
+          "why": "Edit checks catch invalid data when it is entered."
+        },
+        {
+          "text": "Routine maintenance events",
+          "correct": true
+        },
+        {
+          "text": "User's access",
+          "correct": false,
+          "why": "Removing a user's access is the termination process."
+        },
+        {
+          "text": "Outdated data",
+          "correct": false,
+          "why": "Outdated data is handled by retention policies."
+        }
+      ],
+      "explanation": "**Routine maintenance events.** Key: routine maintenance events include backups. Audit-reduction tools compare the audit trail to facility-specific criteria and eliminate routine entries so reviewers see what matters.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q91 · Ch 12 CYU 12.3</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.3 · p.307 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.3: question 91"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the security concept that uses two keys.",
+      "options": [
+        {
+          "text": "Symmetric encryption",
+          "correct": false,
+          "why": "Symmetric encryption uses one shared key, not two."
+        },
+        {
+          "text": "Asymmetric encryption",
+          "correct": true
+        },
+        {
+          "text": "Intrusion detection system",
+          "correct": false,
+          "why": "An IDS (intrusion detection system) watches for intruders. It does not use keys."
+        },
+        {
+          "text": "Data loss prevention",
+          "correct": false,
+          "why": "DLP (data loss prevention) keeps data from leaving. It does not use keys."
+        }
+      ],
+      "explanation": "**Asymmetric encryption.** Key: asymmetric encryption (public key infrastructure) uses two keys — a private key to convert the data and a public key to read it. Symmetric uses one shared secret key.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q92 · Ch 12 CYU 12.3</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.3 · p.307 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.3: question 92"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the type of authentication used when each coder has their own access to ePHI (electronic protected health information) and functionality.",
+      "options": [
+        {
+          "text": "User-based",
+          "correct": true
+        },
+        {
+          "text": "Role-based",
+          "correct": false,
+          "why": "Role-based gives everyone with the same job the same access. Here each coder has their own."
+        },
+        {
+          "text": "Context-based",
+          "correct": false,
+          "why": "Context-based changes access by location and time."
+        },
+        {
+          "text": "Both user-based and role-based",
+          "correct": false,
+          "why": "It is only user-based, because each coder's access is set for that person."
+        }
+      ],
+      "explanation": "**User-based.** Key: in user-based authentication, the functions and data available are based on the needs of the individual user, not all users with the same job title.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q93 · Ch 12 CYU 12.3</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.3 · p.307 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.3: question 93"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The access control used in the EHR (electronic health record) requires a password and biometrics. This is an example of ___.",
+      "options": [
+        {
+          "text": "Single-factor authentication",
+          "correct": false,
+          "why": "Single-factor uses one type only. A password plus biometrics is two types."
+        },
+        {
+          "text": "Audit trail",
+          "correct": false,
+          "why": "An audit trail records activity. It is not a login method."
+        },
+        {
+          "text": "Two-factor authentication",
+          "correct": true
+        },
+        {
+          "text": "Tokens",
+          "correct": false,
+          "why": "A token is something you carry. This uses a password and biometrics."
+        }
+      ],
+      "explanation": "**Two-factor authentication.** Key: two-factor authentication uses two of the following: something you have, something you are, and something you know. Password = know; biometrics = are.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q94 · Ch 12 CYU 12.3</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.3 · p.307 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.3: question 94"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Our information system just notified us that Mary Burchfield has just looked up another patient with the same last name. This notification is called a(n) ___.",
+      "options": [
+        {
+          "text": "Trigger",
+          "correct": true
+        },
+        {
+          "text": "Audit-reduction tool",
+          "correct": false,
+          "why": "An audit-reduction tool removes routine entries from the audit trail. The alert is a trigger."
+        },
+        {
+          "text": "Integrity",
+          "correct": false,
+          "why": "Integrity means data was not changed without permission."
+        },
+        {
+          "text": "Audit control",
+          "correct": false,
+          "why": "Audit controls record activity. The alert that flags one entry is a trigger."
+        }
+      ],
+      "explanation": "**Trigger.** Key: a trigger identifies an entry in the audit trail that needs to be investigated. Same last name is one of the book's listed trigger examples.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q95 · Ch 12 CYU 12.3</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.3 · p.308 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.3: question 95"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the type of malware that can capture keystrokes.",
+      "options": [
+        {
+          "text": "Spyware",
+          "correct": true
+        },
+        {
+          "text": "Trojan",
+          "correct": false,
+          "why": "A Trojan pretends to be good software and can open a back door. Spyware is what records keystrokes."
+        },
+        {
+          "text": "Virus",
+          "correct": false,
+          "why": "A virus attaches to a file and spreads. It is not the one known for capturing keystrokes."
+        },
+        {
+          "text": "Worm",
+          "correct": false,
+          "why": "A worm spreads by itself across a network. It is not the one known for capturing keystrokes."
+        }
+      ],
+      "explanation": "**Spyware.** Key: spyware captures keystrokes — it tracks keystrokes and passwords, monitors websites visited, and reports them to someone else.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q96 · Ch 12 CYU 12.4</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.4 · p.316 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.4: question 96"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the type of malicious software that denies an information system.",
+      "options": [
+        {
+          "text": "Ransomware",
+          "correct": false,
+          "why": "Per the chapter text, ransomware blocks access, but Appendix B keys this to denial of service. Pick denial of service on her test."
+        },
+        {
+          "text": "Phishing",
+          "correct": false,
+          "why": "Phishing is a trick email. It does not shut down a system."
+        },
+        {
+          "text": "Denial of service",
+          "correct": true
+        },
+        {
+          "text": "Worm",
+          "correct": false,
+          "why": "A worm spreads by itself. It can start a denial of service, but it is not the answer here."
+        }
+      ],
+      "explanation": "**Denial of service.** Appendix B says (c): “denial of service is where there are so many transactions to a website that the website crashes.” Heads up: the chapter defines RANSOMWARE as the malicious software that “prohibits access to information systems in an organization” (p.309), and describes a distributed denial of service as an attack a worm may initiate rather than a type of software. Answer c if your instructor grades by the key; know both definitions.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q97 · Ch 12 CYU 12.4</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.4 · p.316 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.4: question 97"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify a facility access control.",
+      "options": [
+        {
+          "text": "Contingency plan",
+          "correct": false,
+          "why": "A contingency plan is how the business keeps running in an emergency. It does not control entry to a room."
+        },
+        {
+          "text": "Backup",
+          "correct": false,
+          "why": "A backup is a copy of data. It does not control entry."
+        },
+        {
+          "text": "Card key",
+          "correct": true
+        },
+        {
+          "text": "Media controls",
+          "correct": false,
+          "why": "Media controls cover devices like drives and their disposal, not entry to a room."
+        }
+      ],
+      "explanation": "**Card key.** Key: a card key is a plastic card with a magnetic strip that can provide access to restricted areas. Access to the data center can be controlled by card keys, access codes, or other methods.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q98 · Ch 12 CYU 12.4</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.4 · p.316 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.4: question 98"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Using magnets to destroy data is known as ___.",
+      "options": [
+        {
+          "text": "Degaussing",
+          "correct": true
+        },
+        {
+          "text": "Trojan",
+          "correct": false,
+          "why": "A Trojan is malware that pretends to be good software."
+        },
+        {
+          "text": "Encryption",
+          "correct": false,
+          "why": "Encryption scrambles data so it cannot be read. It does not destroy it with magnets."
+        },
+        {
+          "text": "Forensics",
+          "correct": false,
+          "why": "Forensics gathers evidence of a cybercrime."
+        }
+      ],
+      "explanation": "**Degaussing.** Key: degaussing is application of a magnetic field to the media to render the data on it useless. It is not reversible, and it does not work on solid state drives.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q99 · Ch 12 CYU 12.4</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.4 · p.316 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.4: question 99"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The block in blockchain refers to ___.",
+      "options": [
+        {
+          "text": "Medical device",
+          "correct": false,
+          "why": "A medical device is equipment like a pacemaker. The block in blockchain holds data."
+        },
+        {
+          "text": "Mobile device",
+          "correct": false,
+          "why": "A mobile device is a phone or tablet. The block in blockchain holds data."
+        },
+        {
+          "text": "Hardware",
+          "correct": false,
+          "why": "Hardware is the physical equipment. The block in blockchain holds data."
+        },
+        {
+          "text": "Data",
+          "correct": true
+        }
+      ],
+      "explanation": "**Data.** Key: blocks contain data and are made up of one or more transactions.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q100 · Ch 12 CYU 12.4</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 12.4 · p.316 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 CYU 12.4: question 100"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the true statement regarding security compliance.",
+      "options": [
+        {
+          "text": "Compliance monitoring is performed annually.",
+          "correct": false,
+          "why": "Monitoring is ongoing, not once a year."
+        },
+        {
+          "text": "Compliance only addresses the top three risks.",
+          "correct": false,
+          "why": "Compliance covers all risks found and all HIPAA (Health Insurance Portability and Accountability Act) requirements, not just three."
+        },
+        {
+          "text": "Security training is only required upon hiring.",
+          "correct": false,
+          "why": "Training is given at hire and then on a regular basis."
+        },
+        {
+          "text": "Compliance must be a priority.",
+          "correct": true
+        }
+      ],
+      "explanation": "**Compliance must be a priority..** Key: compliance cannot be put off or conducted just when it is convenient. It must be an ongoing process and a priority.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q101 · Ch 13 CYU 13.1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 13.1 · p.329 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 CYU 13.1: question 101"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Security training should be based on the ___.",
+      "options": [
+        {
+          "text": "Length of time the workforce member has worked at the CE (covered entity)",
+          "correct": false,
+          "why": "Time on the job does not decide training."
+        },
+        {
+          "text": "Education of the workforce member",
+          "correct": false,
+          "why": "Education level does not decide training."
+        },
+        {
+          "text": "Department in which the employee works",
+          "correct": false,
+          "why": "Department is close, but people in the same department can have different roles. Training follows the role."
+        },
+        {
+          "text": "Role workforce member has in the CE (covered entity)",
+          "correct": true
+        }
+      ],
+      "explanation": "**Role workforce member has in the CE (covered entity).** Key: training is impacted by the role they have in the organization — an IT technical support employee will have very different training than housekeeping, not because of the department but because of their role.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q102 · Ch 13 CYU 13.1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 13.1 · p.329 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 CYU 13.1: question 102"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Penalties for noncompliance with the HIPAA (Health Insurance Portability and Accountability Act) Security Rule is (are) ___.",
+      "options": [
+        {
+          "text": "Financial only",
+          "correct": false,
+          "why": "Penalties can be financial and can also include prison."
+        },
+        {
+          "text": "Prison only",
+          "correct": false,
+          "why": "Penalties can include prison and also fines."
+        },
+        {
+          "text": "Financial and prison",
+          "correct": true
+        },
+        {
+          "text": "Exclusion from the Medicare program",
+          "correct": false,
+          "why": "Exclusion from Medicare is not the penalty the book names for the Security Rule."
+        }
+      ],
+      "explanation": "**Financial and prison.** Key: the penalties include financial penalties and/or prison.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q103 · Ch 13 CYU 13.1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 13.1 · p.329 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 CYU 13.1: question 103"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The Secretary of HHS (US Department of Health and Human Services) should be immediately notified of any security breaches that impact more than ___ patients.",
+      "options": [
+        {
+          "text": "250",
+          "correct": false,
+          "why": "250 is not the number. The rule is 500."
+        },
+        {
+          "text": "500",
+          "correct": true
+        },
+        {
+          "text": "75",
+          "correct": false,
+          "why": "75 is not the number. The rule is 500."
+        },
+        {
+          "text": "100",
+          "correct": false,
+          "why": "100 is not the number. The rule is 500."
+        }
+      ],
+      "explanation": "**500.** Key: HIPAA (Health Insurance Portability and Accountability Act) requires security breaches of 500 or more to be reported immediately. The chapter text adds detail (p.328): over 500, the Secretary is notified as soon as possible, not to exceed 60 days, and the media is notified too; under 500, the Secretary is notified electronically.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q104 · Ch 13 CYU 13.1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 13.1 · p.329 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 CYU 13.1: question 104"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The CE (covered entity) hired a consultant to come review their security program to ensure that it meets standards. This is known as a(n) ___.",
+      "options": [
+        {
+          "text": "Outside audit",
+          "correct": false,
+          "why": "Outside audit sounds right, and the chapter calls consultant audits external, but Appendix B keys system audit. Pick system audit on her test."
+        },
+        {
+          "text": "Internal audit",
+          "correct": false,
+          "why": "An internal audit is done by the CE's own staff. A consultant is outside."
+        },
+        {
+          "text": "Product audit",
+          "correct": false,
+          "why": "A product audit checks whether a product meets requirements, not the whole program."
+        },
+        {
+          "text": "System audit",
+          "correct": true
+        }
+      ],
+      "explanation": "**System audit.** Appendix B says (d): “system audit determines if the plan meets accepted standards.” Heads up: the chapter says audits performed by consultants who do not work for the CE are EXTERNAL audits (p.325) — but the option reads “outside audit,” which is not the book's term. Read it as: who does it = external; what kind = system. Answer d.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q105 · Ch 13 CYU 13.1</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 13.1 · p.329 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 CYU 13.1: question 105"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the entity with oversight of the HIPAA (Health Insurance Portability and Accountability Act) Security Rule.",
+      "options": [
+        {
+          "text": "Office of the Inspector General",
+          "correct": true
+        },
+        {
+          "text": "Office of Civil Rights",
+          "correct": false,
+          "why": "The chapter text says the Office for Civil Rights has oversight, but Appendix B keys the OIG (Office of Inspector General). Pick OIG on her test."
+        },
+        {
+          "text": "Centers for Medicare and Medicaid Services",
+          "correct": false,
+          "why": "CMS (Centers for Medicare and Medicaid Services) ran the Security Rule until 2009, but it is not the answer here."
+        },
+        {
+          "text": "Office of the National Coordinator of Health Information Technology",
+          "correct": false,
+          "why": "The ONC (Office of the National Coordinator for Health Information Technology) handles health IT policy, not the Security Rule."
+        }
+      ],
+      "explanation": "**Office of the Inspector General.** Appendix B says (a): “the only one of these organizations that is in charge of the Security Rule is the Office of the Inspector General.” Heads up — this one really conflicts with the chapter: p.330 says the Department of Health and Human Services' Office of Civil Rights (OCR) “is in charge of oversight for the HIPAA Security Rule,” and Chapter 12 (p.315) says oversight “has been given to the Office of Civil Rights.” The chapter opening calls the OIG (Office of Inspector General) “responsible for the enforcement of the Security Rule.” Answer a if your instructor grades by the key; the chapter text says OCR for OVERSIGHT.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q106 · Ch 13 CYU 13.2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 13.2 · p.340 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 CYU 13.2: question 106"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The document issued by OCR (Office for Civil Rights) that outlines the failures of the CE (covered entity) and what their responsibilities are is known as ___.",
+      "options": [
+        {
+          "text": "Policy and procedure",
+          "correct": false,
+          "why": "A policy and procedure is the CE's own rules, not a document from OCR (Office for Civil Rights)."
+        },
+        {
+          "text": "Resolution agreement",
+          "correct": true
+        },
+        {
+          "text": "Audit",
+          "correct": false,
+          "why": "An audit is the review itself. The resolution agreement is the document that comes out of it."
+        },
+        {
+          "text": "Report",
+          "correct": false,
+          "why": "A report shares findings. The resolution agreement is the formal agreement between OCR and the CE."
+        }
+      ],
+      "explanation": "**Resolution agreement.** Key: a resolution agreement is a document where the two sides agree on what needs to be done. From the text (p.331): it is an agreement between the OCR and a CE or BA (business associate) describing the failure to meet HIPAA (Health Insurance Portability and Accountability Act) requirements, any civil monetary penalties, and a corrective action plan. (The key's wording says OIG (Office of Inspector General) and CE; the chapter says OCR.)",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q107 · Ch 13 CYU 13.2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 13.2 · p.341 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 CYU 13.2: question 107"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the correct statement regarding auditing the Security Rule.",
+      "options": [
+        {
+          "text": "The audit program is only required for the technical safeguards.",
+          "correct": false,
+          "why": "The audit covers all three safeguard types, not only technical."
+        },
+        {
+          "text": "The audit program is based solely on the riskiest safeguards.",
+          "correct": false,
+          "why": "Audits are based on risk and on HIPAA (Health Insurance Portability and Accountability Act)'s requirements, not only the riskiest areas."
+        },
+        {
+          "text": "The audit program includes administrative, physical, and technical safeguards.",
+          "correct": true
+        },
+        {
+          "text": "The audit program utilizes only automatically captured data.",
+          "correct": false,
+          "why": "Some audit data is collected by hand, like observations."
+        }
+      ],
+      "explanation": "**The audit program includes administrative, physical, and technical safeguards..** Key: it should include the three types of safeguards — administrative, physical, and technical must all be audited and monitored on an ongoing basis.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q108 · Ch 13 CYU 13.2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 13.2 · p.341 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 CYU 13.2: question 108"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The OCR (Office for Civil Rights) has received a complaint; after the intake and review, the OCR's actions include ___.",
+      "options": [
+        {
+          "text": "Data analysis",
+          "correct": false,
+          "why": "Data analysis is part of an audit, not one of OCR's actions after a complaint."
+        },
+        {
+          "text": "Monitoring of the organization for another quarter",
+          "correct": false,
+          "why": "Monitoring for another quarter is not one of the five OCR actions."
+        },
+        {
+          "text": "Redoing the audit again",
+          "correct": false,
+          "why": "Redoing the audit is not one of the five OCR actions."
+        },
+        {
+          "text": "Deferring to another agency",
+          "correct": true
+        }
+      ],
+      "explanation": "**Deferring to another agency.** Key: OCR may opt to not investigate further for some reason such as deferring to another government agency (for example, the Department of Justice).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q109 · Ch 13 CYU 13.2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 13.2 · p.341 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 CYU 13.2: question 109"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The CE (covered entity) has a suspected security breach. They need to conduct a forensic review of data on the hard drive. The first step of the forensic review is to ___.",
+      "options": [
+        {
+          "text": "Check the database for signs of breaches",
+          "correct": false,
+          "why": "Checking the database comes later, after the drive is copied."
+        },
+        {
+          "text": "Isolate storage media",
+          "correct": false,
+          "why": "The chapter text says to isolate the storage media first, but Appendix B keys copying the drive. Pick copy the hard drive on her test."
+        },
+        {
+          "text": "Review the audit trail",
+          "correct": false,
+          "why": "Reviewing the audit trail is part of the investigation, but it is not the first forensic step."
+        },
+        {
+          "text": "Copy the hard drive",
+          "correct": true
+        }
+      ],
+      "explanation": "**Copy the hard drive.** Appendix B says (d): “copying the hard drive is the first step so that you can review the hard drive without altering the original data.” Heads up: the chapter text (p.340) says steps are taken to ISOLATE the computer's storage media so it cannot be destroyed or altered, and the hard drive is THEN copied — which would make (b) first. Answer d if your instructor grades by the key; know the text's order is isolate, then copy.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q110 · Ch 13 CYU 13.2</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Check Your Understanding</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">CYU 13.2 · p.341 · key from Appendix B · The answer and the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 CYU 13.2: question 110"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify a way to help users who keep forgetting their password.",
+      "options": [
+        {
+          "text": "Using one-factor authentication",
+          "correct": false,
+          "why": "One-factor authentication still needs the password, so it does not help users who forget it."
+        },
+        {
+          "text": "Single sign-in",
+          "correct": true
+        },
+        {
+          "text": "Phishing",
+          "correct": false,
+          "why": "Phishing is a scam email, not a fix."
+        },
+        {
+          "text": "Firewall",
+          "correct": false,
+          "why": "A firewall controls network traffic. It does not help with passwords."
+        }
+      ],
+      "explanation": "**Single sign-in.** Review questions have no published key — From the text (p.303): users have too many passwords to remember; one way to overcome this is single sign-on systems, where the user logs in one time and moves between applications without entering another password.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q111 · Ch 12 Review p.317</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 317 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.317: question 111"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Amanda has resigned from her position in the HIM (health information management) department. She finishes her last shift at 5:00 p.m. today. Identify the activity that must be implemented.",
+      "options": [
+        {
+          "text": "Termination procedure",
+          "correct": true
+        },
+        {
+          "text": "Workforce clearance process",
+          "correct": false,
+          "why": "Workforce clearance checks that a person's access is right while they work there, not when they leave."
+        },
+        {
+          "text": "Information access management",
+          "correct": false,
+          "why": "Information access management sets the policies for who gets access, not removing access at the end of a job."
+        },
+        {
+          "text": "Addressable standard",
+          "correct": false,
+          "why": "An addressable standard is a type of HIPAA (Health Insurance Portability and Accountability Act) standard, not something done when someone leaves."
+        }
+      ],
+      "explanation": "**Termination procedure.** Review questions have no published key — From the text (p.297): the termination process eliminates access when employment ends by resignation or firing — if the last day ends at 5:00 p.m., access should be cancelled at or before 5:00 p.m.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q112 · Ch 12 Review p.317</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 317 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.317: question 112"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the type of encryption used when both the sending and receiving computers use the same key.",
+      "options": [
+        {
+          "text": "Public key",
+          "correct": false,
+          "why": "Public key encryption uses two keys, one public and one private. That is asymmetric, not the same key."
+        },
+        {
+          "text": "Asymmetric",
+          "correct": false,
+          "why": "Asymmetric uses two different keys. Here both computers use the same key."
+        },
+        {
+          "text": "Symmetric",
+          "correct": true
+        },
+        {
+          "text": "Private key",
+          "correct": false,
+          "why": "A private key is one half of asymmetric encryption. Using the same key on both ends is symmetric."
+        }
+      ],
+      "explanation": "**Symmetric.** Review questions have no published key — From the text (p.306): symmetric encryption uses a secret key — the sending computer uses it to scramble the message and the receiving computer uses the SAME key to revert it.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q113 · Ch 12 Review p.317</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 317 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.317: question 113"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "HIPAA (Health Insurance Portability and Accountability Act) security standards whereby the CE (covered entity) can determine if the standard is reasonable and appropriate is known as ___.",
+      "options": [
+        {
+          "text": "Addressable",
+          "correct": true
+        },
+        {
+          "text": "Optional",
+          "correct": false,
+          "why": "Addressable never means optional. The CE must decide and document its choice."
+        },
+        {
+          "text": "Noncompulsory",
+          "correct": false,
+          "why": "Noncompulsory is not the HIPAA term."
+        },
+        {
+          "text": "Voluntary",
+          "correct": false,
+          "why": "Voluntary is not the HIPAA term."
+        }
+      ],
+      "explanation": "**Addressable.** Review questions have no published key — From the text (p.293): addressable standards must be evaluated by the entity to determine whether the standard is reasonable and appropriate. Not the same as optional — if not adopted, the CE must document why and what equivalent method it uses.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q114 · Ch 12 Review p.317</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 317 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.317: question 114"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify an example of administrative safeguards.",
+      "options": [
+        {
+          "text": "Emergency access procedure",
+          "correct": false,
+          "why": "Emergency access procedure is part of access control, a technical safeguard."
+        },
+        {
+          "text": "Access controls",
+          "correct": false,
+          "why": "Access controls are a technical safeguard."
+        },
+        {
+          "text": "Security awareness and training",
+          "correct": true
+        },
+        {
+          "text": "Audit controls",
+          "correct": false,
+          "why": "Audit controls are a technical safeguard."
+        }
+      ],
+      "explanation": "**Security awareness and training.** Review questions have no published key — From Table 12.1 (p.294): security awareness and training is an administrative safeguard standard. Emergency access procedure, access controls, and audit controls are all TECHNICAL safeguards.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q115 · Ch 12 Review p.317</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 317 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.317: question 115"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Those subject to the information blocking regulation are known as ___.",
+      "options": [
+        {
+          "text": "Covered entity",
+          "correct": false,
+          "why": "A covered entity is who must follow HIPAA (Health Insurance Portability and Accountability Act). The information blocking rule calls the people it covers actors."
+        },
+        {
+          "text": "Business associate",
+          "correct": false,
+          "why": "A business associate is an outside company that handles PHI (protected health information) for a CE (covered entity). The information blocking rule uses the word actors."
+        },
+        {
+          "text": "Project manager",
+          "correct": false,
+          "why": "A project manager runs a project. It has nothing to do with information blocking."
+        },
+        {
+          "text": "Actor",
+          "correct": true
+        }
+      ],
+      "explanation": "**Actor.** Review questions have no published key — From the text (p.291): actors include healthcare professionals, health IT vendors, health information exchange organizations, and health information networks.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q116 · Ch 12 Review p.318</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 318 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.318: question 116"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Caring Healthcare has two different healthcare facilities. They need to share ePHI (electronic protected health information) between the two organizations. Recommend a method for sharing it securely.",
+      "options": [
+        {
+          "text": "Firewall",
+          "correct": false,
+          "why": "A firewall controls traffic coming into one network. It does not create a secure link between two sites."
+        },
+        {
+          "text": "Mitigation",
+          "correct": false,
+          "why": "Mitigation lessens harm after a breach."
+        },
+        {
+          "text": "Virtual private network",
+          "correct": true
+        },
+        {
+          "text": "Emergency access procedure",
+          "correct": false,
+          "why": "Emergency access procedure is break-the-glass access in an emergency."
+        }
+      ],
+      "explanation": "**Virtual private network.** Review questions have no published key — From the text (p.307): a VPN creates an encrypted tunnel through the internet that allows data to be shared securely over a public network and still be protected.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q117 · Ch 12 Review p.318</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 318 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.318: question 117"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "One of the nurses in the quality management department has decided to work a few shifts on the nursing units in order to earn some extra money. When she logs in with her normal sign-in, she has certain functionality; when she logs in differently to work on the nursing unit, she has different functionality. This is known as ___.",
+      "options": [
+        {
+          "text": "Role-based authentication",
+          "correct": false,
+          "why": "Role-based access is set by job title and does not change by where she works."
+        },
+        {
+          "text": "User-based authentication",
+          "correct": false,
+          "why": "User-based access is set for one person and does not change by location or time."
+        },
+        {
+          "text": "Context-based authentication",
+          "correct": true
+        },
+        {
+          "text": "Emergency access procedure",
+          "correct": false,
+          "why": "Emergency access procedure is break-the-glass access in an emergency."
+        }
+      ],
+      "explanation": "**Context-based authentication.** Review questions have no published key — From the text (p.302): context-based authentication limits access by identity and role AND by the location and time of access — and this quality-improvement nurse picking up nursing unit shifts is the book's own example.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q118 · Ch 12 Review p.318</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 318 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.318: question 118"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the true statement about audit logs.",
+      "options": [
+        {
+          "text": "Audit logs should be protected by storing them on a different computer.",
+          "correct": true
+        },
+        {
+          "text": "Audit logs only capture actions that are outside the norm.",
+          "correct": false,
+          "why": "Audit logs record all activity. Audit-reduction tools later remove routine entries."
+        },
+        {
+          "text": "Audit logs monitor only user actions.",
+          "correct": false,
+          "why": "Audit logs work at the system, application and user levels, not only user actions."
+        },
+        {
+          "text": "Audit logs should be available to 25 percent of employees to facilitate audits.",
+          "correct": false,
+          "why": "Access should be limited to those who need it, not a set percent of staff."
+        }
+      ],
+      "explanation": "**Audit logs should be protected by storing them on a different computer..** Review questions have no published key — Worked out by elimination (pp.296, 305): audit trails record ALL system activity (system-level, application-level, and user-level), so b and c are false; only a small number of users should have access, so d is false. Audit trails must be protected from alteration and deletion, which leaves (a).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q119 · Ch 12 Review p.318</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 318 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.318: question 119"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the type of social engineering that proposes an exchange with the victim.",
+      "options": [
+        {
+          "text": "Quid pro quo",
+          "correct": true
+        },
+        {
+          "text": "Phishing",
+          "correct": false,
+          "why": "Phishing is a trick email. It does not offer an exchange."
+        },
+        {
+          "text": "Vishing",
+          "correct": false,
+          "why": "Vishing is a scam by phone."
+        },
+        {
+          "text": "Pretexting",
+          "correct": false,
+          "why": "Pretexting hooks you with a made-up story, like an inheritance. Quid pro quo offers you something in return."
+        }
+      ],
+      "explanation": "**Quid pro quo.** Review questions have no published key — From the text (p.311): quid pro quo proposes an exchange of some service with the victim being duped out of something — it looks like a fair exchange, but the victim always loses.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q120 · Ch 12 Review p.318</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 318 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.318: question 120"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A benefit of blockchain is ___.",
+      "options": [
+        {
+          "text": "Immediacy",
+          "correct": true
+        },
+        {
+          "text": "Access controls",
+          "correct": false,
+          "why": "Access controls are a security safeguard, not one of the listed blockchain benefits."
+        },
+        {
+          "text": "Audit trail",
+          "correct": false,
+          "why": "An audit trail is a security tool, not one of the listed blockchain benefits."
+        },
+        {
+          "text": "Administrative safeguards",
+          "correct": false,
+          "why": "Administrative safeguards are HIPAA (Health Insurance Portability and Accountability Act) policies, not a blockchain benefit."
+        }
+      ],
+      "explanation": "**Immediacy.** Review questions have no published key — From the text (p.314): the listed benefits of blockchain are immediacy, security, traceability, and immutability.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q121 · Ch 12 Review p.318</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 318 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.318: question 121"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A security policy and procedure was updated on August 1, 2024. The revised policy should be maintained until ___.",
+      "options": [
+        {
+          "text": "August 1, 2025",
+          "correct": false,
+          "why": "One year is too short. It must be kept six years."
+        },
+        {
+          "text": "August 1, 2026",
+          "correct": false,
+          "why": "Two years is too short. It must be kept six years."
+        },
+        {
+          "text": "August 1, 2028",
+          "correct": false,
+          "why": "Four years is too short. It must be kept six years."
+        },
+        {
+          "text": "August 1, 2030",
+          "correct": true
+        }
+      ],
+      "explanation": "**August 1, 2030.** Review questions have no published key — From the text (p.290): once a policy is updated, replaced, or deleted, the document must be retained for six years from the date it was last in effect — the book's example is amended in 2024, maintained until 2030.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q122 · Ch 12 Review p.319</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 319 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.319: question 122"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "I received a phone call from a car warranty company. They asked for my car's vehicle information number and my social security number. This is an example of ___.",
+      "options": [
+        {
+          "text": "Phishing",
+          "correct": false,
+          "why": "Phishing is done by email. This was a phone call."
+        },
+        {
+          "text": "Vishing",
+          "correct": true
+        },
+        {
+          "text": "Denial of service",
+          "correct": false,
+          "why": "Denial of service floods a system until it crashes."
+        },
+        {
+          "text": "Trojan",
+          "correct": false,
+          "why": "A Trojan is malware that pretends to be good software."
+        }
+      ],
+      "explanation": "**Vishing.** Review questions have no published key — From the text (p.310): vishing is phishing that is verbally performed — the perpetrator uses the phone to scam the individual out of personal information such as a social security number.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q123 · Ch 12 Review p.319</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 319 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.319: question 123"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The large physician clinic hired a security expert to test its security against hackers. This is known as ___.",
+      "options": [
+        {
+          "text": "Forensics",
+          "correct": false,
+          "why": "Forensics gathers evidence after a crime. Testing defenses ahead of time is penetration testing."
+        },
+        {
+          "text": "Pretexting",
+          "correct": false,
+          "why": "Pretexting is a scam that uses a made-up story."
+        },
+        {
+          "text": "Penetration testing",
+          "correct": true
+        },
+        {
+          "text": "Contingency plan",
+          "correct": false,
+          "why": "A contingency plan is how the business keeps running in an emergency."
+        }
+      ],
+      "explanation": "**Penetration testing.** Review questions have no published key — From the text (p.306): penetration testing is performed by a cybersecurity professional who attempts to locate and take advantage of vulnerabilities so they can be resolved before a hacker uses them.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q124 · Ch 12 Review p.319</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 12 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 319 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 12 Review p.319: question 124"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An engaged listener ___.",
+      "options": [
+        {
+          "text": "Understands only the words",
+          "correct": false,
+          "why": "An engaged listener takes in more than just the words."
+        },
+        {
+          "text": "Understands what is said and not said",
+          "correct": true
+        },
+        {
+          "text": "Interprets nonverbal communications",
+          "correct": false,
+          "why": "Reading body language is part of it, but the book says understanding what is said and not said."
+        },
+        {
+          "text": "Is stressed by the message received",
+          "correct": false,
+          "why": "Being stressed is not what makes someone an engaged listener."
+        }
+      ],
+      "explanation": "**Understands what is said and not said.** Review questions have no published key — From the text (p.328): being an engaged listener is more than understanding what is being said — it is also understanding what the speaker does not say.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q125 · Ch 13 Review p.342</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 342 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.342: question 125"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An audit is conducted to determine if the security compliance program is working. This type of audit is known as ___.",
+      "options": [
+        {
+          "text": "Product audit",
+          "correct": false,
+          "why": "A product audit checks whether a product meets requirements."
+        },
+        {
+          "text": "Process audit",
+          "correct": false,
+          "why": "A process audit checks whether tasks meet standards, not the whole program."
+        },
+        {
+          "text": "System audit",
+          "correct": true
+        },
+        {
+          "text": "Monitoring",
+          "correct": false,
+          "why": "Monitoring checks controls on an ongoing basis. The question asks for a type of audit."
+        }
+      ],
+      "explanation": "**System audit.** Review questions have no published key — From the text (p.326): the system audit reviews activities to ensure that the system used is appropriate and effective — the book's example is investigating how effective the training program is. Process = tasks meet standards; product = a product or service meets requirements.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q126 · Ch 13 Review p.342</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 342 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.342: question 126"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Security complaints are reviewed in a process known as ___.",
+      "options": [
+        {
+          "text": "Intake and review",
+          "correct": true
+        },
+        {
+          "text": "Resolution agreement",
+          "correct": false,
+          "why": "A resolution agreement comes later, after OCR finds a problem."
+        },
+        {
+          "text": "Investigation",
+          "correct": false,
+          "why": "Investigation can come after intake and review, but the first review of a complaint is intake and review."
+        },
+        {
+          "text": "Compliance",
+          "correct": false,
+          "why": "Compliance is following the rules. It is not the step where complaints are reviewed."
+        }
+      ],
+      "explanation": "**Intake and review.** Review questions have no published key — From the text (p.331): when the OCR (Office for Civil Rights) investigates security complaints, it reviews the complaint in a process known as intake and review.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q127 · Ch 13 Review p.342</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 342 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.342: question 127"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The goal to meet or exceed is known as ___.",
+      "options": [
+        {
+          "text": "Metric",
+          "correct": false,
+          "why": "A metric is what you measure. The threshold is the level you want it to reach."
+        },
+        {
+          "text": "Threshold",
+          "correct": true
+        },
+        {
+          "text": "Selection",
+          "correct": false,
+          "why": "Selection is not a compliance term in this chapter."
+        },
+        {
+          "text": "Resolution agreement",
+          "correct": false,
+          "why": "A resolution agreement is between OCR (Office for Civil Rights) and a CE (covered entity) after a violation."
+        }
+      ],
+      "explanation": "**Threshold.** Review questions have no published key — From the text (p.335): the threshold is the desired level of performance for a metric; the goal is to meet or exceed the threshold. The metric is the thing being measured.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q128 · Ch 13 Review p.342</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 342 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.342: question 128"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Areas to audit should be based on areas of ___.",
+      "options": [
+        {
+          "text": "Risk only",
+          "correct": false,
+          "why": "Risk is part of it, but HIPAA's requirements also decide what gets audited."
+        },
+        {
+          "text": "HIPAA (Health Insurance Portability and Accountability Act)'s requirements only",
+          "correct": false,
+          "why": "HIPAA's requirements are part of it, but risk also decides what gets audited."
+        },
+        {
+          "text": "Both risk and HIPAA (Health Insurance Portability and Accountability Act)'s requirements",
+          "correct": true
+        },
+        {
+          "text": "CE (covered entity)'s preferences",
+          "correct": false,
+          "why": "The CE (covered entity)'s preferences do not decide audit areas. Risk and HIPAA do."
+        }
+      ],
+      "explanation": "**Both risk and HIPAA (Health Insurance Portability and Accountability Act)'s requirements.** Review questions have no published key — From the text (p.333): the areas to be audited will be based on areas of risk and HIPAA's requirements.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q129 · Ch 13 Review p.342</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 342 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.342: question 129"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Unbiased, factual, first-hand, traceable, and impersonal evidence is known as ___ evidence.",
+      "options": [
+        {
+          "text": "Fact-based",
+          "correct": false,
+          "why": "Fact-based describes it, but objective is the book's term."
+        },
+        {
+          "text": "Impartial",
+          "correct": false,
+          "why": "Impartial is not the book's term."
+        },
+        {
+          "text": "Independent",
+          "correct": false,
+          "why": "Independent describes who does an external audit, not the evidence."
+        },
+        {
+          "text": "Objective",
+          "correct": true
+        }
+      ],
+      "explanation": "**Objective.** Review questions have no published key — From the text (p.336): objective evidence is proof that standards were either met or not. Plain “evidence” is proof used in a court of law to present facts related to the case.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q130 · Ch 13 Review p.342</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 342 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.342: question 130"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The data collected for an audit should ___.",
+      "options": [
+        {
+          "text": "Address what happened today",
+          "correct": false,
+          "why": "Audit data can cover a past period, not only today."
+        },
+        {
+          "text": "Support the purpose of the audit",
+          "correct": true
+        },
+        {
+          "text": "Be easy to collect",
+          "correct": false,
+          "why": "Easy to collect is not the rule. The data has to fit the purpose of the audit."
+        },
+        {
+          "text": "All be electronically captured",
+          "correct": false,
+          "why": "Some data is collected by hand, so it is not all electronic."
+        }
+      ],
+      "explanation": "**Support the purpose of the audit.** Review questions have no published key — From the text (p.336): the data collected should support the purpose of the audit. Some data are captured automatically and some must be captured manually.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q131 · Ch 13 Review p.342</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 342 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.342: question 131"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The audit step that includes ensuring the data are available is ___.",
+      "options": [
+        {
+          "text": "Record findings",
+          "correct": false,
+          "why": "Recording findings happens after the audit is done."
+        },
+        {
+          "text": "Prepare for audit",
+          "correct": true
+        },
+        {
+          "text": "Identify areas to be audited",
+          "correct": false,
+          "why": "Identifying areas is the first step. Making sure data is available happens later, when preparing."
+        },
+        {
+          "text": "Schedule audit",
+          "correct": false,
+          "why": "Scheduling sets the date. Making sure data is available is part of preparing."
+        }
+      ],
+      "explanation": "**Prepare for audit.** Review questions have no published key — From the text (p.335): preparing for the audit includes ensuring policies are current, staff are educated, the data collection tool and analysis plan are chosen, the necessary data are available, and the reporting format is created.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q132 · Ch 13 Review p.342</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 342 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.342: question 132"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Policy and procedure documentation must be retained for ___ years.",
+      "options": [
+        {
+          "text": "Four",
+          "correct": false,
+          "why": "Four years is too short. HIPAA (Health Insurance Portability and Accountability Act) says six years."
+        },
+        {
+          "text": "Six",
+          "correct": true
+        },
+        {
+          "text": "Eight",
+          "correct": false,
+          "why": "Eight years is not the rule. It is six years."
+        },
+        {
+          "text": "Ten",
+          "correct": false,
+          "why": "Ten years is not the rule. It is six years."
+        }
+      ],
+      "explanation": "**Six.** Review questions have no published key — From the text (pp.326, 337): policies and procedures must be retained for six years from the date they were created or from when they were phased out.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q133 · Ch 13 Review p.343</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 343 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.343: question 133"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The tool used to display the current status of metrics is known as ___.",
+      "options": [
+        {
+          "text": "Database",
+          "correct": false,
+          "why": "A database stores the data. The dashboard shows the current status."
+        },
+        {
+          "text": "Report",
+          "correct": false,
+          "why": "A report is a one-time document. A dashboard shows the current status at a glance."
+        },
+        {
+          "text": "Dashboard",
+          "correct": true
+        },
+        {
+          "text": "Computer forensics",
+          "correct": false,
+          "why": "Computer forensics gathers evidence of a cybercrime."
+        }
+      ],
+      "explanation": "**Dashboard.** Review questions have no published key — From the text (p.341): a dashboard is a display of process measures that shows the metrics established by the CE (covered entity) so the chief security officer knows where the CE stands.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q134 · Ch 13 Review p.343</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 343 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.343: question 134"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Monitoring includes ___.",
+      "options": [
+        {
+          "text": "Keeping current on laws and regulations",
+          "correct": true
+        },
+        {
+          "text": "Identification of areas of risk",
+          "correct": false,
+          "why": "Identifying risk areas is part of planning an audit, not monitoring."
+        },
+        {
+          "text": "Collecting data",
+          "correct": false,
+          "why": "Collecting data is part of fieldwork in an audit."
+        },
+        {
+          "text": "Creating a compliance plan",
+          "correct": false,
+          "why": "Creating a compliance plan sets up the program. Monitoring checks it over time."
+        }
+      ],
+      "explanation": "**Keeping current on laws and regulations.** Review questions have no published key — From the text (p.325): important parts of monitoring are keeping current on regulations and laws, establishing standards, developing policies and procedures, and training.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q135 · Ch 13 Review p.343</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 343 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.343: question 135"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the true statement regarding training.",
+      "options": [
+        {
+          "text": "Training is the same for all employees.",
+          "correct": false,
+          "why": "Training is based on each person's role, so it is not the same for everyone."
+        },
+        {
+          "text": "All training must be performed by HIM (health information management).",
+          "correct": false,
+          "why": "Training does not have to be done by HIM (health information management)."
+        },
+        {
+          "text": "Training conducted must be tracked.",
+          "correct": true
+        },
+        {
+          "text": "Training documentation must be maintained for four years.",
+          "correct": false,
+          "why": "Training records are kept six years, not four."
+        }
+      ],
+      "explanation": "**Training conducted must be tracked..** Review questions have no published key — From the text (p.327): there must be a schedule of training and a mechanism in place to track employees who have completed training. Training is role-based, and documentation is retained for six years, not four.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q136 · Ch 13 Review p.343</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 343 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.343: question 136"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Identify the true statement regarding benchmarking.",
+      "options": [
+        {
+          "text": "Benchmarking is rarely used in compliance.",
+          "correct": false,
+          "why": "Benchmarking is commonly used in compliance."
+        },
+        {
+          "text": "Benchmarking can be conducted with any healthcare organization.",
+          "correct": false,
+          "why": "Benchmarking should be done with similar organizations, not just any one."
+        },
+        {
+          "text": "Benchmarking is used to compare policies and procedures.",
+          "correct": false,
+          "why": "Benchmarking compares results and outcomes, not policies and procedures."
+        },
+        {
+          "text": "Benchmarking should be used with comparable healthcare organizations.",
+          "correct": true
+        }
+      ],
+      "explanation": "**Benchmarking should be used with comparable healthcare organizations..** Review questions have no published key — From the text (p.329): benchmarking compares one organization with a SIMILAR organization — a 900-bed teaching hospital compares itself to another large teaching hospital, not a physician practice. It is a key part of any compliance program.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q137 · Ch 13 Review p.343</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 343 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.343: question 137"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "When a CE (covered entity) identifies an issue during an audit, they should create a(n) ___.",
+      "options": [
+        {
+          "text": "Resolution agreement",
+          "correct": false,
+          "why": "A resolution agreement is between OCR (Office for Civil Rights) and a CE. When the CE finds its own problem, it writes a corrective action plan."
+        },
+        {
+          "text": "Policy and procedure",
+          "correct": false,
+          "why": "Policies may be updated as part of the fix, but the written plan with deadlines is the corrective action plan."
+        },
+        {
+          "text": "Compliance plan",
+          "correct": false,
+          "why": "A compliance plan is the whole program, not the fix for one problem."
+        },
+        {
+          "text": "Corrective action plan",
+          "correct": true
+        }
+      ],
+      "explanation": "**Corrective action plan.** Review questions have no published key — From the text (p.338): when a problem is identified, a corrective action plan is a written plan of action to be taken in response to identified issues — specific, with deadlines, holding the CE accountable.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Q138 · Ch 13 Review p.343</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Source</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Chapter 13 Review Questions</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Book page 343 · answer worked out from the chapter text ·</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">The answer and the book note appear after you choose.</text></svg>",
+        "caption": "Ch 13 Review p.343: question 138"
+      }
+    },
+    {
+      "type": "application",
+      "title": "Final Game Plan",
+      "content": "**1.** Read the five checklist cards and say each answer before you read it. The checklist is the Final; the Quizlet only hits part of it.\n**2.** Do the Ch 12 and Ch 13 course quizzes until you miss none. She wrote them.\n**3.** Do the Check Your Understanding boxes. Watch the Appendix B traps: spoliation, denial of service vs. ransomware, OIG (Office of Inspector General) vs. OCR (Office for Civil Rights), and copy the drive vs. isolate it first.\n**4.** Use the Review Questions as the deep pass.\n**5.** Take the Final Quizlet last for her question style, and restart that section until it is clean.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Final game plan</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Order</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Checklist, quizzes, CYU, Review, Quizlet</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">The checklist is what she tests. Drill it first, then the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">questions that come from her and the book.</text></svg>",
+        "caption": "Study steps"
       }
     }
   ]
