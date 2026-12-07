@@ -3109,7 +3109,6 @@ class SynthesisApp {
                 wrongBox.innerHTML = `
                     <strong style="color:#ef4444;">✗ Not quite.</strong>
                     <p style="margin-top:0.5rem;color:var(--color-text-secondary);"><strong>You chose:</strong> ${chosen.text || ''}</p>
-                    ${chosen.why ? `<p style="margin-top:0.35rem;color:var(--color-text-secondary);"><strong>Why it's wrong:</strong> ${this.formatInline(chosen.why)}</p>` : ''}
                     <p style="margin-top:0.75rem;color:var(--color-text-secondary);"><strong style="color:var(--color-success);">Right answer:</strong> ${right.text || ''}</p>
                     ${card.explanation ? `<p style="margin-top:0.35rem;color:var(--color-text-secondary);"><strong>Why it's right:</strong> ${this.formatInline(card.explanation)}</p>` : ''}`;
                 wrongBox.style.display = 'block';
