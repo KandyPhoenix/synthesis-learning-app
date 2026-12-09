@@ -6,7 +6,7 @@ window.HITT_1211_BOOK = {
           "author": "Lone Star College",
           "description": "College-depth Health Information Systems: study guides for Exam 1 (Chapters 1–3), Exam 2 (Chapters 4–7) plus an Exam 2 Quizlet practice quiz, Exam 3 (Chapters 8–11) plus an Exam 3 review built from the Exam 3 Quizlet, the graded course quizzes, the book's Review Questions and her Final Review Checklist, and the Final (Chapters 12–13) plus a Final review built from the Final Quizlet, the graded course quizzes, the Check Your Understanding boxes, the book's Review Questions and her Final Review Checklist from Sayles & Barefield, plus 28 lessons mapped to the HITT 1211 syllabus and AHIMA associate-degree competencies. Covers EHR foundations (HITECH, Meaningful Use, Cures Act), CPOE/CDS, patient portals, data standards (HL7 v2/v3/FHIR, SNOMED/LOINC/ICD/CPT), HIE & TEFCA, databases, system selection (RFI/RFP, TCO), implementation lifecycle, testing & training, infrastructure, HIPAA Security Rule, backup & DR, information governance, digital literacy and the Microsoft Office suite, encoders/groupers/online coding tools, computer-assisted coding, paper-to-electronic migration and EDMS, the acute care EHR vendor landscape, EHR and PHR evaluation, public health reporting and disease surveillance, and emerging technologies (AI, ambient docs, IoMT).",
           "lessons": 35,
-          "duration": "809",
+          "duration": "829",
           "progress": 0,
           "category": "him",
           "lessonList": [
@@ -9935,7 +9935,7 @@ window.HITT_1211_BOOK = {
 {
   "id": "hitt-1211-final-review",
   "title": "Final Review: Quizlet, Book & Quiz Questions",
-  "duration": 95,
+  "duration": 115,
   "sections": [
     {
       "t": "Intro",
@@ -9946,36 +9946,40 @@ window.HITT_1211_BOOK = {
       "start": 1
     },
     {
-      "t": "Final Quizlet, 60 questions",
+      "t": "Checklist lines the Quizlet skips, 49 questions",
       "start": 6
     },
     {
+      "t": "Final Quizlet, 60 questions",
+      "start": 55
+    },
+    {
       "t": "Ch 12 course quiz (graded 100/100)",
-      "start": 66
+      "start": 115
     },
     {
       "t": "Ch 13 course quiz (graded)",
-      "start": 76
+      "start": 125
     },
     {
       "t": "Ch 12 Check Your Understanding",
-      "start": 86
+      "start": 135
     },
     {
       "t": "Ch 13 Check Your Understanding",
-      "start": 106
+      "start": 155
     },
     {
       "t": "Ch 12 Review Questions",
-      "start": 116
+      "start": 165
     },
     {
       "t": "Ch 13 Review Questions",
-      "start": 130
+      "start": 179
     },
     {
       "t": "Game plan",
-      "start": 144
+      "start": 193
     }
   ],
   "completed": false,
@@ -9983,7 +9987,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "intro",
       "title": "Final Review: Quizlet, Book and Quiz Questions",
-      "content": "Everything that could feed the **HITT 1211 Final** (Chapters 12 and 13) in one lesson, starting with your instructor's **Final Review Checklist**. Use the **Section** menu at the top of any card to jump straight to a part or restart it.\n\n• **Checklist:** five cards cover all 61 lines, each with a one-sentence answer from the book.\n• **Final Quizlet (60):** items 166–225 of the course homework Quizlet her tests are drawn from. Only 16 of them land on checklist lines; the other 44 are standards and vocabularies, information governance from an older edition, and HIM (health information management) careers (Chapter 6 in your book). They show her question style but do not cover the Final on their own.\n• **Ch 12 and Ch 13 course quizzes (20):** your graded quizzes, every key instructor-confirmed (Ch 13 Q5 = observations).\n• **Check Your Understanding (30):** the in-chapter boxes, keys from Appendix B. Where Appendix B and the chapter disagree, the note says so.\n• **Review Questions (28):** end-of-chapter questions; the book has no key, so each answer is worked from the text and the note gives the page.\n\nTextbook: Sayles & Barefield, *Introduction to Information Systems for Health Information Technology*, 5th ed.",
+      "content": "Everything that could feed the **HITT 1211 Final** (Chapters 12 and 13) in one lesson, starting with your instructor's **Final Review Checklist**. Use the **Section** menu at the top of any card to jump straight to a part or restart it.\n\n• **Checklist:** five cards cover all 61 lines, each with a one-sentence answer from the book.\n• **Checklist lines the Quizlet skips (49):** one question for each checklist line the Final Quizlet never asks about. The Quizlet only covers 12 lines: access controls, administrative simplification, audit trails, auditing, biometric identifiers, context-based authentication, data recovery, DSMOs (designated standard maintenance organizations), evidence, forensics, malicious software and standard.\n• **Final Quizlet (60):** items 166–225 of the course homework Quizlet her tests are drawn from. Only 16 of them land on checklist lines; the other 44 are standards and vocabularies, information governance from an older edition, and HIM (health information management) careers (Chapter 6 in your book). They show her question style but do not cover the Final on their own.\n• **Ch 12 and Ch 13 course quizzes (20):** your graded quizzes, every key instructor-confirmed (Ch 13 Q5 = observations).\n• **Check Your Understanding (30):** the in-chapter boxes, keys from Appendix B. Where Appendix B and the chapter disagree, the note says so.\n• **Review Questions (28):** end-of-chapter questions; the book has no key, so each answer is worked from the text and the note gives the page.\n\nTextbook: Sayles & Barefield, *Introduction to Information Systems for Health Information Technology*, 5th ed.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Final Review</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">What is inside</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">138 questions + 61 checklist lines</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"174\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">Checklist, then the Final Quizlet, the Ch 12 and 13 graded</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">quizzes, the Check Your Understanding boxes and the Review</text><text x=\"110\" y=\"435\" fill=\"#bbb\" font-size=\"22\">Questions. Use the Section menu to jump.</text></svg>",
@@ -10038,6 +10042,1378 @@ window.HITT_1211_BOOK = {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"70\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist 49–61</text><text x=\"550\" y=\"112\" fill=\"#888\" font-size=\"23\" text-anchor=\"middle\">Information system activity review to Visual observation</text><rect x=\"60\" y=\"150\" width=\"980\" height=\"586\" rx=\"20\" fill=\"rgba(245,158,11,0.12)\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"100\" y=\"200\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">1.</text><text x=\"150\" y=\"200\" fill=\"#fff\" font-size=\"22\">Information system activity review</text><text x=\"100\" y=\"242\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">2.</text><text x=\"150\" y=\"242\" fill=\"#fff\" font-size=\"22\">Integrity</text><text x=\"100\" y=\"284\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">3.</text><text x=\"150\" y=\"284\" fill=\"#fff\" font-size=\"22\">Intrusion detection system (IDS)</text><text x=\"100\" y=\"326\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">4.</text><text x=\"150\" y=\"326\" fill=\"#fff\" font-size=\"22\">Malicious software</text><text x=\"100\" y=\"368\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">5.</text><text x=\"150\" y=\"368\" fill=\"#fff\" font-size=\"22\">Metrics</text><text x=\"100\" y=\"410\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">6.</text><text x=\"150\" y=\"410\" fill=\"#fff\" font-size=\"22\">Monitoring</text><text x=\"100\" y=\"452\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">7.</text><text x=\"150\" y=\"452\" fill=\"#fff\" font-size=\"22\">Network security</text><text x=\"100\" y=\"494\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">8.</text><text x=\"150\" y=\"494\" fill=\"#fff\" font-size=\"22\">Objective evidence</text><text x=\"100\" y=\"536\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">9.</text><text x=\"150\" y=\"536\" fill=\"#fff\" font-size=\"22\">Process, product and system audit</text><text x=\"100\" y=\"578\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">10.</text><text x=\"150\" y=\"578\" fill=\"#fff\" font-size=\"22\">Resolution agreement</text><text x=\"100\" y=\"620\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">11.</text><text x=\"150\" y=\"620\" fill=\"#fff\" font-size=\"22\">Standard</text><text x=\"100\" y=\"662\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">12.</text><text x=\"150\" y=\"662\" fill=\"#fff\" font-size=\"22\">Threshold</text><text x=\"100\" y=\"704\" fill=\"#f59e0b\" font-size=\"22\" font-weight=\"bold\">13.</text><text x=\"150\" y=\"704\" fill=\"#fff\" font-size=\"22\">Visual observation</text></svg>",
         "caption": "Final checklist lines 49–61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A HIPAA (Health Insurance Portability and Accountability Act) security standard is \"addressable.\" What does that mean for the covered entity?",
+      "options": [
+        {
+          "text": "It must put the standard in place exactly as written, the same as a required standard",
+          "correct": false
+        },
+        {
+          "text": "It decides if the standard is reasonable and appropriate, documents that decision, and uses an equivalent if not",
+          "correct": true
+        },
+        {
+          "text": "Only a business associate has to follow it",
+          "correct": false
+        },
+        {
+          "text": "It can skip the standard with no paperwork because addressable means optional",
+          "correct": false
+        }
+      ],
+      "explanation": "**It decides if the standard is reasonable and appropriate, documents that decision, and uses an equivalent if not.** Checklist line 2: **Addressable vs. required standards** — required = every CE (covered entity) must do it; addressable = the CE decides if it is reasonable and appropriate, documents the decision, and uses an equivalent if not. Addressable never means optional (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 1 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 2 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 1: line 2 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Security management, workforce security, information access management, training and the contingency plan all fall under which group of HIPAA safeguards?",
+      "options": [
+        {
+          "text": "Organizational requirements",
+          "correct": false
+        },
+        {
+          "text": "Technical safeguards",
+          "correct": false
+        },
+        {
+          "text": "Physical safeguards",
+          "correct": false
+        },
+        {
+          "text": "Administrative safeguards",
+          "correct": true
+        }
+      ],
+      "explanation": "**Administrative safeguards.** Checklist line 3: **Administrative standards** — the book's term is administrative safeguards: policies and procedures that manage security and staff conduct, such as security management, workforce security, information access management, training and the contingency plan (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 2 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 3 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 2: line 3 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which HIPAA-required mechanism records and examines activity in information systems so users can be held responsible and problems can be investigated?",
+      "options": [
+        {
+          "text": "Transmission security",
+          "correct": false
+        },
+        {
+          "text": "Access controls",
+          "correct": false
+        },
+        {
+          "text": "Integrity controls",
+          "correct": false
+        },
+        {
+          "text": "Audit controls",
+          "correct": true
+        }
+      ],
+      "explanation": "**Audit controls.** Checklist line 5: **Audit controls** — the HIPAA-required mechanisms that record and examine activity in information systems, so users are held responsible and problems can be investigated (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 3 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 5 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 3: line 5 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which tool reviews the audit trail against facility criteria and removes routine entries such as backups, so reviewers see only unusual activity?",
+      "options": [
+        {
+          "text": "Data loss prevention",
+          "correct": false
+        },
+        {
+          "text": "Firewall",
+          "correct": false
+        },
+        {
+          "text": "Audit reduction tool",
+          "correct": true
+        },
+        {
+          "text": "Trigger",
+          "correct": false
+        }
+      ],
+      "explanation": "**Audit reduction tool.** Checklist line 6: **Audit reduction tools** — review the audit trail against facility criteria and remove routine entries such as backups, so reviewers see only unusual activity (p. 305).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 4 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 6 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 4: line 6 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A thumb drive labeled \"Payroll\" is left in the hospital cafeteria, hoping someone plugs it in and lets malware in. This social engineering trick is called:",
+      "options": [
+        {
+          "text": "Phishing",
+          "correct": false
+        },
+        {
+          "text": "Degaussing",
+          "correct": false
+        },
+        {
+          "text": "Baiting",
+          "correct": true
+        },
+        {
+          "text": "Denial of service",
+          "correct": false
+        }
+      ],
+      "explanation": "**Baiting.** Checklist line 9: **Baiting** — a social engineering trick that dangles a lure, such as a free download or a thumb drive left in a public place, hoping someone takes it and lets malware in (p. 310).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 5 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 9 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 5: line 9 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The compliance team compares its audit results with a similar hospital and with national standards. The book calls this:",
+      "options": [
+        {
+          "text": "Monitoring",
+          "correct": false
+        },
+        {
+          "text": "Data display",
+          "correct": false
+        },
+        {
+          "text": "Fieldwork",
+          "correct": false
+        },
+        {
+          "text": "Benchmarking",
+          "correct": true
+        }
+      ],
+      "explanation": "**Benchmarking.** Checklist line 10: **Benchmark compliance** — the book's term is benchmarking: comparing your results with a similar organization or with regional or national standards (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 6 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 10 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 6: line 10 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A pacemaker or fetal monitor is a security risk mainly because many of these:",
+      "options": [
+        {
+          "text": "Store only paper records",
+          "correct": false
+        },
+        {
+          "text": "Lack antivirus software and encryption",
+          "correct": true
+        },
+        {
+          "text": "Can only be used by one patient",
+          "correct": false
+        },
+        {
+          "text": "Are owned by the business associate",
+          "correct": false
+        }
+      ],
+      "explanation": "**Lack antivirus software and encryption.** Checklist line 11: **Biomedical device** — the book calls it a medical device: any instrument, machine or implant used for a medical purpose, such as a pacemaker or fetal monitor; a risk because many lack antivirus and encryption (p. 308).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 7 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 11 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 7: line 11 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which programs do automated tasks, can steal passwords, record keystrokes or form botnets, and are blocked by CAPTCHA and firewalls?",
+      "options": [
+        {
+          "text": "Intrusion detection systems",
+          "correct": false
+        },
+        {
+          "text": "Worms",
+          "correct": false
+        },
+        {
+          "text": "Audit reduction tools",
+          "correct": false
+        },
+        {
+          "text": "Bots",
+          "correct": true
+        }
+      ],
+      "explanation": "**Bots.** Checklist line 13: **Bots** — programs that do automated tasks; good ones fill forms, bad ones steal passwords, record keystrokes or form botnets; CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart) and firewalls block them (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 8 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 13 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 8: line 13 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A hospital lets providers use their personal phones to reach ePHI (electronic protected health information). This is known as ______, and the policy must cover ______.",
+      "options": [
+        {
+          "text": "Data at rest; degaussing",
+          "correct": false
+        },
+        {
+          "text": "Emergency access procedure; break-the-glass logging",
+          "correct": false
+        },
+        {
+          "text": "Context-based authentication; role and location",
+          "correct": false
+        },
+        {
+          "text": "Bring your own device (BYOD); encryption and remote wipe",
+          "correct": true
+        }
+      ],
+      "explanation": "**Bring your own device (BYOD); encryption and remote wipe.** Checklist line 14: **Bring your own device (BYOD)** — providers using their personal phone or tablet to reach ePHI (electronic protected health information); if allowed, policy must cover encryption and remote wipe (p. 314).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 9 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 14 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 9: line 14 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which contract requires an outside company to protect ePHI, report breaches to the covered entity, and return or destroy PHI (protected health information) when the work ends?",
+      "options": [
+        {
+          "text": "Compliance plan",
+          "correct": false
+        },
+        {
+          "text": "Corrective action plan (CAP)",
+          "correct": false
+        },
+        {
+          "text": "Resolution agreement",
+          "correct": false
+        },
+        {
+          "text": "Business associate agreement (BAA)",
+          "correct": true
+        }
+      ],
+      "explanation": "**Business associate agreement (BAA).** Checklist line 15: **Business associate agreement (BAA)** — the contract that has the business associate protect ePHI, report breaches to the CE (covered entity), and return or destroy PHI (protected health information) at the end (p. 301).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 10 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 15 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 10: line 15 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which of these is an example of a business associate?",
+      "options": [
+        {
+          "text": "A health plan that pays for patients' care",
+          "correct": false
+        },
+        {
+          "text": "A patient who requests a copy of their record",
+          "correct": false
+        },
+        {
+          "text": "A contract coding company that codes the hospital's records",
+          "correct": true
+        },
+        {
+          "text": "A hospital employee in the HIM (health information management) department",
+          "correct": false
+        }
+      ],
+      "explanation": "**A contract coding company that codes the hospital's records.** Checklist line 16: **Examples of business associates** — outside companies that handle PHI for a CE: contract coders, transcription services, billing companies, consultants, cloud and shredding vendors (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 11 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 16 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 11: line 16 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Written policies, a compliance officer, training, communication, auditing and monitoring, enforcement and prompt response are the OIG (Office of Inspector General)'s seven elements of a:",
+      "options": [
+        {
+          "text": "Corrective action plan",
+          "correct": false
+        },
+        {
+          "text": "Compliance plan",
+          "correct": true
+        },
+        {
+          "text": "Contingency plan",
+          "correct": false
+        },
+        {
+          "text": "Resolution agreement",
+          "correct": false
+        }
+      ],
+      "explanation": "**Compliance plan.** Checklist line 17: **Compliance plan** — a program set up to make sure the organization follows the regulations; the OIG (Office of Inspector General)'s seven elements include written policies, a compliance officer, training, communication, auditing and monitoring, enforcement and prompt response (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 12 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 17 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 12: line 17 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "After an audit finds problems, the organization writes a specific plan with deadlines to fix them. This is a:",
+      "options": [
+        {
+          "text": "Contingency plan",
+          "correct": false
+        },
+        {
+          "text": "Emergency mode operation plan",
+          "correct": false
+        },
+        {
+          "text": "Corrective action plan (CAP)",
+          "correct": true
+        },
+        {
+          "text": "Business associate agreement (BAA)",
+          "correct": false
+        }
+      ],
+      "explanation": "**Corrective action plan (CAP).** Checklist line 18: **Corrective action plan (CAP)** — the written, specific plan with deadlines that fixes what an audit or OCR (Office for Civil Rights) found wrong; it is part of a resolution agreement (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 13 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 18 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 13: line 18 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Picking images, checking a box, or typing wavy text along with a username and password is used to:",
+      "options": [
+        {
+          "text": "Record who looked at a record",
+          "correct": false
+        },
+        {
+          "text": "Stop computerized (bot) break-in attempts",
+          "correct": true
+        },
+        {
+          "text": "Encrypt data in motion",
+          "correct": false
+        },
+        {
+          "text": "Erase data from a hard drive",
+          "correct": false
+        }
+      ],
+      "explanation": "**Stop computerized (bot) break-in attempts.** Checklist line 19: **CAPTCHA** — used with usernames and passwords to stop computerized break-in attempts: pick images, check a box, or type wavy text (p. 303).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 14 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 19 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 14: line 19 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which credential is AHIMA (American Health Information Management Association)'s healthcare-specific privacy and security credential?",
+      "options": [
+        {
+          "text": "CISM",
+          "correct": false
+        },
+        {
+          "text": "CHDA",
+          "correct": false
+        },
+        {
+          "text": "CISSP",
+          "correct": false
+        },
+        {
+          "text": "CHPS",
+          "correct": true
+        }
+      ],
+      "explanation": "**CHPS.** Checklist line 20: **CHPS** — Certified in Healthcare Privacy and Security, AHIMA (American Health Information Management Association)'s healthcare-specific privacy and security credential (Ch 12). The other choices: CHPS = Certified in Healthcare Privacy and Security (AHIMA, healthcare-specific); CISM = Certified Information Security Manager (ISACA); CISSP = Certified Information Systems Security Professional ((ISC)2, generic); CHDA = Certified Health Data Analyst (data analysis, not security).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 15 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 20 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 15: line 20 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which credential is ISACA's international security management credential?",
+      "options": [
+        {
+          "text": "CISSP",
+          "correct": false
+        },
+        {
+          "text": "CISM",
+          "correct": true
+        },
+        {
+          "text": "CHPS",
+          "correct": false
+        },
+        {
+          "text": "CHDA",
+          "correct": false
+        }
+      ],
+      "explanation": "**CISM.** Checklist line 21: **CISM** — Certified Information Security Manager, ISACA's international security management credential (Ch 12). The other choices: CHPS = Certified in Healthcare Privacy and Security (AHIMA, healthcare-specific); CISM = Certified Information Security Manager (ISACA); CISSP = Certified Information Systems Security Professional ((ISC)2, generic); CHDA = Certified Health Data Analyst (data analysis, not security).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 16 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 21 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 16: line 21 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which credential is the generic (not healthcare-specific) security credential from (ISC)2?",
+      "options": [
+        {
+          "text": "CISSP",
+          "correct": true
+        },
+        {
+          "text": "CHDA",
+          "correct": false
+        },
+        {
+          "text": "CHPS",
+          "correct": false
+        },
+        {
+          "text": "CISM",
+          "correct": false
+        }
+      ],
+      "explanation": "**CISSP.** Checklist line 22: **CISSP** — Certified Information Systems Security Professional, the generic security credential from (ISC)2 (Ch 12). The other choices: CHPS = Certified in Healthcare Privacy and Security (AHIMA, healthcare-specific); CISM = Certified Information Security Manager (ISACA); CISSP = Certified Information Systems Security Professional ((ISC)2, generic); CHDA = Certified Health Data Analyst (data analysis, not security).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 17 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 22 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 17: line 22 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Under HIPAA, ICD-10-CM (International Classification of Diseases, 10th Revision, Clinical Modification), CPT-4 (Current Procedural Terminology, 4th edition), HCPCS (Healthcare Common Procedure Coding System) and NDC (National Drug Code) are all examples of a:",
+      "options": [
+        {
+          "text": "Transaction standard",
+          "correct": false
+        },
+        {
+          "text": "Metric",
+          "correct": false
+        },
+        {
+          "text": "Code set",
+          "correct": true
+        },
+        {
+          "text": "Data display",
+          "correct": false
+        }
+      ],
+      "explanation": "**Code set.** Checklist line 23: **Code set** — a set of codes used to encode data elements; HIPAA (Health Insurance Portability and Accountability Act) mandates ICD-10-CM (International Classification of Diseases, 10th Revision, Clinical Modification), ICD-10-PCS (International Classification of Diseases, 10th Revision, Procedure Coding System), CPT-4 (Current Procedural Terminology, 4th edition), HCPCS (Healthcare Common Procedure Coding System), CDT-2 (Code on Dental Procedures and Nomenclature) and NDC (p. 288).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 18 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 23 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 18: line 23 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Data backup, manual downtime processes, testing, and an application priority list with the EHR (electronic health record) first are all parts of the:",
+      "options": [
+        {
+          "text": "Business associate agreement",
+          "correct": false
+        },
+        {
+          "text": "Corrective action plan",
+          "correct": false
+        },
+        {
+          "text": "Contingency plan",
+          "correct": true
+        },
+        {
+          "text": "Compliance plan",
+          "correct": false
+        }
+      ],
+      "explanation": "**Contingency plan.** Checklist line 25: **Contingency plan** — how the business keeps running during an information system emergency: data backup, manual downtime processes, testing, and an application priority list with the EHR (electronic health record) first (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 19 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 25 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 19: line 25 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which of these is NOT one of the three kinds of covered entity?",
+      "options": [
+        {
+          "text": "A transcription company that types reports for a hospital",
+          "correct": true
+        },
+        {
+          "text": "A healthcare provider that sends health information electronically for a covered transaction",
+          "correct": false
+        },
+        {
+          "text": "A healthcare clearinghouse",
+          "correct": false
+        },
+        {
+          "text": "A health plan",
+          "correct": false
+        }
+      ],
+      "explanation": "**A transcription company that types reports for a hospital.** Checklist line 26: **Covered entity (CE)** — a health plan, a healthcare clearinghouse, or a healthcare provider that sends health information electronically for a covered transaction (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 20 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 26 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 20: line 26 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which tool displays the metrics so the chief security officer can see at a glance where the covered entity stands?",
+      "options": [
+        {
+          "text": "Audit trail",
+          "correct": false
+        },
+        {
+          "text": "Threshold",
+          "correct": false
+        },
+        {
+          "text": "Dashboard",
+          "correct": true
+        },
+        {
+          "text": "Firewall",
+          "correct": false
+        }
+      ],
+      "explanation": "**Dashboard.** Checklist line 27: **Dashboard** — displays the metrics so the chief security officer can see at a glance where the CE stands (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 21 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 27 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 21: line 27 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "In an audit, which step describes facts, finds patterns, develops explanations and tests ideas to show what is working and what needs fixing?",
+      "options": [
+        {
+          "text": "Data analysis",
+          "correct": true
+        },
+        {
+          "text": "Data recovery",
+          "correct": false
+        },
+        {
+          "text": "Degaussing",
+          "correct": false
+        },
+        {
+          "text": "Data display",
+          "correct": false
+        }
+      ],
+      "explanation": "**Data analysis.** Checklist line 28: **Data analysis** — methods that describe facts, find patterns, develop explanations and test ideas; in an audit it shows what is working and what needs fixing (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 22 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 28 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 22: line 28 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Tables, graphs and infographics used to present audit results are all forms of:",
+      "options": [
+        {
+          "text": "Metrics",
+          "correct": false
+        },
+        {
+          "text": "Data display",
+          "correct": true
+        },
+        {
+          "text": "Objective evidence",
+          "correct": false
+        },
+        {
+          "text": "Data analysis",
+          "correct": false
+        }
+      ],
+      "explanation": "**Data display.** Checklist line 29: **Data display** — a way of presenting data: tables, graphs, infographics and other displays (p. 338).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 23 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 29 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 23: line 29 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Patient data being emailed from the hospital to a specialist's office is data:",
+      "options": [
+        {
+          "text": "At rest",
+          "correct": false
+        },
+        {
+          "text": "Degaussed",
+          "correct": false
+        },
+        {
+          "text": "In use",
+          "correct": false
+        },
+        {
+          "text": "In motion",
+          "correct": true
+        }
+      ],
+      "explanation": "**In motion.** Checklist line 30: **Data at rest vs. data in motion** — at rest = stored on media such as a hard drive; in motion = moving from point A to point B; in use = being looked at or updated (p. 287).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 24 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 30 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 24: line 30 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which tools keep data at rest, in motion and in use from leaving the organization improperly?",
+      "options": [
+        {
+          "text": "Data loss prevention (DLP)",
+          "correct": true
+        },
+        {
+          "text": "CAPTCHA",
+          "correct": false
+        },
+        {
+          "text": "Audit reduction tools",
+          "correct": false
+        },
+        {
+          "text": "Data recovery",
+          "correct": false
+        }
+      ],
+      "explanation": "**Data loss prevention (DLP).** Checklist line 31: **Data loss prevention (DLP)** — tools that keep data at rest, in motion and in use from leaving the organization improperly (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 25 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 31 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 25: line 31 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Using a magnetic field to make the data on media useless is called ______, and it does NOT work on ______.",
+      "options": [
+        {
+          "text": "Degaussing; solid-state drives",
+          "correct": true
+        },
+        {
+          "text": "Encryption; hard drives",
+          "correct": false
+        },
+        {
+          "text": "Data recovery; backup tapes",
+          "correct": false
+        },
+        {
+          "text": "Baiting; thumb drives",
+          "correct": false
+        }
+      ],
+      "explanation": "**Degaussing; solid-state drives.** Checklist line 33: **Degaussing** — using a magnetic field to make the data on media useless; it does not work on solid-state drives (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 26 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 33 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 26: line 33 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An attacker sends so many transactions to the patient portal that it crashes. This is a:",
+      "options": [
+        {
+          "text": "Denial of service (DoS) attack",
+          "correct": true
+        },
+        {
+          "text": "Spoliation",
+          "correct": false
+        },
+        {
+          "text": "Ransomware attack",
+          "correct": false
+        },
+        {
+          "text": "Baiting attack",
+          "correct": false
+        }
+      ],
+      "explanation": "**Denial of service (DoS) attack.** Checklist line 34: **Denial of service (DoS)** — sending so many transactions that the website or system crashes; DDoS (distributed denial of service) is the same attack from many sources (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 27 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 34 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 27: line 34 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which agency oversees and enforces the HIPAA Security Rule by taking complaints, doing audits, and awarding civil and criminal penalties?",
+      "options": [
+        {
+          "text": "OIG (Office of Inspector General)",
+          "correct": false
+        },
+        {
+          "text": "CMS (Centers for Medicare & Medicaid Services)",
+          "correct": false
+        },
+        {
+          "text": "ONC (Office of the National Coordinator for Health Information Technology)",
+          "correct": false
+        },
+        {
+          "text": "HHS (US Department of Health and Human Services) Office for Civil Rights",
+          "correct": true
+        }
+      ],
+      "explanation": "**HHS (US Department of Health and Human Services) Office for Civil Rights.** Checklist line 36: **HHS Office for Civil Rights (OCR)** — oversees and enforces the HIPAA (Health Insurance Portability and Accountability Act) Security Rule: takes complaints through intake and review, audits, and awards civil and criminal penalties (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 28 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 36 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 28: line 36 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The HIPAA Security Rule protects which kind of PHI?",
+      "options": [
+        {
+          "text": "Only PHI held by health plans",
+          "correct": false
+        },
+        {
+          "text": "Only paper PHI",
+          "correct": false
+        },
+        {
+          "text": "Paper, spoken and electronic PHI",
+          "correct": false
+        },
+        {
+          "text": "Only electronic PHI (ePHI)",
+          "correct": true
+        }
+      ],
+      "explanation": "**Only electronic PHI (ePHI).** Checklist line 37: **Electronic protected health information (ePHI)** — PHI in electronic form; the Security Rule protects only ePHI, not paper or spoken PHI (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 29 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 37 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 29: line 37 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "During a code, a doctor uses \"break-the-glass\" to open a record they normally cannot see. What must the system do?",
+      "options": [
+        {
+          "text": "Nothing; emergencies are not tracked",
+          "correct": false
+        },
+        {
+          "text": "Delete the access afterward so no one sees it",
+          "correct": false
+        },
+        {
+          "text": "Record who used it and why, so it can be audited",
+          "correct": true
+        },
+        {
+          "text": "Lock the doctor out for 24 hours",
+          "correct": false
+        }
+      ],
+      "explanation": "**Record who used it and why, so it can be audited.** Checklist line 38: **Emergency access procedure** — break-the-glass access to ePHI in an emergency; it must record who used it and why, and be audited (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 30 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 38 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 30: line 38 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "HIPAA's name for the plan that tells the covered entity how to react in an information system emergency is the:",
+      "options": [
+        {
+          "text": "Compliance plan",
+          "correct": false
+        },
+        {
+          "text": "Corrective action plan",
+          "correct": false
+        },
+        {
+          "text": "Emergency access procedure",
+          "correct": false
+        },
+        {
+          "text": "Emergency mode operation plan",
+          "correct": true
+        }
+      ],
+      "explanation": "**Emergency mode operation plan.** Checklist line 39: **Emergency mode operation plan** — HIPAA's name for the contingency plan: how the CE reacts in an information system emergency (p. 299).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 31 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 39 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 31: line 39 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Symmetric encryption uses ______, while asymmetric encryption uses ______.",
+      "options": [
+        {
+          "text": "a password; a fingerprint",
+          "correct": false
+        },
+        {
+          "text": "a firewall; an intrusion detection system",
+          "correct": false
+        },
+        {
+          "text": "one shared key; a private key and a public key",
+          "correct": true
+        },
+        {
+          "text": "a private key and a public key; one shared key",
+          "correct": false
+        }
+      ],
+      "explanation": "**one shared key; a private key and a public key.** Checklist line 40: **Encryption** — encoding data so only authorized users can read it; symmetric uses one shared key, asymmetric uses a private and a public key (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 32 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 40 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 32: line 40 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "A consulting firm that does not work for the hospital comes in once a year to audit security. This is a(n):",
+      "options": [
+        {
+          "text": "External audit",
+          "correct": true
+        },
+        {
+          "text": "Information system activity review",
+          "correct": false
+        },
+        {
+          "text": "Product audit",
+          "correct": false
+        },
+        {
+          "text": "Internal audit",
+          "correct": false
+        }
+      ],
+      "explanation": "**External audit.** Checklist line 42: **External vs. internal audit** — internal = done by the CE's own staff (daily, weekly, monthly); external = done by consultants who do not work for the CE, often yearly (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 33 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 42 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 33: line 42 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Collecting and analyzing the audit data through interviews, reviewing policies and observing staff is called:",
+      "options": [
+        {
+          "text": "Data display",
+          "correct": false
+        },
+        {
+          "text": "Monitoring",
+          "correct": false
+        },
+        {
+          "text": "Fieldwork",
+          "correct": true
+        },
+        {
+          "text": "Benchmarking",
+          "correct": false
+        }
+      ],
+      "explanation": "**Fieldwork.** Checklist line 43: **Field work** — completing the audit: collecting the data and analyzing it, through interviews, reviewing policies and observing staff (p. 335). Your quiz keyed observations as fieldwork.",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 34 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 43 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 34: line 43 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "What is the gatekeeper between a public and a private network that controls traffic in and out?",
+      "options": [
+        {
+          "text": "Intrusion detection system",
+          "correct": false
+        },
+        {
+          "text": "Audit trail",
+          "correct": false
+        },
+        {
+          "text": "Firewall",
+          "correct": true
+        },
+        {
+          "text": "Dashboard",
+          "correct": false
+        }
+      ],
+      "explanation": "**Firewall.** Checklist line 44: **Firewalls** — the gatekeeper between a public and a private network that controls traffic in and out; part of network security (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 35 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 44 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 35: line 44 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which part of HIPAA (1996) created the Transaction and Code Sets, Privacy and Security Rules?",
+      "options": [
+        {
+          "text": "The 21st Century Cures Act",
+          "correct": false
+        },
+        {
+          "text": "Title I, Health Insurance Portability",
+          "correct": false
+        },
+        {
+          "text": "The HITECH (Health Information Technology for Economic and Clinical Health) Act",
+          "correct": false
+        },
+        {
+          "text": "Title II, Administrative Simplification",
+          "correct": true
+        }
+      ],
+      "explanation": "**Title II, Administrative Simplification.** Checklist line 46: **HIPAA 1996** — the Health Insurance Portability and Accountability Act; Title II, Administrative Simplification, created the Transaction and Code Sets, Privacy and Security Rules (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 36 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 46 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 36: line 46 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which covered entity pays for the healthcare given to the people it covers, such as medical, dental or vision?",
+      "options": [
+        {
+          "text": "Healthcare clearinghouse",
+          "correct": false
+        },
+        {
+          "text": "Health plan",
+          "correct": true
+        },
+        {
+          "text": "Business associate",
+          "correct": false
+        },
+        {
+          "text": "Healthcare provider",
+          "correct": false
+        }
+      ],
+      "explanation": "**Health plan.** Checklist line 47: **Health plan** — pays for the healthcare given to the people it covers (medical, dental, vision); one of the three kinds of covered entity (p. 287).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 37 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 47 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 37: line 47 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Policies that decide which employees may see what information and what they may do with it are called:",
+      "options": [
+        {
+          "text": "Information system activity review",
+          "correct": false
+        },
+        {
+          "text": "Data loss prevention",
+          "correct": false
+        },
+        {
+          "text": "Information access management",
+          "correct": true
+        },
+        {
+          "text": "Emergency access procedure",
+          "correct": false
+        }
+      ],
+      "explanation": "**Information access management.** Checklist line 48: **Information access management** — policies that decide which employees may see what information and what they may do with it (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 38 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 48 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 38: line 48 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The required review of logs, access reports and incident reports for inappropriate use of ePHI is the ______. How often does HIPAA say to do it?",
+      "options": [
+        {
+          "text": "Audit reduction; once a year",
+          "correct": false
+        },
+        {
+          "text": "Information system activity review; every day",
+          "correct": false
+        },
+        {
+          "text": "Benchmarking; every month",
+          "correct": false
+        },
+        {
+          "text": "Information system activity review; HIPAA does not say how often",
+          "correct": true
+        }
+      ],
+      "explanation": "**Information system activity review; HIPAA does not say how often.** Checklist line 49: **Information system activity review** — the required review of logs, access reports and incident reports for inappropriate use of ePHI (electronic protected health information); HIPAA (Health Insurance Portability and Accountability Act) does not say how often (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 39 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 49 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 39: line 49 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Protecting data from improper change or corruption, whether stored or being sent, is which part of the CIA (confidentiality, integrity, availability) triad?",
+      "options": [
+        {
+          "text": "Confidentiality",
+          "correct": false
+        },
+        {
+          "text": "Integrity",
+          "correct": true
+        },
+        {
+          "text": "Availability",
+          "correct": false
+        },
+        {
+          "text": "Authentication",
+          "correct": false
+        }
+      ],
+      "explanation": "**Integrity.** Checklist line 50: **Integrity** — protecting data from improper change or corruption, stored or in transmission; part of the CIA (confidentiality, integrity, availability) triad (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 40 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 50 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 40: line 50 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "What is the difference between an IDS (intrusion detection system) and an IPS (intrusion prevention system)?",
+      "options": [
+        {
+          "text": "An IDS encrypts data; an IPS decrypts it",
+          "correct": false
+        },
+        {
+          "text": "They are two names for a firewall",
+          "correct": false
+        },
+        {
+          "text": "An IDS watches and notifies staff; an IPS also acts to stop the intruder",
+          "correct": true
+        },
+        {
+          "text": "An IDS stops the intruder; an IPS only watches",
+          "correct": false
+        }
+      ],
+      "explanation": "**An IDS watches and notifies staff; an IPS also acts to stop the intruder.** Checklist line 51: **Intrusion detection system (IDS)** — watches for intruders and notifies staff; an IPS (intrusion prevention system) also acts to stop them (Ch 12).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 41 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 51 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 41: line 51 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "What you measure to track progress and find problems in a compliance program are called:",
+      "options": [
+        {
+          "text": "Dashboards",
+          "correct": false
+        },
+        {
+          "text": "Standards",
+          "correct": false
+        },
+        {
+          "text": "Metrics",
+          "correct": true
+        },
+        {
+          "text": "Thresholds",
+          "correct": false
+        }
+      ],
+      "explanation": "**Metrics.** Checklist line 53: **Metrics** — what you measure to track progress and find problems (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 42 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 53 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 42: line 53 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Assessing whether the compliance program and its controls are working, as part of the auditing process, is called:",
+      "options": [
+        {
+          "text": "Benchmarking",
+          "correct": false
+        },
+        {
+          "text": "Auditing",
+          "correct": false
+        },
+        {
+          "text": "Fieldwork",
+          "correct": false
+        },
+        {
+          "text": "Monitoring",
+          "correct": true
+        }
+      ],
+      "explanation": "**Monitoring.** Checklist line 54: **Monitoring** — assessing whether the compliance program and its controls are working; part of the auditing process (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 43 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 54 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 43: line 54 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which HIPAA-required protection covers data moving across the network with firewalls and encryption, and is checked with penetration testing?",
+      "options": [
+        {
+          "text": "Physical safeguards",
+          "correct": false
+        },
+        {
+          "text": "Data display",
+          "correct": false
+        },
+        {
+          "text": "Information access management",
+          "correct": false
+        },
+        {
+          "text": "Network security",
+          "correct": true
+        }
+      ],
+      "explanation": "**Network security.** Checklist line 55: **Network security** — protecting data moving across the network with firewalls and encryption; HIPAA requires it, and penetration testing checks it (p. 306).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 44 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 55 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 44: line 55 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Fact-based proof that standards were either met or not met is called:",
+      "options": [
+        {
+          "text": "Visual observation",
+          "correct": false
+        },
+        {
+          "text": "A metric",
+          "correct": false
+        },
+        {
+          "text": "Objective evidence",
+          "correct": true
+        },
+        {
+          "text": "A threshold",
+          "correct": false
+        }
+      ],
+      "explanation": "**Objective evidence.** Checklist line 56: **Objective evidence** — fact-based proof that standards were either met or not (p. 336).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 45 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 56 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 45: line 56 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An audit checks whether coders' daily tasks meet the department's standards. Which type of audit is this?",
+      "options": [
+        {
+          "text": "System audit",
+          "correct": false
+        },
+        {
+          "text": "External audit",
+          "correct": false
+        },
+        {
+          "text": "Product audit",
+          "correct": false
+        },
+        {
+          "text": "Process audit",
+          "correct": true
+        }
+      ],
+      "explanation": "**Process audit.** Checklist line 57: **Process, product and system audit** — process = tasks meet standards; product = a product or service meets requirements; system = the system or program used is appropriate and effective (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 46 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 57 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 46: line 57 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "Which agreement between OCR (Office for Civil Rights) and a covered entity or business associate describes the failure, any civil money penalty, and a corrective action plan?",
+      "options": [
+        {
+          "text": "Business associate agreement",
+          "correct": false
+        },
+        {
+          "text": "Contingency plan",
+          "correct": false
+        },
+        {
+          "text": "Compliance plan",
+          "correct": false
+        },
+        {
+          "text": "Resolution agreement",
+          "correct": true
+        }
+      ],
+      "explanation": "**Resolution agreement.** Checklist line 58: **Resolution agreement** — the agreement between OCR (Office for Civil Rights) and a CE (covered entity) or BA (business associate) that describes the failure, any civil money penalty, and a corrective action plan (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 47 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 58 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 47: line 58 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "The desired level of performance for a metric, the goal to meet or exceed, is the:",
+      "options": [
+        {
+          "text": "Threshold",
+          "correct": true
+        },
+        {
+          "text": "Dashboard",
+          "correct": false
+        },
+        {
+          "text": "Benchmark",
+          "correct": false
+        },
+        {
+          "text": "Standard",
+          "correct": false
+        }
+      ],
+      "explanation": "**Threshold.** Checklist line 60: **Threshold** — the desired level of performance for a metric, the goal to meet or exceed (Ch 13).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 48 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 60 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 48: line 60 of 61"
+      }
+    },
+    {
+      "type": "quiz",
+      "question": "An auditor walks the floor to check that monitors are turned away and no passwords are written down. This way of gathering evidence is:",
+      "options": [
+        {
+          "text": "Audit reduction",
+          "correct": false
+        },
+        {
+          "text": "Visual observation",
+          "correct": true
+        },
+        {
+          "text": "Interview",
+          "correct": false
+        },
+        {
+          "text": "Data analysis",
+          "correct": false
+        }
+      ],
+      "explanation": "**Visual observation.** Checklist line 61: **Visual observation** — gathering evidence by watching, such as walking the floor to check monitors are turned away and no passwords are written down (p. 336).",
+      "visual": {
+        "type": "diagram",
+        "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Checklist gap 49 of 49</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"164\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Final checklist line 61 of 61</text><text x=\"110\" y=\"240\" fill=\"#fff\" font-size=\"28\">Say the answer before you look at the choices.</text><rect x=\"80\" y=\"354\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"402\" fill=\"#bbb\" font-size=\"22\">The Final Quizlet never asks about this line. The answer</text><text x=\"110\" y=\"440\" fill=\"#bbb\" font-size=\"22\">and the checklist note appear after you choose.</text></svg>",
+        "caption": "Checklist gap 49: line 61 of 61"
       }
     },
     {
@@ -14321,7 +15697,7 @@ window.HITT_1211_BOOK = {
     {
       "type": "application",
       "title": "Final Game Plan",
-      "content": "**1.** Read the five checklist cards and say each answer before you read it. The checklist is the Final; the Quizlet only hits part of it.\n**2.** Do the Ch 12 and Ch 13 course quizzes until you miss none. She wrote them.\n**3.** Do the Check Your Understanding boxes. Watch the Appendix B traps: spoliation, denial of service vs. ransomware, OIG (Office of Inspector General) vs. OCR (Office for Civil Rights), and copy the drive vs. isolate it first.\n**4.** Use the Review Questions as the deep pass.\n**5.** Take the Final Quizlet last for her question style, and restart that section until it is clean.",
+      "content": "**1.** Read the five checklist cards and say each answer before you read it. The checklist is the Final; the Quizlet only hits part of it. Then do the **Checklist lines the Quizlet skips** section until you miss none.\n**2.** Do the Ch 12 and Ch 13 course quizzes until you miss none. She wrote them.\n**3.** Do the Check Your Understanding boxes. Watch the Appendix B traps: spoliation, denial of service vs. ransomware, OIG (Office of Inspector General) vs. OCR (Office for Civil Rights), and copy the drive vs. isolate it first.\n**4.** Use the Review Questions as the deep pass.\n**5.** Take the Final Quizlet last for her question style, and restart that section until it is clean.",
       "visual": {
         "type": "diagram",
         "svg": "<svg viewBox=\"0 0 1100 1100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1100\" height=\"1100\" fill=\"#1a1a2e\"/><text x=\"550\" y=\"80\" fill=\"#ffd700\" font-size=\"36\" text-anchor=\"middle\" font-weight=\"bold\">Final game plan</text><rect x=\"80\" y=\"140\" width=\"940\" height=\"126\" rx=\"18\" fill=\"rgba(99,102,241,0.15)\" stroke=\"#6366f1\" stroke-width=\"3\"/><text x=\"110\" y=\"190\" fill=\"#a5b4fc\" font-size=\"26\" font-weight=\"bold\">Order</text><text x=\"110\" y=\"235\" fill=\"#fff\" font-size=\"32\" font-weight=\"bold\">Checklist, quizzes, CYU, Review, Quizlet</text><rect x=\"80\" y=\"311\" width=\"940\" height=\"136\" rx=\"18\" fill=\"rgba(255,255,255,0.05)\" stroke=\"#888\" stroke-width=\"2\"/><text x=\"110\" y=\"359\" fill=\"#bbb\" font-size=\"22\">The checklist is what she tests. Drill it first, then the</text><text x=\"110\" y=\"397\" fill=\"#bbb\" font-size=\"22\">questions that come from her and the book.</text></svg>",
